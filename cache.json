@@ -4141,6 +4141,21 @@
       "siteUrl": "https://satoru-takeuchi.hatenablog.com/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035347124731",
+          "author": null,
+          "description": "この記事は最近ではなく、私がプログラミングを始めた約30年前の話です。当時の私が実力不足の状態でWindowsのプログラミングをしようとして挫折したという笑い話です。ためになることは多分ないです。\n当時の私はCで単純なデータ処理、テキスト処理をするプログラムを作ることができました。コードはmain関数から始まり、そこから呼び出すいくつかの関数から構成される素朴なものです\nある日、「いつもの黒い画面に白い文字を出すプログラムじゃなくてグラフィカルなウィンドウを出すやつも書いてみたいな」と思うようになりました。当時は図書館で借りてきたWindowsプログラミングの入門書を読んだのだと思います。\nで、WindowsのHello, worldとして出てきたのはこんなコードでした。\n#include <windows.h>\n\nstatic LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)\n{\n    switch (msg) {\n    case WM_PAINT: {\n        PAINTSTRUCT ps;\n        RECT rc;\n        HDC hdc = BeginPaint(hwnd, &ps);\n        GetClientRect(hwnd, &rc);\n        DrawTextW(hdc, L\"Hello, world!\", -1, &rc, DT_CENTER | DT_VCENTER | DT_SINGLELINE);\n        EndPaint(hwnd, &ps);\n        return 0;\n    }\n    case WM_DESTROY:\n        PostQuitMessage(0);\n   …",
+          "link": "https://satoru-takeuchi.hatenablog.com/entry/2026/12/01/233239",
+          "publishedOn": "2026-12-01T14:32:39.000Z",
+          "wordCount": null,
+          "title": "大昔にWindowsのプログラムを作ろうとして絶望したとき",
+          "enclosure": {
+            "url": "https://ogimage.blog.st-hatena.com/10328749687217861088/14729835035347124731/1796135559",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://ogimage.blog.st-hatena.com/10328749687217861088/14729835035347124731/1796135559"
+        },
+        {
           "id": "hatenablog://entry/14945776032080325880",
           "author": null,
           "description": "ソフトウェア開発では、バグを前工程で検出すると被害が小さくて済むとよく言われます。様々な書籍やブログが同じことを言っています。一度経験してみればこれは当たり前のことなのですが、そうでない場合にそのようなことを見聞きしても「へえ、そんなものか」で終わってしまいます。そこで本記事は、ソフトウェアの運用開発が浅い人に向けて、「バグを前工程で検出すると被害が小さい」とはどういうことかについて、Aさんという開発者が大変な目に遭う架空の例を使って説明します。具体的にどう対策するかについてはスコープ外とします。\n大変な目に遭うAさん\nAさんは、社員数30人程度の小さなSaaSプロバイダの開発、運用技術者です。プロダクトのソースコードはGitHubで管理されています。プロダクトはさまざまな他社サービス、オープンソースのツールに依存しています。サービスの新しいバージョンは次のような工程で本番環境にdeployされるとします。\nAさんを含む複数の開発者がGitHubでPRを作り、レビューとCIを通せばmain branchにマージされる。CIは外部サービスには依存しない。従って、それぞれの開発者はこの工程では並列に開発できる。\nmain branchは所定のタイミングで、本番環境と同じ構成のテスト環境にdeployされる。ここでユーザーのワークロードを模したテストを実行し、パスすれば本番環境にdeployされる。\n本番環境でユーザーが新バージョンを使う。\nAさんは本番環境にdeployされたプロダクトを、サービスレベルを達成するよう運用します。そこで得たフィードバックをもとに機能開発、バグ修正、運用の改善をします。ユーザーから問い合わせが来たらサポートチームが一次対応し、技術的な問題の場合はAさんを含む開発、運用技術者にエスカレーションされます。\n実世界でのサービスは、ほとんどの場合はもっと複…",
@@ -4475,7 +4490,23 @@
       "title": "竹達アーカイブ通信",
       "feedUrl": "https://taket-a.hateblo.jp/rss",
       "siteUrl": "https://taket-a.hateblo.jp/",
-      "articles": []
+      "articles": [
+        {
+          "id": "hatenablog://entry/14729835035347580682",
+          "author": null,
+          "description": "www.youtube.com\n \n数ヶ月前に某所に貼り付けた動画を限定公開\n\n \n声が入っている動画なのでびっくりしないでください\n仮にですけど、この動画の声を素材にして動画が作られたりしたら、すいません、申し訳ないですが、大変心苦しく存じますが、殺します。\n \n\n音MAD制作って原曲が千差万別なのでそれに伴って作り方も変わってくる\nでもなぜか原曲の話は度外視されて、セリフ合わせの子音がどうとか母音がああとか、そういう話ばっかり共有される\nもっと手前の「具体」が共有されていないむず痒さがずっとある\nなので具体的に「こういうところはこうした」というものを見ていくのが身になるのでは\n \nそう考えてこういう動画をいくつか作成しようと思ったけど\n結局この1本しか今年作れなかったので戒めとして公開します\n俺は桜井政博にはなれない\n \n特に前半は「メロディとかリズムに見立てをつけて合わせていくよね」\nという実践動画だと思ってもらえれば。\n2026年の現時点で「間違ったことは言ってない」程度の内容なので、それを押さえてください\n（ショートカットキーの説明は間違っていたので概要欄参照）\n（ずっと「見立てを立てて」と間違えて発言しています　恥ずかしい男）\n \nあと明日から週1の連載記事をアップします",
+          "link": "https://taket-a.hateblo.jp/entry/lyric_gutai_01",
+          "publishedOn": "2026-12-02T11:18:28.000Z",
+          "wordCount": null,
+          "title": "セリフ合わせ研究の「具体」 -台詞を重ねる編",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/c57579f2d49e6f32240f6f117052ab8f65fc1316/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftaket_a%2F20261202%2F20261202201737.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/c57579f2d49e6f32240f6f117052ab8f65fc1316/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftaket_a%2F20261202%2F20261202201737.png"
+        }
+      ]
     },
     {
       "title": "壁は通り抜けられませんよ",
@@ -6664,6 +6695,16 @@
       "siteUrl": "https://note.com/sweets_farting",
       "articles": [
         {
+          "id": "https://note.com/sweets_farting/n/n6063842ca052",
+          "author": null,
+          "description": "今年もやります\n2020年アーカイブ→https://www.nicovideo.jp/watch/sm38263516\n2021年アーカイブ→https://www.nicovideo.jp/watch/sm39963532\n2022年アーカイブ→https://www.nicovideo.jp/watch/sm41701920\n2023年アーカイブ→https://www.nicovideo.jp/watch/sm43347292\n2024年アーカイブ→https://www.nicovideo.jp/watch/sm44547805\n2025年アーカイブ→https://www.nicovideo.jp/watch/sm45832782\n続きをみる",
+          "link": "https://note.com/sweets_farting/n/n6063842ca052",
+          "publishedOn": "2026-12-01T15:43:20.000Z",
+          "wordCount": null,
+          "title": "音MAD10選で〇票以下の音MADn選2026",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/343466843/rectangle_large_type_2_325bef3aee24f484828197293d8ab9c6.png?width=800"
+        },
+        {
           "id": "https://note.com/sweets_farting/n/n4b57aa49c5e3",
           "author": null,
           "description": "音MADそのものがお題になってた前回お題と違って、音MADと積極的に絡めないといけない今回のお題の方が意外と難産だった\n\n続きをみる",
@@ -6697,7 +6738,18 @@
       "title": "とじーら",
       "feedUrl": "https://note.com/tojiru/rss",
       "siteUrl": "https://note.com/tojiru",
-      "articles": []
+      "articles": [
+        {
+          "id": "https://note.com/tojiru/n/n75601e2573a2",
+          "author": null,
+          "description": "ご無沙汰してます！とじーらです！\n↓の記事がめちゃくちゃ面白くて感化されたので真似しました！\n続きをみる",
+          "link": "https://note.com/tojiru/n/n75601e2573a2",
+          "publishedOn": "2026-12-01T15:00:10.000Z",
+          "wordCount": null,
+          "title": "AIに自分の歴史をインタビューしてもらった ― 音MAD作者・とじーら",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/343457688/rectangle_large_type_2_f182b6ed5ebc494828f7f67973fee8f6.jpeg?width=800"
+        }
+      ]
     },
     {
       "title": "とーか",
@@ -7095,21 +7147,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/12921228815713116358/14945776032075549771/1788924924"
-        },
-        {
-          "id": "hatenablog://entry/14945776032073361830",
-          "author": null,
-          "description": "id:Windymelt は日頃からgit commitをするときはデジタル署名をつけるようにしている。仕事の上では必須ではないのだけれど、OSSとかでは求められることがある。なんとGitHubはコミットに書かれたメールアドレスとユーザ名をそのまま信用して表示するので、なりすますのは簡単なのだ*1。そこで、デジタル署名することでより強く本人のコミットであるということを主張できる。また、GitHubでは署名を行うことをリポジトリ単位で強制することができて、自作のOSS用リポジトリでも基本的に署名を要求するように設定している。こうすることで、もし自分のアカウントが乗っ取られても署名用の鍵まで同時に盗むことは困難だろうから、コミットやリリースがなんかおかしいことに気付くことができる。\n自分は普段はYubikeyでssh認証とGPG署名をまかなっていて、これは秘密鍵がトークンの外に出ることが絶対にない設計なので、鍵の漏洩を心配しなくても良い*2。Yubikeyはセキュアな設計になっていて、署名には毎回PINが必要である。\n毎回PINを入力するのはいいのだが、とはいえ、AI Agentに作業させっぱなしにしたいこともある。AIにやらせて出掛けるとか、寝るとか、AI Agentの使いどころは色々ある。しかしながら、AIにやらせる場合であってもYubikeyはしっかりPINを求めてくるので、そこで作業は停止してしまう。\nこれだと地味に困るので、なんとかすることにした。\nパスワードマネージャがssh-agentになる時代\n便利な時代なもので、最近は各種のパスワードマネージャがssh-agentを兼ねてくれるようになっている。いちおう説明しておくと、ssh-agentとはsshに利用する秘密鍵をあらかじめメモリにロードしておき、毎回パスワードを入力する手間を省いたり、ssh先のホストからさら…",
-          "link": "https://blog.3qe.us/entry/2026/09/04/005220",
-          "publishedOn": "2026-09-03T15:52:20.000Z",
-          "wordCount": null,
-          "title": "Proton Passを使ってgit commitの署名とpushに使う鍵を管理する",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/288545619652b9ae8dc3e64807cef0936106ca9c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FW%2FWindymelt%2F20260903%2F20260903235816.png",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/288545619652b9ae8dc3e64807cef0936106ca9c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FW%2FWindymelt%2F20260903%2F20260903235816.png"
         }
       ]
     },
@@ -7674,6 +7711,16 @@
       "feedUrl": "https://engineering.mercari.com/blog/feed.xml",
       "siteUrl": "https://engineering.mercari.com/",
       "articles": [
+        {
+          "id": "https://engineering.mercari.com/blog/entry/20261118-mptechtalk_report/",
+          "author": null,
+          "description": "2026年10月14日（水）、「Merpay Tech Talk 〜QAはAIでどう進化する？メルカリグループのAI × QA実践〜」がオンラインで開催されました。登壇したのは、メルペイでQAを担う4名。テスト管理、テス […]",
+          "link": "https://engineering.mercari.com/blog/entry/20261118-mptechtalk_report/",
+          "publishedOn": "2026-11-19T10:00:49.000Z",
+          "wordCount": null,
+          "title": "「Merpay Tech Talk 〜QAはAIでどう進化する？メルカリグループのAI × QA実践〜」を開催しました！ #merpay_techtalk",
+          "imageUrl": null
+        },
         {
           "id": "https://engineering.mercari.com/blog/entry/20261117-report-iosdc-2026/",
           "author": null,
@@ -9340,16 +9387,6 @@
           "wordCount": 1771,
           "title": "GameGaz Daily 2026.9.4",
           "imageUrl": "https://gamegaz.com/wp-content/uploads/GameGaz-Daily.png"
-        },
-        {
-          "id": "https://gamegaz.com/?p=46036",
-          "author": "mamosuke",
-          "description": "Switch2の液晶パネル刷新か,Garlic SaveMgr V6.8.1,JailbreakStore,ShikiPad v5.2,ShadowMountPlus 1.7alpha13,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.03-0151),kura v1.6.50,rom-converto v0.20.0,NX Plaza​ 0.3.0,HaulNX 2.2.22,MoonWiiVCInjector v1.1.0,RustyNES v2.6.12,Cube64 / Wii64 1.4.7,ARMSX2 nightly 20260902 (82b3e3ece4),shadPS4 Pre-release-shadPS4-2026-09-03-473633c,KytyPS5 2026-09-03-cd74809,xenia 3494b56_canary_experimental,decky-loader v3.2.8→→→この記事の続きを読む\nGameGaz Daily 2026.9.3 first appeared on 大人のためのゲーム講座.",
-          "link": "https://gamegaz.com/2026090346036/",
-          "publishedOn": "2026-09-03T04:25:32.000Z",
-          "wordCount": null,
-          "title": "GameGaz Daily 2026.9.3",
-          "imageUrl": null
         }
       ]
     },
@@ -9495,6 +9532,36 @@
       "feedUrl": "https://www.publickey1.jp/atom.xml",
       "siteUrl": "https://www.publickey1.jp/",
       "articles": [
+        {
+          "id": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+          "author": null,
+          "description": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAI...",
+          "link": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
+          "publishedOn": "2026-12-01T20:43:56.000Z",
+          "wordCount": null,
+          "title": "［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+          "author": null,
+          "description": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt ...",
+          "link": "https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html",
+          "publishedOn": "2026-12-01T20:39:36.000Z",
+          "wordCount": null,
+          "title": "［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+          "author": null,
+          "description": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckL...",
+          "link": "https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html",
+          "publishedOn": "2026-12-01T20:36:35.000Z",
+          "wordCount": null,
+          "title": "［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表",
+          "imageUrl": null
+        },
         {
           "id": "https://www.publickey1.jp/blog/26/awsproject_c2ailean.html",
           "author": null,
@@ -10504,36 +10571,6 @@
           "wordCount": 1559,
           "title": "JavaScriptをC言語にコンパイルする「porffor」がアルファ版に到達。ネイティブやWASMを生成可能",
           "imageUrl": "https://www.publickey1.jp/2026/porffor-alpha.png"
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/javathe_java_storyyoutube.html",
-          "author": null,
-          "description": "Java言語が誕生してから30年以上の年月が経過しています。 Javaはもともと家庭用デバイスのための言語として作られたものの、結局は採用されずに失敗プロジェクトとして始まったことは多くの方がご存知でしょう。 そこから新たな展開としてWeb...",
-          "link": "https://www.publickey1.jp/blog/26/javathe_java_storyyoutube.html",
-          "publishedOn": "2026-09-03T15:27:07.000Z",
-          "wordCount": null,
-          "title": "Java誕生から現代に至る歴史をゴスリン氏ら関係者が語る公式ドキュメンタリー「The Java Story」、YouTubeで公開中",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/webgitclivimwebterm_learn.html",
-          "author": null,
-          "description": "Webブラウザ上でまるで本物のように振る舞うターミナルのシミュレータを実行し、そこでGitやLinuxのコマンドライン、Vimなどの操作を無料で学べる学習プラットフォーム「WebTerm Learn」を、株式会社initが公開しました。 W...",
-          "link": "https://www.publickey1.jp/blog/26/webgitclivimwebterm_learn.html",
-          "publishedOn": "2026-09-03T15:23:23.000Z",
-          "wordCount": 1440,
-          "title": "Webブラウザ上でターミナルのシミュレータを実行、GitやCLI、Vimなどを無料で学べる「WebTerm Learn」が公開",
-          "imageUrl": "https://www.publickey1.jp/2026/webtermlearn-ann01.jpg"
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/awsstaonuk420tbps2029.html",
-          "author": null,
-          "description": "Amazon Web Services（AWS）は、日本と米国を結ぶ新たな海底ケーブル「Sta'O'Nuk」を発表しました。2029年に稼働開始予定です。 海底ケーブルは20ペアの光ファイバーで構成され、420Tbpsの帯域を提供します。 ...",
-          "link": "https://www.publickey1.jp/blog/26/awsstaonuk420tbps2029.html",
-          "publishedOn": "2026-09-03T01:59:39.000Z",
-          "wordCount": null,
-          "title": "AWS、新たな太平洋海底ケーブル「Sta'O'Nuk」発表。420Tbps、2029年に稼働へ。集中リスク排除のため新たな陸揚げ拠点を採用",
-          "imageUrl": null
         }
       ]
     },
