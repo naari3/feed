@@ -448,21 +448,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032074140277/1788608738"
-        },
-        {
-          "id": "hatenablog://entry/14945776032073464598",
-          "author": null,
-          "description": "前半、少し枝切りして整合性を取りました。一応、読んでもらっても謙遜ないクオリティになっていると思います。なんでこんな変な文章書いたのだろうと考えたところ、tips的な使い方より、そのcodexが持っているアフォーダンスは何か、その振る舞いを見るのが楽しいのでしょうね。\n今まで人間は人間、人間と動物、程度ぐらいの分け方でした。人間とAIというプロトコルが始めて登場した。今、人間側がすごく戸惑っていて、会話できるから、そのまま人間と人間にするような振る舞いをしてしまう。んで、そこの軋轢がまた楽しいのですよね。\nドキュメントの47章に書いていることはその通りで、つまりbusiness hernessが注目されてるけど、もうすぐpersonal hernessが来るでしょう。これは結構SFでないところです。下層の考える負荷が減って、上層で判断するようになる。それがループ構造になって、もっと上流の意思決定になるのですね。人間器ですよ。これはヤバい。\nBusiness harness encodes organizational judgment.\nPersonal harness encodes individual judgment.\nAgent Harness — Codex Operations Design\n\n以下、GPTさんとの会話。\n雑にフォーカスするけど、高校生がAI家庭教師を雇う振る舞いは、もうparsonal herness的と呼べるかな？\nかなり近いです。雑にフォーカスするなら、「AI家庭教師を雇う」という発想そのものが Personal Harness 的と呼べます。\nただし、単に「わからない問題をChatGPTに聞く」だけなら、まだ AI利用 です。Personal Harness になる境目は、AIの能力そのものではなく、自分に合わせた働かせ方を継続的に構成し始めることだと思います。\nたとえば高校生が、\n「自分は二次関数が弱い」「答えをすぐ言わずヒントを3段階で出して」「間違えた問題を覚えて翌週もう一度出して」「定期試験はこの範囲」「この先生の採点基準では途中式が必要」「英単語は毎朝20個、間違えたものだけ再出題」\nまで作り始めたら、これはもうかなり明確に Personal Harness です。\n面白いのは、高校生本人がHarnessを設計している自覚がなくても成立するところです。\n昔なら「良い家庭教師を探す」だった。\nAI時代には、\n良い家庭教師を探す → 自分専用の家庭教師の働き方を作る\nへ変わる。\nここには結構大きな変化があります。\nさらに言えば、家庭教師という例は Personal Harness の説明にかなり向いています。Business Harnessより直感的です。企業なら業務ルール・architecture・acceptance criteriaをAgentへ渡す。一人の高校生なら、学習目標・弱点・説明方法・評価方法・ペース・介入タイミングをAIへ渡す。\n構造は同じです。\nなので私は、\nAI家庭教師を継続的に自分仕様へ育てる行為は、Personal Harnessの初期形態である。\nくらいなら、かなり素直に言えます。\nそしてこれを広げると面白い。\n高校生は家庭教師、研究者はresearch assistant、プログラマはcoding agent、経営者はchief of staff的AIを持つ。でも本質は「専用AIを持つこと」ではなく、\n自分の判断・習慣・基準・履歴を、AIが働ける環境として外在化すること。\nこれが Personal Harness なんでしょうね。\nここまで来ると、Personal Harnessは「個人版Harness Engineering」より少し大きい概念になりそうです。ソフトウェア開発者だけの話ではなくなる。これはかなり面白い方向です。",
-          "link": "https://akkera102.hatenablog.com/entry/2026/09/04/082354",
-          "publishedOn": "2026-09-03T23:23:54.000Z",
-          "wordCount": 574,
-          "title": "第五版",
-          "enclosure": {
-            "url": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032073464598/1788478730",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032073464598/1788478730"
         }
       ]
     },
@@ -1185,6 +1170,21 @@
       "feedUrl": "https://commits.hatenablog.com/rss",
       "siteUrl": "https://commits.hatenablog.com/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035347567788",
+          "author": null,
+          "description": "RubyWorld Conference のため、松江に前日入りした。移動はやくも。\n松江に着いてからは、写真を撮りに歩き回っていた。23000歩ほど歩いたみたい。\n\n🦆 pic.twitter.com/20ubMd592f\n— 🎹 (@p_ck_) 2026年12月2日\n   \n\n思っていたより筋肉質。ワニの上を飛び跳ねるにはこのぐらい筋肉が必要 pic.twitter.com/YCSbjrG62c\n— 🎹 (@p_ck_) 2026年12月2日\n   \n\nこれがルビー pic.twitter.com/Ein5G2ykOe\n— 🎹 (@p_ck_) 2026年12月2日\n   \nmixi.social\n松江城の周りを一周して、松江城に登り、宍道湖に夕日を見に行っていた。\n宍道湖に沈む夕日の撮影もしたのだけれど、いまいちいい感じに撮れなかった。難しい。\n昨日髪を乾かしていたらドライヤーが死んだ。\nここ数日ドライヤーから不穏な音がしていたのだけど、昨日使っていたらついにこと切れてしまった。一度電源を切ったら全く動かなくなった。\n一人暮らしを始めたころから使っていたと思うので、9年ぐらい使っていたと思う。\n新しいドライヤーを買った。今まで使っていたのと同じブランドの後継機っぽいやつにした。\n\nパナソニック ドライヤー イオニティ Wミネラル＆マイナスイオン搭載 速乾 大風量 EH-NE7P-V ミスティラベンダー\n\nパナソニック(Panasonic)\nAmazon\n\n松江から帰ったら届いているので使えるはず。",
+          "link": "https://commits.hatenablog.com/entry/2026/12/03/100000",
+          "publishedOn": "2026-12-03T01:00:00.000Z",
+          "wordCount": 605,
+          "title": "2026-12-02",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/58c276b3adfc01cb9801557f8b7b9f64cf048f9f/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31E%2BQy-ineL._SL500_.jpg",
+            "type": "image/jpeg",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/58c276b3adfc01cb9801557f8b7b9f64cf048f9f/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31E%2BQy-ineL._SL500_.jpg"
+        },
         {
           "id": "hatenablog://entry/14729835035345474487",
           "author": null,
@@ -1949,6 +1949,21 @@
       "siteUrl": "https://crabgot.hatenablog.com/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035347640304",
+          "author": null,
+          "description": "www.nicovideo.jp\n（※性的な要素を含む動画です）\n \n adventar.org\nアドベントカレンダーにも参加しています。\n \nイサキについて解説する。\n \nこの動画を作った8月は夏休みの自由研究ということでセリフ合わせについて研究しよう、というコンセプトのチャンネルをやっていたのだが……結局のところ何も詳しいことを語れなかった。見ての通り今日に至るまで記事にもしていない。これは偏にセンスに頼り切ってる部分もあるし、言葉にすることをサボってるのもある。不甲斐ない。ここではイサキを作る際に何を考えていたか解説していく。俺に任せてください。\n \n・構成\n使用曲：Smoked Turkey Rag\nストックしていた作りたい曲の一つだった。あとからタグ検索で他にも動画があることを知ったが、これを知っていたら多少作りに変化があったかもしれないのでここは無知で助かったかも。（ドリアンドリアンドリアンドリアンドリアンドリアンドリアンドリアン！！はめっちゃいい動画だよ）\nセリフ合わせが楽しい曲としてはラグタイムは最適だった。イサキは淡々と読み上げる音声なので曲側で変化の大きいものを選んでギャップを作れたらいいなと考えていた。\n \n原曲尺は1分半。ちょっと削ってるかもしれない。\n\n削ってた。ラスサビで間に合わせるように切り取るのはよくやる。楽曲の一番盛り上がる箇所は後ろにあるので。\nイサキの本編が2分あるのでちょうど収まるかな…という目算。この目算というのがまさに感覚の話なのだが、こういう一発ネタ系の動画だと使える素材量は把握しやすいので、実際に波形を並べて原曲尺に対してどれくらい埋められるかの差を見ておくと良い。当然、肉声や話し声は単語・文節などに空白が発生する。そこを取り除いたのが実際に埋められる幅になる。\nちなみにこの音声はサビ前で尺が足りなくなり「イク～～」を連呼する…",
+          "link": "https://crabgot.hatenablog.com/entry/2026/12/03/000044",
+          "publishedOn": "2026-12-02T15:00:44.000Z",
+          "wordCount": 481,
+          "title": "【雑記】イサキ（R-18）",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/f6861a1e9bf4b8595160c19e15b488cae053f513/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20261202%2F20261202222954.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/f6861a1e9bf4b8595160c19e15b488cae053f513/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20261202%2F20261202222954.png"
+        },
+        {
           "id": "hatenablog://entry/14729835035342190444",
           "author": null,
           "description": "・ゲーム\n音周辺の友人であるところのボトルさんがスーパードンキーコング2を初見プレイでクリアするところまでを見ていた。数週に渡る配信はどこを切り取っても笑える内容で非常に楽しかったのもあり、キャプテンクルールを倒した瞬間は思わず拳を握りしめてしまったね。凄いよ。\nなんだろう、SDKって操作キャラがシャカシャカ動くからアクションが妙にシュールに見えるのかな？欲張った動きをすると、こう、悪い言い方をするとモンキーだなぁ！みたいな笑いが出てしまう。面白い。ちゃんと難しいのも理解してるんだけどね…\n \n・Slay the Spire 2\nフールでA10クリアした。脳ヒルからワーチョキが出て最終的にはワーチョキ2枚、ワーシンフォニー2枚、神話化を拾ったあとにヴァクーから宝飾の仮面を受け取るなど、大上振れと言えるだろう……宝飾の仮面で確実に引くために鋸歯の矢を削除するなどテクニカルなプレイも光る！ディヴァインショットも良かったね。\nフール超面白い。今作で1,2を争うくらい好きだ……対抗馬はリージェント。\n \nなんつってたらnerfきた。あぶね～……\n使いづらいやつにbuffも入ったからそこはいいね\n \n・タイトル\n毎回適当なのにたまに悩んだ末に空欄にすることの多い本ブログなんだけど、AIに提案させたら全然で面白かった\n\nつんつるてんですよ　カニゴットを何も分かってない\n \n・今週の良かった動画\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\n \nそんな感じかな\n \nじゃ！",
@@ -2127,21 +2142,6 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/657ab0fbc761af6b4bbcdf18062ea9f37743cecf/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20260910%2F20260910164101.jpg"
-        },
-        {
-          "id": "hatenablog://entry/14945776032073222932",
-          "author": null,
-          "description": "・漫画\n出ます。9月6日に。\n試し読み↓\nwww.pixiv.net\nよろしく！\n \n・じゆうけんきゅう\n7月の中旬～8月いっぱいまでテーマを決めて好きに活動するコミュニティがあって、そこで画力強化をやった……が！正直そんな成長できたかな…？といった感じ……\n構図・背景を意識して描いたがまあ……1ヶ月ちょいではあんまり変化ないですね。結局こういうのは継続的にやるから……\nあとオスを描くというのも引き続きやっていきたいところだね。\n \n・ポケモンWCS2026\n終わった。神すぎ。毒手フェイントオオニューラ、渋すぎ…\nChampionsは新シーズンの情報、追加メガや一般枠が一部紹介された。M-Bは正直M-Aの延長線感が否めなかったのでM-Cには大きな変化を期待しちゃいますよ。ヒードランもほのめかされてるしな…\n最新作の情報はなかったが来年のゲームだしまだまだ待ちますよ。なんなら来年の秋発売とか言われてもまあ……いや早く遊びたいですが……\n \n・真のTwitter\ntwitter.nowに金入れてさっさとツイッタラーの権利を得たいのにずっとダウンしてやがる\nツイッタラーになりてえんだよこっちは\n \n・今週の良かった動画\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\n \nそんな感じかな\n \nじゃ！",
-          "link": "https://crabgot.hatenablog.com/entry/2026/09/04/232139",
-          "publishedOn": "2026-09-04T14:21:39.000Z",
-          "wordCount": null,
-          "title": "【2026年9月-1】アシャワ！",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/b4a61e709fc1749ed7eef9658835f70a024bcc3c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20260903%2F20260903154644.jpg",
-            "type": "image/jpeg",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/b4a61e709fc1749ed7eef9658835f70a024bcc3c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20260903%2F20260903154644.jpg"
         }
       ]
     },
@@ -2941,23 +2941,7 @@
       "title": "kaikityouの日記",
       "feedUrl": "https://kaikityou.hatenablog.com/rss",
       "siteUrl": "https://kaikityou.hatenablog.com/",
-      "articles": [
-        {
-          "id": "hatenablog://entry/14945776032073824337",
-          "author": null,
-          "description": "今日は弐寺の収穫がたくさんあった",
-          "link": "https://kaikityou.hatenablog.com/entry/2026/09/05/012215",
-          "publishedOn": "2026-09-04T16:22:15.000Z",
-          "wordCount": 473,
-          "title": "今日のクレーンゲーム",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/b66ce8769a3e4860e0d7ae9b5d47b99f0101f8c3/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaikityou%2F20260905%2F20260905012147.jpg",
-            "type": "image/jpeg",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/b66ce8769a3e4860e0d7ae9b5d47b99f0101f8c3/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaikityou%2F20260905%2F20260905012147.jpg"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "茶箪笥の奥",
@@ -3167,6 +3151,21 @@
       "feedUrl": "https://kougasetumei.hatenablog.com/rss",
       "siteUrl": "https://kougasetumei.hatenablog.com/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035346019237",
+          "author": null,
+          "description": "米沢嘉博は何度か漫画同人誌の通史を執筆している。1992年10月刊行の『同人漫画大百科』（辰巳出版）に収録された「同人誌の歴史――『墨汁一滴』から『トルーパー』まで」は、戦後の漫画同人誌の黎明期にさかのぼりつつ、主に1975年のコミケット創設から幕張メッセ追放を経た1992年までの同人誌文化の変遷を概観したものである。\n一方、1981年までの同人誌史については、晩年の著書『漫画同人誌エトセトラ’82-’98――状況論とレビューで読むおたく史』（阿島俊名義、久保書店、2004年9月）の序章「マンガ同人誌の歴史 ～1981」に詳しい。これは『レモンピープル』連載中に断続的に執筆された「マンガ同人誌史の試み」を再構成・加筆したもので、戦前の漫画サークルから『漫画少年』や貸本劇画、そして『COM』の時代を経て、コミケット創設と1980年代初頭の同人誌状況に至るまでを詳細に跡づけている。\n同書には1982年から1998年までの同人誌レビューも収録されており、これらを併読することで、米沢が同人誌文化の歴史をどのように捉えていたのか、その全体像をうかがうことができるはずだ。\n \n同人誌の歴史―『墨汁一滴』から『トルーパー』まで\n米沢嘉博\n所載：辰巳出版『同人漫画大百科』（1992年10月／絶版）\n同人誌の歴史―『墨汁一滴』から『トルーパー』まで\n『漫画少年』から貸本劇画へ\n『COM』の時代\nコミケット以前\nコミケットの始まり\nアニパロとロリコン\n「やおい」の時代へ\n『トルーパー』から今へ\n同人誌の現状\n同人誌の昨日・今日・明日\n自律しはじめた同人誌\n\n同人漫画誌のルーツは、赤塚不二夫、石ノ森章太郎、藤子不二雄など、今では巨匠となった漫画家であった。さらに、その活動のエネルギーは、故・手塚治虫であったことは言うまでもない。まだ漫画雑誌がほんの一握りにしかなかった時代に、肉筆の同人誌を回覧し…",
+          "link": "https://kougasetumei.hatenablog.com/entry/doujinshi-history-1992",
+          "publishedOn": "2026-11-30T16:47:23.000Z",
+          "wordCount": 580,
+          "title": "同人誌の歴史―『墨汁一滴』から『トルーパー』まで（米沢嘉博）",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/ba0fe47c99f0218ebac0767c233d9d7198f73c00/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkougasetumei%2F20261202%2F20261202230249.jpg",
+            "type": "image/jpeg",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/ba0fe47c99f0218ebac0767c233d9d7198f73c00/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkougasetumei%2F20261202%2F20261202230249.jpg"
+        },
         {
           "id": "hatenablog://entry/14729835035342616315",
           "author": null,
@@ -3611,23 +3610,7 @@
       "title": "ハイパー春菊サラダボウル",
       "feedUrl": "https://namahoge.hatenadiary.com/rss",
       "siteUrl": "https://namahoge.hatenadiary.com/",
-      "articles": [
-        {
-          "id": "hatenablog://entry/14945776032072337855",
-          "author": null,
-          "description": "2泊3日でソウルに行ってきた。初めての韓国である。\nヤンデレ・ガールズ・パーティ\nオマケ\nヤンデレ・ガールズ・パーティ\nハングルの読み方だけは覚えていったので、町を歩くと「これは、ユ（유）、だ！」となって楽しい。\n日本語話者にとって韓国語は覚えやすいというが、たとえば店の看板に「부동산」とあった場合、この文字を「プドンサン」と読めさえすれば、それは「不動産」なのだと類推できる。「パン（빵）」が読めれば「パン屋」がわかり、「ヤㇰクㇰ（약국）」が読めれば「薬局」がわかる。\nでは、クラブの天井を見上げて「파티」と書かれていたらどうか。\n「パーティ」である。\n\nこの天井は「チュクジェ（축제）」というヴェニューにある。漢字では「チュクジェ」を「祝祭」と書くので、やはり発音は近い。\nが、「チュクジェ（축제）」とはごく最近になって変わった名称である。ソウル・アングラシーンに詳しい人には「ACS」といった方が通りがいいのかもしれない。ポンチャックなど韓国における「古臭さ」を未来的で猥雑な電子音楽に放り込み、そのカオスのなかに再びローカリティを想像するような、そういう新たな潮流が注目されたのも近年のこと（参考）。「ACS」ないし「チュクジェ（축제）」のオーナー・C Bong Sae氏もまた、ポンチャックにハードスタイルを衝突させる実験にいそしむひとりなのだという。\nそれだけでなく、氏はアジア各地のローカル電子音楽シーンを結びつけるプロモーターでもある。主宰イベントのひとつ「FUTURE_KWANKWANG_MADLY」は、ポンチャックはじめ、ブドッツ（比）、ファンコット（尼）等々をフィーチャーし、同じアジアにいながら異なる未来に進んだ電子音楽たちの博覧会になっているという。また、アジアの奇妙なゴア愛好家らが集まる「GOiiBBER」というイベントも開催しているらしい。\nwww.youtube…",
-          "link": "https://namahoge.hatenadiary.com/entry/2026/09/04/174048",
-          "publishedOn": "2026-09-04T08:40:48.000Z",
-          "wordCount": 365,
-          "title": "ソウルのヤンデレ・ガールズ・パーティ",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/3bff7a62f8dde27addaddb547492d1aa36fcea10/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhogemama%2F20260901%2F20260901140836.jpg",
-            "type": "image/jpeg",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/3bff7a62f8dde27addaddb547492d1aa36fcea10/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhogemama%2F20260901%2F20260901140836.jpg"
-        }
-      ]
+      "articles": []
     },
     {
       "title": "na77aのブログ",
@@ -4422,21 +4405,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/13208647353034080390/14945776032075178874/1788835906"
-        },
-        {
-          "id": "hatenablog://entry/14945776032073639333",
-          "author": null,
-          "description": "2026年9月4日 15:05～15:59まで、ブログの編集画面やはてなフォトライフのアップロード画面から画像がアップロードできない不具合が発生していました。\n不具合発生中にアップロードに失敗した画像はそのまま残されてもご利用に支障はございませんが、不要な場合には下記の手順にて削除をお願いします。\nはてなフォトライフ画像削除手順\n1. はてなにログインする\n2. はてなフォトライフ（下記URL）にアクセスする\n\nhttps://f.hatena.ne.jp/\n\n3. 画面上部「マイフォト」をクリックする\n4. 画面右に表示されるフォルダ一覧から画像が入っているフォルダをクリックする\n\nはてなブログからの投稿は「Hatena Blog」が初期設定になっています\n\n5. 上部の「フォルダを編集」をクリックする\n6. 削除したい画像をクリックして選択する\n7. ゴミ箱マークの「削除」をクリックする\n8.「OK」をクリックする\n原因はアプリケーションの不具合によるものです。現在は復旧しております。\nご迷惑をおかけして申し訳ございませんでした。再発防止に努めてまいります。",
-          "link": "https://staff.hatenablog.com/entry/2026/09/04/161929",
-          "publishedOn": "2026-09-04T07:19:29.000Z",
-          "wordCount": null,
-          "title": "【復旧済み】画像がアップロードできない不具合が発生していました",
-          "enclosure": {
-            "url": "https://ogimage.blog.st-hatena.com/13208647353034080390/14945776032073639333/1788506370",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://ogimage.blog.st-hatena.com/13208647353034080390/14945776032073639333/1788506370"
         }
       ]
     },
@@ -4491,6 +4459,21 @@
       "feedUrl": "https://taket-a.hateblo.jp/rss",
       "siteUrl": "https://taket-a.hateblo.jp/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035335081733",
+          "author": null,
+          "description": "1本の動画を挙げ、その感想を掘り下げたり、他動画の感想へ派生させたりします。\n \n今回はドナルドを信仰風化曲【ネイティブフェイス】\nwww.nicovideo.jp\n\nドナルドを信仰風化曲【ネイティブフェイス】\n改めて述べる必要もないような動画だけど、今見てもすごい。\n \nイントロ時の「ｽﾁｬﾁｬｽﾁｬﾁｬｽﾁｬ……」という異質な音合わせでまず引き込まれる。\n\nドナルドであれば「ランランルー」や「アラー！」など多数の音合わせに適する素材があるにも関わらず、この「ｽﾁｬﾁｬｽﾁｬﾁｬｽﾁｬ……」という、どこの台詞から取っているかすら分からないような声で始まる\n \n \n音合わせという着眼点で見ると、この信仰風化曲の特異なメロディに映えるヘンな使い方が目立つ\n01:25～の「ドドドドドナルド……」とか\n\nこの箇所を綺麗な音で取るという選択もできると思う\nでもヘンな所を切り取って音合わせしてる\n全く関連しないシーンの映像に合わせている\n違和感が面白につながっている\n \n \n画力の強い画面も多い\n\n\n\nどれも、音声に合った映像をそのまま出力するというよりは、一度咀嚼して「面白くなる画面」に転じている\n \nそれが引き算によって引き立つ画面もあれば、Macのモニターに映すという捻りもあり、絶妙な構成で成り立っている\n常に引き算ではインパクトがないし、カオスな画面が続いたあとの引き算が一番パンチが強い\n \n \n「職人」の作る音MAD\n（あまりこういった表現は使いたくないが、）「職人」の作る音MADを今回はテーマとしたい。\n \n2008年に投稿された「ドナルドを信仰風化曲【ネイティブフェイス】」だが、2026年現在に見てもやはり面白いし、今でもたどり着けない境地にあると感じる。\n \n話は変わって、この前、銭湯の富士山の絵を描く職人の特集を見た。\nnews.web.nhk\n「丸山さんの絵は非常に繊細で、特に青色の濃淡は色の移り変わりが絶妙でまねをするのは難しいです。\n塗料の硬さ・乾き具合の調整や、筆のタッチの加減は、長年の経験によって培われたもので、そこから生み出される奥行きのある大海原は、浴場をより開放的な空間へと変化させます」\nここに「職人」の凄みを感じる。\n誰もが見ていて面白いものであり、シンプルでやっていることも理解できる。\nしかしながら、繊細で、まねをするのは難しい。\n \nこれはやはり経験によって独自に培われたもので、例えば、高価なVSTでミックスが簡単になったり、時間を掛けたリリックモーションで映像が華やかになったり、そういう軸とは離れた凄さといえる。\nここでは「職人」の作る音MADと形容したい。\n \n \n同じテーマで他の動画を見てみる。\nhttps://www.nicovideo.jp/watch/sm5538890\n\n「児童ポルノ」ってタイトルだからサムネ出ないじゃないですか　シャレになってない\n \n\n0:37～「赤いボタン押して」　\n曲のフレーズ的に上手くハマらないところを「赤いボﾀｵして」のように無理やりはめ込んでいるが、そこの違和感の無さがすごい\n聞き取れるか、上手くハマるか、というところがセリフ合わせで問われがちだけど、そのどちらでもないフレーズがグルーヴを生み出してるように感じる\n \n \nwww.nicovideo.jp\n \n\n0:25～「服で拭くな」\n「ふくで」も「ふくな」も三連符にハマる良フレーズだけど、あえて「ふ」を削り、\n「くっでくっな」という音の置き方にしている\nこうすることでハネリズムが強化されてる\n \n \nwww.nicovideo.jp\nwww.nicochart.jp\nサビの音声が左右に分かれてそれぞれ別のリズムを刻む\n \n\nばよえんベースと僕、アルバイト REMIXがなかったら多分今音楽やってない\n2017年6月9日\n\n\n \n \nwww.nicovideo.jp\n独自性のある原曲の切り刻み方\n他のヒトデマンシリーズの中で見ても一線を画している\n音MADでしか成立し得ない音声\n \n \n \nおわりに\n今回はドナルドを信仰風化曲【ネイティブフェイス】に焦点を当てて、\n職人の作る音MADをテーマに、動画を見ていった。\n \nwww.nicovideo.jp\n \n誰もが見ていて面白く、シンプルな編集である。\nでも、まねをするのは難しい。\n \nこうした視点で音MADを見てみるのもいかがだろうか。\n \n \n次回更新は12月10日（木）を予定しています。",
+          "link": "https://taket-a.hateblo.jp/entry/oip_01",
+          "publishedOn": "2026-12-03T11:00:00.000Z",
+          "wordCount": 434,
+          "title": "音MADの感想の散文　1.ドナルドを信仰風化曲【ネイティブフェイス】",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/60ff8ff95fcb7cb56e9da7d9d87b82957d50d310/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftaket_a%2F20261107%2F20261107172049.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/60ff8ff95fcb7cb56e9da7d9d87b82957d50d310/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftaket_a%2F20261107%2F20261107172049.png"
+        },
         {
           "id": "hatenablog://entry/14729835035347580682",
           "author": null,
@@ -6132,6 +6115,16 @@
       "siteUrl": "https://note.com/hercelot",
       "articles": [
         {
+          "id": "https://note.com/hercelot/n/n858434ffd309",
+          "author": null,
+          "description": "なんか一回ちゃんと勉強したんすけど、数ヶ月も経つと記憶が薄れ行くので、ちゃんとまとめておく\n「今更OTTを勉強して意味あんの？　そろそろもうトレンドアウトしたよね」という気がしなくもないが、実用はさておき基礎技術理解は腐らない。それに、原理を知ればこれからも上手く付き合ってくことができるかもしれんよね、くらいの感じでいこう\n続きをみる",
+          "link": "https://note.com/hercelot/n/n858434ffd309",
+          "publishedOn": "2026-12-03T10:50:20.000Z",
+          "wordCount": 1863,
+          "title": "OTTって何なんでしたっけ",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/343190907/rectangle_large_type_2_b9f077ca39188025ee220bb79ea6d58a.png?width=800"
+        },
+        {
           "id": "https://note.com/hercelot/n/nd8a91fc84abc",
           "author": null,
           "description": "仕事を終えて府中駅に帰ってきた21時過ぎ。ここから自宅はまあまあ遠いところにある。徒歩が嫌な程度には。\nで、府中市中央図書館にいった。ここは大きい上に22時までやっているのがありがたい。蔵書も多くて椅子も多い。\nいつもは、面陳の特集棚を軽くながめては、ネット予約しておいたお目当ての本をピックしたらサッと帰ってしまいがちだが、今日は児童書コーナーに行く。\nこんな遅い時間には、子どもは一人もいない。絵本であろうと作者名でソートされている。日本語と英語は分けられるが、翻訳絵本は日本の絵本と同列に並ぶ。別枠では0-2歳児向けの棚、土足禁止でこぐまちゃんやうさこちゃんが並ぶ低い低い棚。読み聞かせに向く本のピックアップ。\"手触りでも楽しめる\"特集棚。\"時代を超えて楽しめる100選\"。敬老の日合わせの\"おじいちゃん・おばあちゃん\"特集。中秋の名月合わせの\"お月見\"特集。キュレーションの存在にじんとする。\nとくにじんとするのは、それが売上のために行われているものじゃないからだ（売上のための努力をけなしているのではなく、それらをあまりに沢山見すぎている　ふつうに生きているだけで）。\n続きをみる",
@@ -6590,6 +6583,16 @@
       "siteUrl": "https://note.com/seshiapple",
       "articles": [
         {
+          "id": "https://note.com/seshiapple/n/n2522e16de9eb",
+          "author": null,
+          "description": "最近、神経科学者の濱田太陽さんの紹介で、『知能爆発』を書いたbioshokさんと、「AI暴走」で流行語大賞をとった林央さんにお会いした。\n新しいものに出会えず、スランプというかなんというか、鬱々と過ごしている時期だったこともあって、新鮮な話題をもらえて元気になれた。\n続きをみる",
+          "link": "https://note.com/seshiapple/n/n2522e16de9eb",
+          "publishedOn": "2026-12-03T09:11:05.000Z",
+          "wordCount": 1139,
+          "title": "AI開発停止運動の群像",
+          "imageUrl": "https://assets.st-note.com/production/uploads/images/344199586/rectangle_large_type_2_b9ea9bc07838fbc41ab9e82f0b0f71a9.png?width=800"
+        },
+        {
           "id": "https://note.com/seshiapple/n/n01f1dc7a704b",
           "author": null,
           "description": "ChatGPTを無料で使っていたり、Googleで検索したとき出現するGeminiのようなものにそのまま質問していたりすれば、2026年秋現在においても、AIの発言には誤情報が多くて困ると思うのも無理はない。\nしかし、もうちょい真面目に使おうとすれば（即座にアメリカのAIに課金することを意味しない）、わりと正確かつ安価に、人間には困難なほどの速度と量、勤勉さ（少なくとも私にはできない）でもって検索させることもできる。その詳細を書こうとするとめんどくさいが、検索用のAPIをAIに適切に使わせる（そして、それをAIにレビューさせる）ことは第一歩になるだろう。\n続きをみる",
@@ -6969,6 +6972,21 @@
       "siteUrl": "https://blog.3qe.us/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035347683484",
+          "author": null,
+          "description": "Bash / Zshで利用可能なワザ。\nこういう、同じ文言が&&に挟まれて登場することがよくある:\n% zfs load-key data/foobar && zfs mount data/foobar\n\n\n\nほかにもこんな感じで:\n% mkdir -p foo/bar/baz && cd foo/bar/baz\n\n\n\nzshでは!:$を利用するとシェルヒストリ展開が走って、直前のコマンドの引数を取ってこれるのだが・・・\n% zfs load-key data/foobar\n% zfs mount !:$ # data/foobarに展開される\n\n\n\nこれはヒストリ展開なので、同一コマンド扱いになる&&では利用できない。でも1行で書きたいゆ〜〜\nそこで便利なのが$_である。これは直前に実行されたコマンドの最後の引数に展開される特殊変数である。変数展開なので、ヒストリ展開と違って動的に展開される*1:\n% zfs load-key data/foobar && zfs mount $_ # data/foobarに展開される\n\n\n\n便利だね〜。\nqiita.com\n*1:ヒストリ展開はコマンドの実行前にシェルによって静的に展開されるため、エンターを押す前にTABを押すと展開できる",
+          "link": "https://blog.3qe.us/entry/2026/12/03/014026",
+          "publishedOn": "2026-12-02T16:40:26.000Z",
+          "wordCount": 1488,
+          "title": "$_で直前に実行したコマンドの最後の引数を取れる",
+          "enclosure": {
+            "url": "https://ogimage.blog.st-hatena.com/12921228815713116358/14729835035347683484/1796229626",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://ogimage.blog.st-hatena.com/12921228815713116358/14729835035347683484/1796229626"
+        },
+        {
           "id": "hatenablog://entry/14729835035341371064",
           "author": null,
           "description": "自分はVivaldiで仕事用とプライベート用とでプロファイルを分けている。ふだんは両方のプロファイルのウィンドウを同時に開いて使っている。\nところが、SlackやターミナルからURLを開くと、そのとき最後に触っていたプロファイルで開いてしまう。また、ディスプレイを複数枚つないでいるときは、別の画面にあるVivaldiのウィンドウでURLが開いてしまうこともある。プライベートのウィンドウに仕事のURLが開くたびに、タブを移しかえる必要があり、困っていた。\nありがたいことに、既定ブラウザのプロファイルを固定したら解決したので、メモしておく。\n環境はLinuxで、ディストリビューションはopenSUSE、デスクトップ環境はGNOME 48 (Wayland)を使っている。\nまた、この記事はClaudeが下書きを書いたものを、全面的に校閲して作成された。\n既定ブラウザの起動コマンドを確認する\nプロファイルを指定したdesktopファイルを作る\n補足\n既定ブラウザの起動コマンドを確認する\n既定のブラウザはXDGで定義されているため、xdg-settingsを利用すればどのブラウザが既定になっているか確認できる。\n$ xdg-settings get default-web-browser\nvivaldi-stable.desktop\nまた、このファイルは/usr/share/applications/ などに定義されている。\nwiki.archlinux.jp\nこのdesktopファイル（/usr/share/applications/vivaldi-stable.desktop）のExecを見ると、プロファイルを指定していない。\nExec=/usr/bin/vivaldi-stable %U\nプロファイルを指定せずに起動すると、Vivaldiは最後に使ったプロファイルで開くようだ。…",
@@ -7264,16 +7282,6 @@
           "wordCount": 168,
           "title": "mozaic.fm v4 リリースノート #1 - 概要編",
           "imageUrl": "https://blog.jxck.io/assets/img/jxck.600x600.png"
-        },
-        {
-          "id": "https://blog.jxck.io/entries/2026-09-05/web-together.html",
-          "author": null,
-          "description": "W3C Japan が創設 30 周年ということで、記念イベントが開催された。W3C Japan 30 周年記念イベント - Web Together - connpasshttps://w3c-japan.connpass.com/event/402633/最後のパネルで、村井先生、夏野さん、瀧田さんと Web について議論する時間を頂いた。",
-          "link": "https://blog.jxck.io/entries/2026-09-05/web-together.html",
-          "publishedOn": "2026-09-05T00:00:00.000Z",
-          "wordCount": null,
-          "title": "W3C Japan 30 周年記念パネルのモデレートをした #web_together",
-          "imageUrl": null
         }
       ]
     },
@@ -7848,6 +7856,36 @@
       "feedUrl": "https://gamegaz.com/feed/",
       "siteUrl": "https://gamegaz.com",
       "articles": [
+        {
+          "id": "https://gamegaz.com/?p=46654",
+          "author": "mamosuke",
+          "description": "SIEJAが、PlayStation 4 システムソフトウェア バージョン 14.04をリリースしていました。→→→この記事の続きを読む\nPlayStation 4 システムソフトウェア バージョン 14.04 first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026120346654/",
+          "publishedOn": "2026-12-03T07:43:33.000Z",
+          "wordCount": 1717,
+          "title": "PlayStation 4 システムソフトウェア バージョン 14.04",
+          "imageUrl": "https://gamegaz.com/wp-content/uploads/PS4-update.png"
+        },
+        {
+          "id": "https://gamegaz.com/?p=46651",
+          "author": "mamosuke",
+          "description": "SIEJAが、PS5システムソフトウェアアップデート バージョン26.08-14.40.00をリリースしていました。→→→この記事の続きを読む\nPS5システムソフトウェア バージョン26.08-14.40.00 first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026120346651/",
+          "publishedOn": "2026-12-03T07:39:17.000Z",
+          "wordCount": 1710,
+          "title": "PS5システムソフトウェア バージョン26.08-14.40.00",
+          "imageUrl": "https://gamegaz.com/wp-content/uploads/PS5-SystemSoftware-update.png"
+        },
+        {
+          "id": "https://gamegaz.com/?p=46647",
+          "author": "mamosuke",
+          "description": "aks796氏がPS Vita向けのゲームやHomebrewをNintendo Switch 1でネイティブ起動することができるVista v1.0.0-rc1をリリースしていました。→→→この記事の続きを読む\nVitaのゲームをSwitch 1でネイティブ起動 Vista by aks796 first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026120246647/",
+          "publishedOn": "2026-12-02T12:27:19.000Z",
+          "wordCount": 1739,
+          "title": "VitaのゲームをSwitch 1でネイティブ起動 Vista by aks796",
+          "imageUrl": "https://gamegaz.com/wp-content/uploads/Vista.jpg"
+        },
         {
           "id": "https://gamegaz.com/?p=46643",
           "author": "mamosuke",
@@ -9357,36 +9395,6 @@
           "wordCount": null,
           "title": "GameGaz Daily 2026.9.6",
           "imageUrl": null
-        },
-        {
-          "id": "https://gamegaz.com/?p=46045",
-          "author": "mamosuke",
-          "description": "Nintendo Direct 2026.9.9,東京ゲームショウ2026にPlayStation出展,ShikiPad v5.3,ShadowMountPlus 1.7alpha13fix1,Spectrum Library 1.4.4,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.04-2020),DVRPwned v2.0.0,MemDBG nightly [2026-09-04-gc5ed6b8],Breeze beta118.02,NXStation v1.0,NXStationB V1.1.1 First Boot Fix,DoomRPG-RE v1.0.6,Azahar 2126.1-rc3,PCSX2 v2.9.30,nullDC4Wii alpha0.67,RustyNES v2.6.15,ARMSX2 2.6.8,shadPS4 Pre-release-shadPS4-2026-09-04-22fb56d,shadNet 2026-09-04-db352d8,KytyPS5 2026-09-04-dd9ecd5,xenia 577fb8e_canary_experimental,ReXGlue SDK Nightly 0.10.0.5-dev.g0c7b01a→→→この記事の続きを読む\nGameGaz Daily 2026.9.5 first appeared on 大人のためのゲーム講座.",
-          "link": "https://gamegaz.com/2026090546045/",
-          "publishedOn": "2026-09-04T23:28:14.000Z",
-          "wordCount": null,
-          "title": "GameGaz Daily 2026.9.5",
-          "imageUrl": null
-        },
-        {
-          "id": "https://gamegaz.com/?p=46041",
-          "author": "mamosuke",
-          "description": "couldbeautism氏がHackeroneにPS5/PS4の最新ファームウェアをJailbreakできる脆弱性を報告したと公表していました。→→→この記事の続きを読む\nPS4とPS5の最新ファームウェアに対応したカーネルexploit またHackeroneへ報告 first appeared on 大人のためのゲーム講座.",
-          "link": "https://gamegaz.com/2026090446041/",
-          "publishedOn": "2026-09-04T01:46:38.000Z",
-          "wordCount": 1737,
-          "title": "PS4とPS5の最新ファームウェアに対応したカーネルexploit またHackeroneへ報告",
-          "imageUrl": "https://gamegaz.com/wp-content/uploads/hackerone.jpg"
-        },
-        {
-          "id": "https://gamegaz.com/?p=46038",
-          "author": "mamosuke",
-          "description": "State of Play,PS5-Dump-Image-Converter v1.9.5,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.03-2020),rom-converto v0.21.0,NX Plaza​ 0.5.0,Breeze beta118.01,vc64_240p v1.0,nullDC4Wii alpha0.66,PCSX2 v2.9.24,ARMSX2 nightly 20260903 (5fd85d7fc9),EmuCoreX v0.3.8,ARMSX3 0.9.6,shadPS4 Pre-release-shadPS4-2026-09-03-2eca0b5,shadNet 2026-09-03-d7359b8,KytyPS5 2026-09-03-c2189de,Vita3K Build: 4075,Vita3K-nx 1.1.0,xenia 4d8b3d6_canary_experimental→→→この記事の続きを読む\nGameGaz Daily 2026.9.4 first appeared on 大人のためのゲーム講座.",
-          "link": "https://gamegaz.com/2026090446038/",
-          "publishedOn": "2026-09-04T01:43:39.000Z",
-          "wordCount": 1771,
-          "title": "GameGaz Daily 2026.9.4",
-          "imageUrl": "https://gamegaz.com/wp-content/uploads/GameGaz-Daily.png"
         }
       ]
     },
@@ -9532,6 +9540,26 @@
       "feedUrl": "https://www.publickey1.jp/atom.xml",
       "siteUrl": "https://www.publickey1.jp/",
       "articles": [
+        {
+          "id": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+          "author": null,
+          "description": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE...",
+          "link": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
+          "publishedOn": "2026-12-02T15:55:58.000Z",
+          "wordCount": null,
+          "title": "AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+          "author": null,
+          "description": "Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for...",
+          "link": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+          "publishedOn": "2026-12-02T15:53:35.000Z",
+          "wordCount": null,
+          "title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+          "imageUrl": null
+        },
         {
           "id": "https://www.publickey1.jp/blog/26/awsamazon_ergoai.html",
           "author": null,
