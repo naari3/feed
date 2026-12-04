@@ -2,10 +2,61 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-03T14:00:11.695Z</updated>
+    <updated>2026-12-04T08:27:47.869Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[『星のカービィ ワールドビヨンド』はキーカード 性能？コスト？もしかして対策？]]></title>
+        <id>https://gamegaz.com/?p=46658</id>
+        <link href="https://gamegaz.com/2026120446658/"/>
+        <updated>2026-12-04T08:20:59.000Z</updated>
+        <summary type="html"><![CDATA[任天堂が、Nintendo Switch 2ソフト『星のカービィ ワールドビヨンド』のパッケージ版をキーカードで発売すると発表していました。→→→この記事の続きを読む
+『星のカービィ ワールドビヨンド』はキーカード 性能？コスト？もしかして対策？ first appeared on 大人のためのゲーム講座.]]></summary>
+        <author>
+            <name>mamosuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rex は何が新しいのか]]></title>
+        <id>hatenablog://entry/14729835035348460086</id>
+        <link href="https://blog.nishimu.land/entry/2026/12/04/171924?utm_source=feed"/>
+        <updated>2026-12-04T08:19:24.000Z</updated>
+        <summary type="html"><![CDATA[12月3日、Rex がついに一般公開されました。
+
+Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://t.co/Us2sbbxR35 pic.twitter.com/I0kldUxAIo
+— Mitchell Hashimoto (@mitchellh) 2026年12月3日
+   
+Rex の新しさは、速いターミナルや使いやすい tmux にあるのではなく、常駐するセッションサーバーの上に種類の違う「ブロック」を載せる基盤にあります。いま画面に見えるのはほとんどターミナルなのだけれど、作っている側はターミナルを最初のアプリの一つとして扱っています。
+共同創業者の Mitchell Hashimoto 氏は、一般公開の日の Hacker News のコメントでこう書いています。
+the Rex Server has no concept of a terminal. There's nothing directly in the Rex Server that has ANY awareness of terminals, ptys, vt streams, etc. Terminals are just an application (we call it a "block") in our platform.
+
+
+Rex のサーバーにはターミナルという概念がない。サーバーの中に、ターミナルや pty や VT のストリームを知っている部分は一つもな…]]></summary>
+        <author>
+            <name>ちなみに</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能]]></title>
+        <id>https://www.publickey1.jp/blog/26/awspostgresql.html</id>
+        <link href="https://www.publickey1.jp/blog/26/awspostgresql.html"/>
+        <updated>2026-12-03T15:34:06.000Z</updated>
+        <summary type="html"><![CDATA[Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now...]]></summary>
+        <author>
+            <name>Publickey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ]]></title>
+        <id>https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</id>
+        <link href="https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html"/>
+        <updated>2026-12-03T15:29:28.000Z</updated>
+        <summary type="html"><![CDATA[Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...]]></summary>
+        <author>
+            <name>Publickey</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[音MADの感想の散文　1.ドナルドを信仰風化曲【ネイティブフェイス】]]></title>
         <id>hatenablog://entry/14729835035335081733</id>
@@ -12032,47 +12083,6 @@ GameGaz Daily 2026.9.6 first appeared on 大人のためのゲーム講座.]]></
 www.youtube.com]]></summary>
         <author>
             <name>あーさん日記</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[monome]]></title>
-        <id>https://monome.org/news/260905.html</id>
-        <link href="https://monome.org/"/>
-        <updated>2026-09-05T16:11:11.000Z</updated>
-        <summary type="html"><![CDATA[09/05/26
-after september 10 will we pause shipping until october.]]></summary>
-        <author>
-            <name>monome</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[勉強動画]]></title>
-        <id>hatenablog://entry/14945776032074140277</id>
-        <link href="https://akkera102.hatenablog.com/entry/2026/09/05/204538"/>
-        <updated>2026-09-05T11:45:38.000Z</updated>
-        <summary type="html"><![CDATA[面白い話をわかりやすくまとめてくださってありがたいですね。もっと見たいという私みたいなタイプはきっと少数派なんだろなあ。
-www.youtube.com]]></summary>
-        <author>
-            <name>あーさん日記</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[タイトル：『波形の上で待つ男たち』]]></title>
-        <id>https://otomad.jp/?p=771</id>
-        <link href="https://otomad.jp/archives/771"/>
-        <updated>2026-09-05T07:15:41.000Z</updated>
-        <summary type="html"><![CDATA[※生成AIが不条理演劇をつくれるか試すために、音MAD作者をテーマにGeminiに不条理演劇を書かせてみました。その内容を記録。アイキャッチもGemini産 【登場人物】 【舞台】 薄暗い六畳間。中央の机の上に巨大なモニ […]]]></summary>
-        <author>
-            <name>ubu_chinchilla</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[仕様記述と決定記録をエージェントに渡すためのリポジトリ構成]]></title>
-        <id>6a9bbb54eba6c30001043cd6</id>
-        <link href="https://blog.lai.so/agentic-workflow/"/>
-        <updated>2026-09-05T06:54:02.000Z</updated>
-        <author>
-            <name>laiso</name>
         </author>
     </entry>
     <entry>

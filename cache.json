@@ -433,21 +433,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032074426264/1788670105"
-        },
-        {
-          "id": "hatenablog://entry/14945776032074140277",
-          "author": null,
-          "description": "面白い話をわかりやすくまとめてくださってありがたいですね。もっと見たいという私みたいなタイプはきっと少数派なんだろなあ。\nwww.youtube.com",
-          "link": "https://akkera102.hatenablog.com/entry/2026/09/05/204538",
-          "publishedOn": "2026-09-05T11:45:38.000Z",
-          "wordCount": 512,
-          "title": "勉強動画",
-          "enclosure": {
-            "url": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032074140277/1788608738",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032074140277/1788608738"
         }
       ]
     },
@@ -787,6 +772,21 @@
       "feedUrl": "https://blog.nishimu.land/rss",
       "siteUrl": "https://blog.nishimu.land/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035348460086",
+          "author": null,
+          "description": "12月3日、Rex がついに一般公開されました。\n\nMeet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. https://t.co/Us2sbbxR35 pic.twitter.com/I0kldUxAIo\n— Mitchell Hashimoto (@mitchellh) 2026年12月3日\n   \nRex の新しさは、速いターミナルや使いやすい tmux にあるのではなく、常駐するセッションサーバーの上に種類の違う「ブロック」を載せる基盤にあります。いま画面に見えるのはほとんどターミナルなのだけれど、作っている側はターミナルを最初のアプリの一つとして扱っています。\n共同創業者の Mitchell Hashimoto 氏は、一般公開の日の Hacker News のコメントでこう書いています。\nthe Rex Server has no concept of a terminal. There's nothing directly in the Rex Server that has ANY awareness of terminals, ptys, vt streams, etc. Terminals are just an application (we call it a \"block\") in our platform.\n\n\nRex のサーバーにはターミナルという概念がない。サーバーの中に、ターミナルや pty や VT のストリームを知っている部分は一つもな…",
+          "link": "https://blog.nishimu.land/entry/2026/12/04/171924?utm_source=feed",
+          "publishedOn": "2026-12-04T08:19:24.000Z",
+          "wordCount": 1249,
+          "title": "Rex は何が新しいのか",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/09bfcbcacd6746edd22d84ac8e4b2802f9dc170d/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261204%2F20261204163134.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/09bfcbcacd6746edd22d84ac8e4b2802f9dc170d/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261204%2F20261204163134.png"
+        },
         {
           "id": "hatenablog://entry/14729835035346420844",
           "author": null,
@@ -7409,16 +7409,6 @@
           "wordCount": null,
           "title": "2026年8月のニュースレター運用ふりかえり",
           "imageUrl": null
-        },
-        {
-          "id": "6a9bbb54eba6c30001043cd6",
-          "author": "laiso",
-          "description": "",
-          "link": "https://blog.lai.so/agentic-workflow/",
-          "publishedOn": "2026-09-05T06:54:02.000Z",
-          "wordCount": null,
-          "title": "仕様記述と決定記録をエージェントに渡すためのリポジトリ構成",
-          "imageUrl": null
         }
       ]
     },
@@ -7856,6 +7846,16 @@
       "feedUrl": "https://gamegaz.com/feed/",
       "siteUrl": "https://gamegaz.com",
       "articles": [
+        {
+          "id": "https://gamegaz.com/?p=46658",
+          "author": "mamosuke",
+          "description": "任天堂が、Nintendo Switch 2ソフト『星のカービィ ワールドビヨンド』のパッケージ版をキーカードで発売すると発表していました。→→→この記事の続きを読む\n『星のカービィ ワールドビヨンド』はキーカード 性能？コスト？もしかして対策？ first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026120446658/",
+          "publishedOn": "2026-12-04T08:20:59.000Z",
+          "wordCount": 1735,
+          "title": "『星のカービィ ワールドビヨンド』はキーカード 性能？コスト？もしかして対策？",
+          "imageUrl": "https://gamegaz.com/wp-content/uploads/Nintendo-Switch-2_C.png"
+        },
         {
           "id": "https://gamegaz.com/?p=46654",
           "author": "mamosuke",
@@ -9481,16 +9481,6 @@
           "wordCount": null,
           "title": "monome",
           "imageUrl": null
-        },
-        {
-          "id": "https://monome.org/news/260905.html",
-          "author": null,
-          "description": "09/05/26\nafter september 10 will we pause shipping until october.",
-          "link": "https://monome.org/",
-          "publishedOn": "2026-09-05T16:11:11.000Z",
-          "wordCount": null,
-          "title": "monome",
-          "imageUrl": null
         }
       ]
     },
@@ -9510,18 +9500,7 @@
       "title": "音MADとその周辺",
       "feedUrl": "https://otomad.jp/feed",
       "siteUrl": "https://otomad.jp",
-      "articles": [
-        {
-          "id": "https://otomad.jp/?p=771",
-          "author": "ubu_chinchilla",
-          "description": "※生成AIが不条理演劇をつくれるか試すために、音MAD作者をテーマにGeminiに不条理演劇を書かせてみました。その内容を記録。アイキャッチもGemini産 【登場人物】 【舞台】 薄暗い六畳間。中央の机の上に巨大なモニ […]",
-          "link": "https://otomad.jp/archives/771",
-          "publishedOn": "2026-09-05T07:15:41.000Z",
-          "wordCount": null,
-          "title": "タイトル：『波形の上で待つ男たち』",
-          "imageUrl": null
-        }
-      ]
+      "articles": []
     },
     {
       "title": "r7kamura.com",
@@ -9540,6 +9519,26 @@
       "feedUrl": "https://www.publickey1.jp/atom.xml",
       "siteUrl": "https://www.publickey1.jp/",
       "articles": [
+        {
+          "id": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+          "author": null,
+          "description": "Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now...",
+          "link": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+          "publishedOn": "2026-12-03T15:34:06.000Z",
+          "wordCount": 1496,
+          "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+          "imageUrl": "https://www.publickey1.jp/2026/QrNbZKkH.jpg"
+        },
+        {
+          "id": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+          "author": null,
+          "description": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表...",
+          "link": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+          "publishedOn": "2026-12-03T15:29:28.000Z",
+          "wordCount": 1492,
+          "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+          "imageUrl": "https://www.publickey1.jp/2026/awsaifactories-openai-anthropic-ann02.png"
+        },
         {
           "id": "https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html",
           "author": null,
