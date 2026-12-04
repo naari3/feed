@@ -418,21 +418,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032074886818/1788770304"
-        },
-        {
-          "id": "hatenablog://entry/14945776032074426264",
-          "author": null,
-          "description": "The DSPico IR is a next-generation Nintendo DS flash cart powered by the Raspberry Pi RP2350. \nwww.youtube.com",
-          "link": "https://akkera102.hatenablog.com/entry/2026/09/06/134825",
-          "publishedOn": "2026-09-06T04:48:25.000Z",
-          "wordCount": 544,
-          "title": "DSPico IR",
-          "enclosure": {
-            "url": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032074426264/1788670105",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032074426264/1788670105"
         }
       ]
     },
@@ -772,6 +757,21 @@
       "feedUrl": "https://blog.nishimu.land/rss",
       "siteUrl": "https://blog.nishimu.land/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035348578415",
+          "author": null,
+          "description": "この記事は趣アドベントカレンダーの5日目です。\n昨日は motoki yoan さんの「なにか」でした。投稿お待ちしています！\nClaude の日本語の回答に、たまたま 5・7・5 になっている一節があれば拾って、入力欄の上に吹き出しで出す Mods を作りました。\nMods は Claude Code の見た目と動きを変えられるプラグインです。\ngithub.com\n実際に出たのがこれです。作ったことを完全に忘れていたのですがふいに一句詠んでくれました。\n\n次にプロンプトを送ると消えます。仕事の役にはまったく立たないのが良いところです。\n入れ方\nClaude Code の入力欄で次を実行します。\n/plugin install haiku --marketplace Sixeight/claude-mods\nデスクトップアプリでは吹き出しの代わりにトーストで知らせます。\n句の見つけ方\n俳句の抽出は先人たちの知恵を拝借しました。\n回答からコードや URL、Markdown の記号を除いた地の文を Haiku モデルに渡し、文節で区切って読みを付けてもらいます。\nあとは読みのモーラ数を数えて、一つの文の中で文節の切れ目どおり 5・7・5 に分かれる並びを探すだけです。\nHaiku で俳句を探している。\nただこれだけだと「描かれ」のような連用形で終わる、締まらない句まで拾ってしまいます。\n最後の文節で文を終えられないもの、括弧が閉じてないもの、原文にない表記が混じったものは捨てています。\n日本語の回答が終わるたびに Haiku モデルを1回呼ぶので、そのぶん料金はかかります（サブエージェントの回答と中断した回答では呼びません）。\npr-tracker と一緒に\n同じリポジトリにある pr-tracker と一緒に使うとかわいいです。\ngithub.com\npr-tracker はセッションで作った PR の CI、レビュー、マージの状態を、入力欄の上の帯に出す Mods です。\n帯ではドット絵の Clawd が作業に合わせて動き、話しかけてきます。\n俳句の吹き出しも同じ入力欄の上に出るので、Clawd の横に一句が並びます。\n明日は Tomochika Hara さんの「何か書く」です。楽しみですね！",
+          "link": "https://blog.nishimu.land/entry/2026/12/05/000000?utm_source=feed",
+          "publishedOn": "2026-12-04T15:00:00.000Z",
+          "wordCount": 407,
+          "title": "Claude の回答に隠れた俳句を拾う",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/6806d06d14799053e81f2599a08c0085ac8f5dbe/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261204%2F20261204215802.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/6806d06d14799053e81f2599a08c0085ac8f5dbe/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261204%2F20261204215802.png"
+        },
         {
           "id": "hatenablog://entry/14729835035348460086",
           "author": null,
@@ -1949,6 +1949,21 @@
       "siteUrl": "https://crabgot.hatenablog.com/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035348507672",
+          "author": null,
+          "description": "オウッ！！\n\nいくぞ！\n \n・エバーグリーン\nyoutu.be\nめちゃくちゃいいね……\nめちゃくちゃいい……\nどうやら1025（+3）匹いるらしいし、とにかく30周年はこの数字でやっていくぞという気概を感じるね。とにかくポケモンがよく動く！ポワルンが晴れにするシーンが特に好きだ……\n拾い方も素晴らしくて、各世代のライドポケモンとかアニポケとか点字とかポケスタとか……すごいとこからネタ見つけてくるな！？みたいなのが多い……\nあと結構良い位置でサワムラー出てきてめちゃ嬉しかったね。\n \n・絵\n趣味絵やってなさすぎる。ずっと原稿してた。\nもっと落書きやりてえよ……\n \n・ウワサ\n \n\n大先輩はバターやマーガリンを直接食べてそう\n2012年9月4日\n\n\nいまここが聖地になってるらしいんだけど結構リプライ見てぎょっとするというか、リアルな時の流れとか認識の差みたいなの感じて、ぎょっとしてる\n \n・2026年\n各種サービスでまとめみたいなのが出てる。\n例によってニコニコでも一番視聴したユーザーが出てきたんだけど\n\nまたかよ！！3年連続とかじゃない？\n\n\nSpotifyはこうだった。確かに。\n\n \n・AI\n結局AI使ってる浅はかさがダルいってのが今の俺に起こりがちなストレスの結論なんだけど、いずれジブリっぽい自画像をアイコンにしてるおじさんを許せる日が来るのか、もしくは発展によってその違和感すら薄れていくのかって感じ\n後者のほうが速いと思います\n \n・ノーコメもありや\n\nみんなマジでAOCの精神見習ったほうが良いよ\n悪いオタクがずっと騒いでる\n \n・今週の良かった動画\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\n \nそんな感じかな！\n \nあとアドカレ参加してたわ\ncrabgot.hatenablog.com\n \nじゃ！",
+          "link": "https://crabgot.hatenablog.com/entry/2026/12/04/184733",
+          "publishedOn": "2026-12-04T09:47:33.000Z",
+          "wordCount": 465,
+          "title": "【2026年12月-1】ノーコメもありや",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/b5b0a0b6556ae4e17fcb8b63424b5bdc06ebb28c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20261204%2F20261204175537.jpg",
+            "type": "image/jpeg",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/b5b0a0b6556ae4e17fcb8b63424b5bdc06ebb28c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20261204%2F20261204175537.jpg"
+        },
+        {
           "id": "hatenablog://entry/14729835035347640304",
           "author": null,
           "description": "www.nicovideo.jp\n（※性的な要素を含む動画です）\n \n adventar.org\nアドベントカレンダーにも参加しています。\n \nイサキについて解説する。\n \nこの動画を作った8月は夏休みの自由研究ということでセリフ合わせについて研究しよう、というコンセプトのチャンネルをやっていたのだが……結局のところ何も詳しいことを語れなかった。見ての通り今日に至るまで記事にもしていない。これは偏にセンスに頼り切ってる部分もあるし、言葉にすることをサボってるのもある。不甲斐ない。ここではイサキを作る際に何を考えていたか解説していく。俺に任せてください。\n \n・構成\n使用曲：Smoked Turkey Rag\nストックしていた作りたい曲の一つだった。あとからタグ検索で他にも動画があることを知ったが、これを知っていたら多少作りに変化があったかもしれないのでここは無知で助かったかも。（ドリアンドリアンドリアンドリアンドリアンドリアンドリアンドリアン！！はめっちゃいい動画だよ）\nセリフ合わせが楽しい曲としてはラグタイムは最適だった。イサキは淡々と読み上げる音声なので曲側で変化の大きいものを選んでギャップを作れたらいいなと考えていた。\n \n原曲尺は1分半。ちょっと削ってるかもしれない。\n\n削ってた。ラスサビで間に合わせるように切り取るのはよくやる。楽曲の一番盛り上がる箇所は後ろにあるので。\nイサキの本編が2分あるのでちょうど収まるかな…という目算。この目算というのがまさに感覚の話なのだが、こういう一発ネタ系の動画だと使える素材量は把握しやすいので、実際に波形を並べて原曲尺に対してどれくらい埋められるかの差を見ておくと良い。当然、肉声や話し声は単語・文節などに空白が発生する。そこを取り除いたのが実際に埋められる幅になる。\nちなみにこの音声はサビ前で尺が足りなくなり「イク～～」を連呼する…",
@@ -2285,6 +2300,21 @@
       "feedUrl": "https://hardshopper.hatenablog.com/rss",
       "siteUrl": "https://hardshopper.hatenablog.com/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035348645404",
+          "author": null,
+          "description": "どうも、ジャパネットの商品が本当に安いのかを調べるのが趣味の僕です。\n \n今日のジャパネットチャレンジデーは、ダイキンの加湿空気清浄機でした。\n \n\n（ジャパネット公式サイトより）\n \nダイキン 加湿ストリーマ空気清浄機（MCKJT456A）\n \n「本日限り33%OFF」で、送料を入れて約4万円。\nウイルスや乾燥が気になる季節なので、ちょうど買い替えを考えていた人も多いと思います。\n \nただ、この型番で価格.comを検索しても、この空気清浄機は出てきませんでした。\nジャパネットの仕様欄にも「ジャパネットオリジナル」と書かれています。\n \nでは、これは市販のダイキンのどの空気清浄機に近いのか。\nそして、本当に安いのか。\n調べていくと、交換用フィルターの型番から、思わぬ「兄弟」が見つかりました。\n \nジャパネットのダイキン空気清浄機(MCKJT456A)の正体は？交換フィルターが市販の最新モデルと同じ型番\nまず、ジャパネットの仕様欄です。\n \n\n（ジャパネット公式サイトより）\n \n発売日は2026年12月1日。\n高さ70cm、幅と奥行が27cmの、細長いタワー型です。\n \nダイキンの公式サイトで同じ大きさの空気清浄機を探すと、市販の「スリムタワー型」が、ちょうど同じ高さ70cm・幅27cm・奥行27cm・重さ9.5kgでした。\n今ダイキンの一覧に載っているのは、加湿の強さで分けた「55タイプ」と「50タイプ」の2つです。\n \nただ、大きさが同じだけでは、中身が同じとは言えません。\nそこで役に立ったのが、ジャパネットの「よくある質問」に書かれていた交換部品の型番です。\n \n\n（ジャパネット公式サイトより）\n \n集じんフィルター、脱臭フィルター、加湿フィルター、ストリーマユニットの4つです。\nこれを、ダイキン公式サイトの仕様一覧の「交換用」の欄と見比べてみました。\n \n\n（ダイキン…",
+          "link": "https://hardshopper.hatenablog.com/entry/mckjt456a",
+          "publishedOn": "2026-12-04T16:29:00.000Z",
+          "wordCount": null,
+          "title": "【チャレンジデー】ジャパネットのダイキン加湿空気清浄機(MCKJT456A)の正体は？フィルターが同じ市販の最新モデルと値段を比較",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/810f193473e8a4dc52d202270e4b7e3a5b19d69c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20261205%2F20261205012519.jpg",
+            "type": "image/jpeg",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/810f193473e8a4dc52d202270e4b7e3a5b19d69c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20261205%2F20261205012519.jpg"
+        },
         {
           "id": "hatenablog://entry/14729835035342723349",
           "author": null,
@@ -7846,6 +7876,16 @@
       "feedUrl": "https://gamegaz.com/feed/",
       "siteUrl": "https://gamegaz.com",
       "articles": [
+        {
+          "id": "https://gamegaz.com/?p=46662",
+          "author": "mamosuke",
+          "description": "HackeroneのPlayStation部門でpyus3r氏とpoket氏がカーネルexploit級となる報奨金1万ドルを獲得していました。→→→この記事の続きを読む\nHackeroneでまた1万ドル報奨金続出 first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026120446662/",
+          "publishedOn": "2026-12-04T12:45:07.000Z",
+          "wordCount": null,
+          "title": "Hackeroneでまた1万ドル報奨金続出",
+          "imageUrl": null
+        },
         {
           "id": "https://gamegaz.com/?p=46658",
           "author": "mamosuke",
