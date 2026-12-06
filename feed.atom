@@ -2,10 +2,44 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-05T23:32:54.547Z</updated>
+    <updated>2026-12-06T04:35:12.052Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Wasm Component Model の現在地]]></title>
+        <id>hatenablog://entry/14729835035349527199</id>
+        <link href="https://gfx.hatenablog.com/entry/2026/12/06/111808"/>
+        <updated>2026-12-06T02:18:08.000Z</updated>
+        <summary type="html"><![CDATA[WebAssembly / Wasm - Qiita Advent Calendar 2026 - Qiita の 12月2日のぶんです。
+この記事は、WebAssembly Component Model（以下 CM）の設計を、core wasm は知っているけれど CM は名前しか知らない人向けに紹介するものです。
+サンプルコードには、CM をだいたい実装している言語 Wado を使います。Wado は Wasm GC と CM を前提に設計された言語で、Rust + TypeScript です。Wado は CM の摩擦のいくつかに独自の対処をしているので、それも合わせて紹介します。
+記事の読み方
+事実にはできるだけ出典をつけました。「仕様」は WebAssembly/component-model の design/mvp/ 以下を指します（2026年11月18日のコミット 585526a 時点）。
+「手元で確認」とあるものは、Wado（コミット 63edc3636、2026年12月1日）と、それが組み込んでいる wasmtime 51.0.0 で実際に動かした結果です。
+筆者の意見や推測には「（筆者の意見）」「（推測）」と書き添えています。
+情報は 2026年12月1日時点のものです。
+現在地
+CM は WASI の "Developer Preview" リリースとして段階的に出荷されています（component-model の README）。
+
+
+WASI 0.2.0: CM を土台にした最初のリリースです。型、resource、WIT が入りました。2024年1月末のリリースです（wasi.dev）。
+WASI 0.3.0: async 関数、stream、future が入りました。WASI サブグループによる批准は、2026年6月11日付の Bytec…]]></summary>
+        <author>
+            <name>Islands in the byte stream</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PS5のディスク容量解析ツール ps5-disk-space-analyzer by igorwojda]]></title>
+        <id>https://gamegaz.com/?p=46677</id>
+        <link href="https://gamegaz.com/2026120646677/"/>
+        <updated>2026-12-06T01:38:22.000Z</updated>
+        <summary type="html"><![CDATA[igorwojda氏がPS5でどのゲームやフォルダがディスクの容量を消費しているのかを解析することができるペイロードps5-disk-space-analyzerをリリースしていました。→→→この記事の続きを読む
+PS5のディスク容量解析ツール ps5-disk-space-analyzer by igorwojda first appeared on 大人のためのゲーム講座.]]></summary>
+        <author>
+            <name>mamosuke</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[GameGaz Daily 2026.12.5]]></title>
         <id>https://gamegaz.com/?p=46668</id>
@@ -12059,16 +12093,6 @@ GameGaz Daily 2026.9.9 first appeared on 大人のためのゲーム講座.]]></
 GameGaz Daily 2026.9.8 first appeared on 大人のためのゲーム講座.]]></summary>
         <author>
             <name>mamosuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[HTMX 4.0正式リリース。内部実装がXHRからfetchに移行しStreaming HTMLが可能に、属性はデフォルトで子要素に継承されないように変更など]]></title>
-        <id>https://www.publickey1.jp/blog/26/htmx_40xhrfetchstreaming_html.html</id>
-        <link href="https://www.publickey1.jp/blog/26/htmx_40xhrfetchstreaming_html.html"/>
-        <updated>2026-09-07T15:39:27.000Z</updated>
-        <summary type="html"><![CDATA[HTMLに属性を追加するだけで、Webページにサーバと連動した動的なアプリケーションの機能を追加できるJavaScriptライブラリ「HTMX」の最新バージョンとなる「HTMX 4.0」正式版のリリースが発表されました。 very happ...]]></summary>
-        <author>
-            <name>Publickey</name>
         </author>
     </entry>
     <entry>

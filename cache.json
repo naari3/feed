@@ -2222,6 +2222,21 @@
       "siteUrl": "https://gfx.hatenablog.com/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035349527199",
+          "author": null,
+          "description": "WebAssembly / Wasm - Qiita Advent Calendar 2026 - Qiita の 12月2日のぶんです。\nこの記事は、WebAssembly Component Model（以下 CM）の設計を、core wasm は知っているけれど CM は名前しか知らない人向けに紹介するものです。\nサンプルコードには、CM をだいたい実装している言語 Wado を使います。Wado は Wasm GC と CM を前提に設計された言語で、Rust + TypeScript です。Wado は CM の摩擦のいくつかに独自の対処をしているので、それも合わせて紹介します。\n記事の読み方\n事実にはできるだけ出典をつけました。「仕様」は WebAssembly/component-model の design/mvp/ 以下を指します（2026年11月18日のコミット 585526a 時点）。\n「手元で確認」とあるものは、Wado（コミット 63edc3636、2026年12月1日）と、それが組み込んでいる wasmtime 51.0.0 で実際に動かした結果です。\n筆者の意見や推測には「（筆者の意見）」「（推測）」と書き添えています。\n情報は 2026年12月1日時点のものです。\n現在地\nCM は WASI の \"Developer Preview\" リリースとして段階的に出荷されています（component-model の README）。\n\n\nWASI 0.2.0: CM を土台にした最初のリリースです。型、resource、WIT が入りました。2024年1月末のリリースです（wasi.dev）。\nWASI 0.3.0: async 関数、stream、future が入りました。WASI サブグループによる批准は、2026年6月11日付の Bytec…",
+          "link": "https://gfx.hatenablog.com/entry/2026/12/06/111808",
+          "publishedOn": "2026-12-06T02:18:08.000Z",
+          "wordCount": 4123,
+          "title": "Wasm Component Model の現在地",
+          "enclosure": {
+            "url": "https://ogimage.blog.st-hatena.com/13208692334729887881/14729835035349527199/1796523670",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://ogimage.blog.st-hatena.com/13208692334729887881/14729835035349527199/1796523670"
+        },
+        {
           "id": "hatenablog://entry/14729835035332000103",
           "author": null,
           "description": "original.connpass.com #自作言語会\n発表資料:\nWado - Wasm の能力を完全に引き出すためのプログラミング言語\nまあ10minでは語りきれませんでしたけどね。\nしかし考えてみると自作プログラミング言語に関心のある人たちばかりあの場に数十人いたのはすごいことで、また何人かは実際に自作もしているということでした。ぐぐってみるとさらに世界でも自作プログラミング言語が大いに増えてきていて、まさに「趣味プログラミングの一大分野」といってもいい流行りっぷりだと思います。すべてagentic codingのおかげですね。\n大変もりあがって楽しかったです。またやりたい。あわせて、他の自作言語をみたり当日の質疑をやって考えたことを補足しておきます。\nなぜ WebAssembly なのか？\nWasm、自作言語界隈で大人気ですね。これの理由はいくつかあると思いますが、ぼくの場合はこんな感じです:\n安全性\nまず処理系を作ろうと思うときの選択肢は、自分でassemblyを吐かせるか、LLVMにのるか、craneliftにのるか、JVMに乗るか、wasmか、自作VM（インタプリタ）かといったところだと思います。\nところが昨今のAI攻撃圧（ブラック・オクトーバー）をみると、そもそも機械語を成果物として出すの相当な覚悟が必要ではないかという気がししているのです。少なくとも「プロダクトでも使えるレベルにしてやる！」という気持ちがあるなら、機械語を成果物とするのは避けたほうがよいです。そうなると選択肢はwasmかJVMか自作VMとなります。\nwasmは安全機構もよく考えられていて、UBがありません。つまり、悪意のあるwasmでもSEGVがおきません*1。wasm自体、外の世界とのやりとりが厳しく制限されたsandboxであり、デフォルトで安全というのはwasmの強みです。\n実行速…",
@@ -7806,6 +7821,16 @@
       "siteUrl": "https://gamegaz.com",
       "articles": [
         {
+          "id": "https://gamegaz.com/?p=46677",
+          "author": "mamosuke",
+          "description": "igorwojda氏がPS5でどのゲームやフォルダがディスクの容量を消費しているのかを解析することができるペイロードps5-disk-space-analyzerをリリースしていました。→→→この記事の続きを読む\nPS5のディスク容量解析ツール ps5-disk-space-analyzer by igorwojda first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026120646677/",
+          "publishedOn": "2026-12-06T01:38:22.000Z",
+          "wordCount": null,
+          "title": "PS5のディスク容量解析ツール ps5-disk-space-analyzer by igorwojda",
+          "imageUrl": null
+        },
+        {
           "id": "https://gamegaz.com/?p=46668",
           "author": "mamosuke",
           "description": "Kstuff,wobkot,OnionHEN-NG 1.0.0 Hotfix 3,TrinityX360 v1.0.9,TrinityX360 v1.0.9,PCE64 v0.1,momiji v1.1.7,SwitchChannel→→→この記事の続きを読む\nGameGaz Daily 2026.12.5 first appeared on 大人のためのゲーム講座.",
@@ -10516,16 +10541,6 @@
           "publishedOn": "2026-09-08T14:28:02.000Z",
           "wordCount": null,
           "title": "巨大オンラインゲーム「EVE Online」。ゲームを支える240万行のPython 2.7のコードをPython 3へ移行すると発表",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/htmx_40xhrfetchstreaming_html.html",
-          "author": null,
-          "description": "HTMLに属性を追加するだけで、Webページにサーバと連動した動的なアプリケーションの機能を追加できるJavaScriptライブラリ「HTMX」の最新バージョンとなる「HTMX 4.0」正式版のリリースが発表されました。 very happ...",
-          "link": "https://www.publickey1.jp/blog/26/htmx_40xhrfetchstreaming_html.html",
-          "publishedOn": "2026-09-07T15:39:27.000Z",
-          "wordCount": null,
-          "title": "HTMX 4.0正式リリース。内部実装がXHRからfetchに移行しStreaming HTMLが可能に、属性はデフォルトで子要素に継承されないように変更など",
           "imageUrl": null
         }
       ]
