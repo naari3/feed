@@ -2,10 +2,50 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-06T04:35:12.052Z</updated>
+    <updated>2026-12-06T14:01:52.394Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[コードの一部だけをWasmに変換して実行したら、Wasmの価値が見えてきた（Scala 3 + GraalVM Wasmで特定のブロックをWasmに変換するマクロを書く話）]]></title>
+        <id>hatenablog://entry/14729835035349440627</id>
+        <link href="https://blog.3qe.us/entry/2026/12/06/205040"/>
+        <updated>2026-12-06T11:50:40.000Z</updated>
+        <summary type="html"><![CDATA[これは はてなエンジニア Advent Calendar 2026 の6日目の記事です。昨日は id:onk の DOM Clobbering と UGC の Markdown でした。
+最近、WebAssembly（Wasm）の話題をよく見かけるようになった。LinuxのカーネルをWasmに移植し、ブラウザの中で起動させたという話もあった。Wasmというと、ブラウザでネイティブに近い速さが出るとか、どこでも同じバイナリが動くとか、そういう話になりがちだ。
+だが、Wasmのいちばんの価値は、見落とされがちな「隔離」のほうにある。
+Wasmのモジュールは、2種類の関数を宣言できる。ホスト（Wasmを実行する側のプログラム）からモジュールが受け取る関数がimportで、モジュールがホストに公開する関数がexportだ。モジュールは、importとして渡されたもの以外に干渉する仕組みを持たない。ファイルもネットワークも、ホストが渡さなければ使えない。そのうえランタイムの側で、使ってよいメモリや時間に上限を付けられる。つまりWasmは、信頼できないコードを動かすサンドボックスとして使える。
+そしてScalaには、このサンドボックスをJVMのアプリケーションの中で使うための材料が揃っていることに気付いた。ScalaのプログラムはJVMの上で動き、同じScalaのコードをWasmにもコンパイルでき、マクロでコードを書き換えられる。具体的には次の3つで、それぞれ後で詳しく説明する。
+GraalVMには、JVMの中でほかの言語を動かすPolyglotという機能があり、Wasmもこれで直接実行できる（GraalWasm）。しかもJVMとは別のヒープに隔離して実行できる
+最新のScala.js（1.23）は、ScalaのコードをWasmのCore Moduleにコンパイルできるようになった
+S…]]></summary>
+        <author>
+            <name>Lambdaカクテル</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[載録／SFセミナー2004 講演｜米沢嘉博（コミックマーケット共同創設者）×青柳誠（日本漫画大会創設者）「SFファンとマンガファン――SFファンとマンガファンの間には深くて暗い溝がある――」]]></title>
+        <id>hatenablog://entry/14729835035349835241</id>
+        <link href="https://kougasetumei.hatenablog.com/entry/sf-seminar-2004-yonezawa-aoyagi"/>
+        <updated>2026-12-06T10:16:58.000Z</updated>
+        <summary type="html"><![CDATA[2004年5月4日、SFセミナー2004の席上で日本漫画大会の創設者・青柳誠とコミケット創設メンバー・米沢嘉博が、かつての漫画ファンダムについて語り合った。
+この顔合わせには、少なからぬ歴史的な因縁がある。そもそも1975年に誕生したコミケットは、漫画大会の運営方針に対する批判を出発点とするものだったからだ。
+
+
+かつて相対する立場にあった両者が、コミケットの誕生から約30年を経て同じ壇上に立ち、往時を語り合ったのである。この対談は還元すると、歴史的な和解の場でもあった。青柳自身も、米沢の没後に刊行された追悼文集『米澤嘉博に花束を』（虎馬書房／2007年）に寄せた追悼文のなかで、このときの「和解」に言及している。
+この対談の記録が世に出るまでの経緯も興味深い。本来はコミケット側の刊行物に掲載される予定だったものの、にわかには信じがたい機材トラブルによってお蔵入りになったと仄聞する。結局、講演録が日の目を見たのは米沢の没後、2007年9月2日に発行されたSF同人誌『科学魔界』49号（追悼！米沢嘉博）においてであった。
+コミケットの成立をめぐる当事者同士の貴重な証言が、ほかならぬコミケット側ではなく、SFファンダム側のファンジンによって後世に残されることになったのは、SFファンと漫画ファンの関係をテーマとした対談だけに、なんとも皮肉な巡り合わせである。
+以下、同誌に掲載された対談全文を転載する。
+載録：SFセミナー2004 講演｜米沢嘉博（コミケット共同創設者）×青柳誠（日本漫画大会創設者）「SFファンとマンガファン――SFファンとマンガファンの間には深くて暗い溝がある――」
+SF大会を模してはじまった日本漫画大会
+描くひと読むひと集めるひと　みんなひっくるめてマンガファン
+追跡が大変だった肉筆回覧誌
+そもそもなぜコミケットは始まったのか？
+同人誌だけを中心にした新しい発表の場…]]></summary>
+        <author>
+            <name>Underground Magazine Archives</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Wasm Component Model の現在地]]></title>
         <id>hatenablog://entry/14729835035349527199</id>
@@ -12082,17 +12122,6 @@ GameGaz Daily 2026.9.9 first appeared on 大人のためのゲーム講座.]]></
 再配信まで今しばらくお待ちいただけますようお願い申し上げます。]]></summary>
         <author>
             <name>はてなブログ開発ブログ</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GameGaz Daily 2026.9.8]]></title>
-        <id>https://gamegaz.com/?p=46058</id>
-        <link href="https://gamegaz.com/2026090846058/"/>
-        <updated>2026-09-08T01:28:43.000Z</updated>
-        <summary type="html"><![CDATA[Nintendo Direct,RPCS3,qcfw,Garlic SaveMgr V6.8.8.12,ps5upload v5.17.2,PS5Torrent v2.0.0,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.07-2053),pop-fe v1.31,nxconvert 0.4,UAE4ALL2-HD-SWITCH 1.03,WiiUDownloader v2.104,WiiVCLaunch autolaunch-og-dialogs.1,Pico Loader v1.7.1,Pico Launcher v1.3.0,Pico Launcher Enhanced v1.7.0,GCVC v0.1,nullDC4Wii alpha0.695,PKHeX-NX v0.9.4-beta,PKSM 10.4.1,A-Pix DS(Alfombra-s-Pixel-Art-Editor-DS) 0.6.2,Emutastic for Linux 0.9.6,Azahar 2126.1-rc5,Ghostship 3.0.0,ScratchEverywhere 1.1,Citron Neo CI,Ruzu v0.0.1,ARMSX2 20260907 (b69fbed079),ARMSX3 0.9.7.3,shadPS4 Pre-release-shadPS4-2026-2026-09-07-63cc326,KytyPS5 2026-09-07-6aa6e39,SharpEmu v0.0.3-release.3-patch.1,PS5PCEM v0.3.0-alpha.3,xenia 87c2411_canary_experimental→→→この記事の続きを読む
-GameGaz Daily 2026.9.8 first appeared on 大人のためのゲーム講座.]]></summary>
-        <author>
-            <name>mamosuke</name>
         </author>
     </entry>
     <entry>
