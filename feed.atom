@@ -2,10 +2,125 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-07T03:52:28.774Z</updated>
+    <updated>2026-12-07T14:22:34.416Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表]]></title>
+        <id>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</id>
+        <link href="https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html"/>
+        <updated>2026-12-07T15:16:33.000Z</updated>
+        <summary type="html"><![CDATA[米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...]]></summary>
+        <author>
+            <name>Publickey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続]]></title>
+        <id>https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html</id>
+        <link href="https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html"/>
+        <updated>2026-12-07T15:14:26.000Z</updated>
+        <summary type="html"><![CDATA[Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました...]]></summary>
+        <author>
+            <name>Publickey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[やばい！ドメイン1円に釣られて「お名前.com」に22万円も課金してた件〜勝手な契約と自動更新にご注意！サービス維持調整費は高い！]]></title>
+        <id>hatenablog://entry/14729835035333437425</id>
+        <link href="https://hardshopper.hatenablog.com/entry/onamaecom"/>
+        <updated>2026-12-07T11:08:40.000Z</updated>
+        <summary type="html"><![CDATA[どうも、気がつかない間にお名前.comに20万円以上も課金してて、ショックを受けてる僕です。
+ 
+もう少し前の話ですが、GMOインターネットグループの不正アクセスの会見を見ていて、思わず二度見した一言がありました。
+ 
+「31年間、一度たりとも“もうける”という言葉を使ったことはありません」
+ 
+GMOの熊谷正寿代表が、2026年11月2日の記者会見で口にした言葉です。
+
+（GMOインターネットグループの記者会見の配信より）
+ 
+この会見は、同じお名前.comブランドのサーバーサービス「お名前.com デスクトップクラウド」が不正アクセスされたことに関する謝罪会見でした。
+ 
+利益よりもお客さんの情報を守ることを大事にしてきた、という意味で言ったのだと思いますが「もうける」とは言ってないらしいです。
+ 
+いや、そんなわけない。
+ 
+少なくとも、お名前.comを使ってきた僕には、とてもそうは思えません。
+ 
+僕は、これまでGMOの主力事業のひとつ「お名前.com」でドメインをいくつか買ってきました。
+ドメインというのは、「〇〇.com」のような、ホームページやメールアドレスの“住所”のことです。
+借りている間は、毎年お金がかかります。
+ 
+その経験から正直に言うと、
+ 
+GMOのお名前.comは「もうける仕組み」の教科書みたいなサービスです
+ 
+Webサービスでどうやってお金を稼ぐかを考えている人は、教科書にしていいくらいよくできています。
+（ちなみに僕の本業は、Webサービスでお金をいただく仕組みを考える仕事なので、正直かなり勉強になります）
+ 
+もちろん、中には国が「ダークパターン」（お客さんをうまく誘導して、損な選択をさせてしまう画面の作り方）と呼ぶものにかなり近い手法もあります。
+もしお仕事で真似するなら、会社の法務にちゃんと相談してからのほうがいい教科書です。
+ 
+…]]></summary>
+        <author>
+            <name>僕とネットショッピング</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wasmの実行速度の評価レポート 2026 ~Wasm はネイティブにどこまで迫れるか~]]></title>
+        <id>hatenablog://entry/14729835035350467362</id>
+        <link href="https://gfx.hatenablog.com/entry/2026/12/07/195712"/>
+        <updated>2026-12-07T10:57:12.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Wasm Advent Calendar 2026 の 12月7日分です。
+https://qiita.com/advent-calendar/2026/wasm
+同じアルゴリズムを C、Rust、Wado で書きました。それをネイティブ、wasmtime、Node（V8）で走らせて比べました。知りたかったのは次の三つです。
+ネイティブと Wasm の差はどれくらいで、どこから来るのか
+linear memory と WasmGC は何が違うのか。オブジェクトを大量に作る場合と、要素にアクセスする場合の両方で
+wasmtime と V8 で、性能の傾向はどう違うのか
+補足: Wado は、WasmGC と Component Model を前提にした言語です。この記事では、WasmGC を全面的に使う言語の例として登場します。Wado の List<T> は GC 配列になります。variant（Rust の enum に相当）は、case ごとに別の GC struct 型になります。比較のため、配列を linear memory 上の LinearArray に置き換えた版も用意しました。
+コード、測定方法、ここに書かなかった実験は benchmark-wasm/README.md にあります。
+測定方法
+環境はクラウド VM です（x86_64、Ubuntu 24.04）。
+処理系は wasmtime 51.0.0、Node 26.13.0（V8 14.6）、rustc 1.100.1 です。
+C はネイティブを clang 18 で、Wasm を wasi-sdk 34（clang 23）でビルドしました。
+C と Rust は -O3 相当です。Wasm 版は wasm32-wasip1 向けで、SIMD を有効にしています。
+Wado は -O2 で…]]></summary>
+        <author>
+            <name>Islands in the byte stream</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Software Factoryは計画経済なのか]]></title>
+        <id>hatenablog://entry/14729835035350290606</id>
+        <link href="https://blog.nishimu.land/entry/2026/12/07/172730?utm_source=feed"/>
+        <updated>2026-12-07T08:27:30.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月6日、Lauren Tan（@poteto）が X に2行だけの投稿をしました。
+
+centralized software factories are planned economies
+bet on individual excellence instead https://t.co/iVYzM59aNz
+— lauren (@poteto) 2026年12月6日
+   
+中央で管理する software factory は計画経済だ。代わりに個人の卓越に賭けよ。
+自身の AI Engineer での講演「All Code Is Slop (Except Mine)」の告知を引用した投稿です。
+翌日の15時20分の時点で、閲覧は約35.6万、いいねは3,928で、引用は69件、返信は169件ついています。
+Tan は11月6日にも「software factory は要らない、ただのマーケティングだ」という短評を出していて、そのときの議論は前にまとめました。
+今回はその続きで、規模がだいぶ大きくなっています。
+blog.nishimu.land
+以下は、12月7日の午後までに X の公開投稿から拾えた範囲の整理です。
+返信と引用は全部を読めていません。
+2行に至るまで
+発端は Tan より少し前にあります。
+12月2日に Steve Yegge が、software factory は一時的なもので、弱いモデルのための足場だ、と長文で書きました。
+モデルが賢くなれば工場は背景に退き、残るのは人間の注意だけ、という見立てです。
+自身で初期の工場のひとつを作った側からの発言です。
+12月5日には ThePrimeagen が Yegge を引用して「You should not make software factories」と書きました。
+意思決定を AI…]]></summary>
+        <author>
+            <name>ちなみに</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[GameGaz Daily 2026.12.7]]></title>
         <id>https://gamegaz.com/?p=46687</id>
@@ -12157,27 +12272,6 @@ Human / Agent、Work / State、Current / Old、Rule / Harness。
 akkera102.github.io]]></summary>
         <author>
             <name>あーさん日記</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GameGaz Daily 2026.9.9]]></title>
-        <id>https://gamegaz.com/?p=46063</id>
-        <link href="https://gamegaz.com/2026090946063/"/>
-        <updated>2026-09-08T23:13:43.000Z</updated>
-        <summary type="html"><![CDATA[PS5 Web File Manager v1.8,ProsperoAI 01.000.000,PS5 LocalSend v1.0.1,PS5-Dump-Image-Converter v1.9.12,Enhanced-PS5-DualSense-Haptics-Bridge V1.42,ps5upload v5.17.7,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.08-2029),NX Plaza​ 0.7.0,NS-USBloader mobile v6.1,Breeze beta118.04,nullDC4Wii alpha0.70,SimpleLauncher release5.7.0,Ruzu v0.0.3,ARMSX2 20260908 (fd8a8403bc),KytyPS5 2026-09-08-d285efe,SharpEmu v0.0.3-release.4,PS5PCEM v0.3.0-alpha.4,Vita3K Build: 4093,Vita3K-nx 1.2.0,XStreaming v2.10.0,xenia 5d4dc8a_canary_experimental,Universal Media Server 15.8.2→→→この記事の続きを読む
-GameGaz Daily 2026.9.9 first appeared on 大人のためのゲーム講座.]]></summary>
-        <author>
-            <name>mamosuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Amazon Linuxが4年ぶりにメジャーバージョンアップ、「Amazon Linux 2027」パブリックプレビュー。SELinuxがデフォルトで強制モードに]]></title>
-        <id>https://www.publickey1.jp/blog/26/amazon_linux4amazon_linux_2027selinux.html</id>
-        <link href="https://www.publickey1.jp/blog/26/amazon_linux4amazon_linux_2027selinux.html"/>
-        <updated>2026-09-08T15:54:55.000Z</updated>
-        <summary type="html"><![CDATA[Amazon Web Services（AWS）は、AWSに最適化されたLinux OSの4年ぶりとなるメジャーバージョンアップ「Amazon Linux 2027」をパブリックプレビューとしてリリースしました。 現時点の正式版はAmazo...]]></summary>
-        <author>
-            <name>Publickey</name>
         </author>
     </entry>
     <entry>

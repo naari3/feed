@@ -743,6 +743,21 @@
       "siteUrl": "https://blog.nishimu.land/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035350290606",
+          "author": null,
+          "description": "2026年12月6日、Lauren Tan（@poteto）が X に2行だけの投稿をしました。\n\ncentralized software factories are planned economies\nbet on individual excellence instead https://t.co/iVYzM59aNz\n— lauren (@poteto) 2026年12月6日\n   \n中央で管理する software factory は計画経済だ。代わりに個人の卓越に賭けよ。\n自身の AI Engineer での講演「All Code Is Slop (Except Mine)」の告知を引用した投稿です。\n翌日の15時20分の時点で、閲覧は約35.6万、いいねは3,928で、引用は69件、返信は169件ついています。\nTan は11月6日にも「software factory は要らない、ただのマーケティングだ」という短評を出していて、そのときの議論は前にまとめました。\n今回はその続きで、規模がだいぶ大きくなっています。\nblog.nishimu.land\n以下は、12月7日の午後までに X の公開投稿から拾えた範囲の整理です。\n返信と引用は全部を読めていません。\n2行に至るまで\n発端は Tan より少し前にあります。\n12月2日に Steve Yegge が、software factory は一時的なもので、弱いモデルのための足場だ、と長文で書きました。\nモデルが賢くなれば工場は背景に退き、残るのは人間の注意だけ、という見立てです。\n自身で初期の工場のひとつを作った側からの発言です。\n12月5日には ThePrimeagen が Yegge を引用して「You should not make software factories」と書きました。\n意思決定を AI…",
+          "link": "https://blog.nishimu.land/entry/2026/12/07/172730?utm_source=feed",
+          "publishedOn": "2026-12-07T08:27:30.000Z",
+          "wordCount": 945,
+          "title": "Software Factoryは計画経済なのか",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/081132030b97bfb6ebf9d68ae746b62c63f86000/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261207%2F20261207165333.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/081132030b97bfb6ebf9d68ae746b62c63f86000/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261207%2F20261207165333.png"
+        },
+        {
           "id": "hatenablog://entry/14729835035348578415",
           "author": null,
           "description": "この記事は趣アドベントカレンダーの5日目です。\n昨日は motoki yoan さんの「なにか」でした。投稿お待ちしています！\nClaude の日本語の回答に、たまたま 5・7・5 になっている一節があれば拾って、入力欄の上に吹き出しで出す Mods を作りました。\nMods は Claude Code の見た目と動きを変えられるプラグインです。\ngithub.com\n実際に出たのがこれです。作ったことを完全に忘れていたのですがふいに一句詠んでくれました。\n\n次にプロンプトを送ると消えます。仕事の役にはまったく立たないのが良いところです。\n入れ方\nClaude Code の入力欄で次を実行します。\n/plugin install haiku --marketplace Sixeight/claude-mods\nデスクトップアプリでは吹き出しの代わりにトーストで知らせます。\n句の見つけ方\n俳句の抽出は先人たちの知恵を拝借しました。\n回答からコードや URL、Markdown の記号を除いた地の文を Haiku モデルに渡し、文節で区切って読みを付けてもらいます。\nあとは読みのモーラ数を数えて、一つの文の中で文節の切れ目どおり 5・7・5 に分かれる並びを探すだけです。\nHaiku で俳句を探している。\nただこれだけだと「描かれ」のような連用形で終わる、締まらない句まで拾ってしまいます。\n最後の文節で文を終えられないもの、括弧が閉じてないもの、原文にない表記が混じったものは捨てています。\n日本語の回答が終わるたびに Haiku モデルを1回呼ぶので、そのぶん料金はかかります（サブエージェントの回答と中断した回答では呼びません）。\npr-tracker と一緒に\n同じリポジトリにある pr-tracker と一緒に使うとかわいいです。\ngithub.com\npr-tracker はセッションで作った PR の CI、レビュー、マージの状態を、入力欄の上の帯に出す Mods です。\n帯ではドット絵の Clawd が作業に合わせて動き、話しかけてきます。\n俳句の吹き出しも同じ入力欄の上に出るので、Clawd の横に一句が並びます。\n明日は Tomochika Hara さんの「何か書く」です。楽しみですね！",
@@ -2237,6 +2252,21 @@
       "siteUrl": "https://gfx.hatenablog.com/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035350467362",
+          "author": null,
+          "description": "この記事は Wasm Advent Calendar 2026 の 12月7日分です。\nhttps://qiita.com/advent-calendar/2026/wasm\n同じアルゴリズムを C、Rust、Wado で書きました。それをネイティブ、wasmtime、Node（V8）で走らせて比べました。知りたかったのは次の三つです。\nネイティブと Wasm の差はどれくらいで、どこから来るのか\nlinear memory と WasmGC は何が違うのか。オブジェクトを大量に作る場合と、要素にアクセスする場合の両方で\nwasmtime と V8 で、性能の傾向はどう違うのか\n補足: Wado は、WasmGC と Component Model を前提にした言語です。この記事では、WasmGC を全面的に使う言語の例として登場します。Wado の List<T> は GC 配列になります。variant（Rust の enum に相当）は、case ごとに別の GC struct 型になります。比較のため、配列を linear memory 上の LinearArray に置き換えた版も用意しました。\nコード、測定方法、ここに書かなかった実験は benchmark-wasm/README.md にあります。\n測定方法\n環境はクラウド VM です（x86_64、Ubuntu 24.04）。\n処理系は wasmtime 51.0.0、Node 26.13.0（V8 14.6）、rustc 1.100.1 です。\nC はネイティブを clang 18 で、Wasm を wasi-sdk 34（clang 23）でビルドしました。\nC と Rust は -O3 相当です。Wasm 版は wasm32-wasip1 向けで、SIMD を有効にしています。\nWado は -O2 で…",
+          "link": "https://gfx.hatenablog.com/entry/2026/12/07/195712",
+          "publishedOn": "2026-12-07T10:57:12.000Z",
+          "wordCount": 1773,
+          "title": "Wasmの実行速度の評価レポート 2026 ~Wasm はネイティブにどこまで迫れるか~",
+          "enclosure": {
+            "url": "https://ogimage.blog.st-hatena.com/13208692334729887881/14729835035350467362/1796641353",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://ogimage.blog.st-hatena.com/13208692334729887881/14729835035350467362/1796641353"
+        },
+        {
           "id": "hatenablog://entry/14729835035349527199",
           "author": null,
           "description": "WebAssembly / Wasm - Qiita Advent Calendar 2026 - Qiita の 12月2日のぶんです。\nこの記事は、WebAssembly Component Model（以下 CM）の設計を、core wasm は知っているけれど CM は名前しか知らない人向けに紹介するものです。\nサンプルコードには、CM をだいたい実装している言語 Wado を使います。Wado は Wasm GC と CM を前提に設計された言語で、Rust + TypeScript です。Wado は CM の摩擦のいくつかに独自の対処をしているので、それも合わせて紹介します。\n記事の読み方\n事実にはできるだけ出典をつけました。「仕様」は WebAssembly/component-model の design/mvp/ 以下を指します（2026年11月18日のコミット 585526a 時点）。\n「手元で確認」とあるものは、Wado（コミット 63edc3636、2026年12月1日）と、それが組み込んでいる wasmtime 51.0.0 で実際に動かした結果です。\n筆者の意見や推測には「（筆者の意見）」「（推測）」と書き添えています。\n情報は 2026年12月1日時点のものです。\n現在地\nCM は WASI の \"Developer Preview\" リリースとして段階的に出荷されています（component-model の README）。\n\n\nWASI 0.2.0: CM を土台にした最初のリリースです。型、resource、WIT が入りました。2024年1月末のリリースです（wasi.dev）。\nWASI 0.3.0: async 関数、stream、future が入りました。WASI サブグループによる批准は、2026年6月11日付の Bytec…",
@@ -2285,6 +2315,21 @@
       "feedUrl": "https://hardshopper.hatenablog.com/rss",
       "siteUrl": "https://hardshopper.hatenablog.com/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035333437425",
+          "author": null,
+          "description": "どうも、気がつかない間にお名前.comに20万円以上も課金してて、ショックを受けてる僕です。\n \nもう少し前の話ですが、GMOインターネットグループの不正アクセスの会見を見ていて、思わず二度見した一言がありました。\n \n「31年間、一度たりとも“もうける”という言葉を使ったことはありません」\n \nGMOの熊谷正寿代表が、2026年11月2日の記者会見で口にした言葉です。\n\n（GMOインターネットグループの記者会見の配信より）\n \nこの会見は、同じお名前.comブランドのサーバーサービス「お名前.com デスクトップクラウド」が不正アクセスされたことに関する謝罪会見でした。\n \n利益よりもお客さんの情報を守ることを大事にしてきた、という意味で言ったのだと思いますが「もうける」とは言ってないらしいです。\n \nいや、そんなわけない。\n \n少なくとも、お名前.comを使ってきた僕には、とてもそうは思えません。\n \n僕は、これまでGMOの主力事業のひとつ「お名前.com」でドメインをいくつか買ってきました。\nドメインというのは、「〇〇.com」のような、ホームページやメールアドレスの“住所”のことです。\n借りている間は、毎年お金がかかります。\n \nその経験から正直に言うと、\n \nGMOのお名前.comは「もうける仕組み」の教科書みたいなサービスです\n \nWebサービスでどうやってお金を稼ぐかを考えている人は、教科書にしていいくらいよくできています。\n（ちなみに僕の本業は、Webサービスでお金をいただく仕組みを考える仕事なので、正直かなり勉強になります）\n \nもちろん、中には国が「ダークパターン」（お客さんをうまく誘導して、損な選択をさせてしまう画面の作り方）と呼ぶものにかなり近い手法もあります。\nもしお仕事で真似するなら、会社の法務にちゃんと相談してからのほうがいい教科書です。\n \n…",
+          "link": "https://hardshopper.hatenablog.com/entry/onamaecom",
+          "publishedOn": "2026-12-07T11:08:40.000Z",
+          "wordCount": 765,
+          "title": "やばい！ドメイン1円に釣られて「お名前.com」に22万円も課金してた件〜勝手な契約と自動更新にご注意！サービス維持調整費は高い！",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/4ba5f4ff2b8bc129a58bb3d134c5b239307b4bac/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20261116%2F20261116144012.jpg",
+            "type": "image/jpeg",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/4ba5f4ff2b8bc129a58bb3d134c5b239307b4bac/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20261116%2F20261116144012.jpg"
+        },
         {
           "id": "hatenablog://entry/14729835035348645404",
           "author": null,
@@ -9389,16 +9434,6 @@
           "wordCount": 1768,
           "title": "GameGaz Daily 2026.9.10",
           "imageUrl": "https://gamegaz.com/wp-content/uploads/GameGaz-Daily.png"
-        },
-        {
-          "id": "https://gamegaz.com/?p=46063",
-          "author": "mamosuke",
-          "description": "PS5 Web File Manager v1.8,ProsperoAI 01.000.000,PS5 LocalSend v1.0.1,PS5-Dump-Image-Converter v1.9.12,Enhanced-PS5-DualSense-Haptics-Bridge V1.42,ps5upload v5.17.7,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.08-2029),NX Plaza​ 0.7.0,NS-USBloader mobile v6.1,Breeze beta118.04,nullDC4Wii alpha0.70,SimpleLauncher release5.7.0,Ruzu v0.0.3,ARMSX2 20260908 (fd8a8403bc),KytyPS5 2026-09-08-d285efe,SharpEmu v0.0.3-release.4,PS5PCEM v0.3.0-alpha.4,Vita3K Build: 4093,Vita3K-nx 1.2.0,XStreaming v2.10.0,xenia 5d4dc8a_canary_experimental,Universal Media Server 15.8.2→→→この記事の続きを読む\nGameGaz Daily 2026.9.9 first appeared on 大人のためのゲーム講座.",
-          "link": "https://gamegaz.com/2026090946063/",
-          "publishedOn": "2026-09-08T23:13:43.000Z",
-          "wordCount": 1768,
-          "title": "GameGaz Daily 2026.9.9",
-          "imageUrl": "https://gamegaz.com/wp-content/uploads/GameGaz-Daily.png"
         }
       ]
     },
@@ -9523,6 +9558,26 @@
       "feedUrl": "https://www.publickey1.jp/atom.xml",
       "siteUrl": "https://www.publickey1.jp/",
       "articles": [
+        {
+          "id": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+          "author": null,
+          "description": "米SalesforceとOpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。 ChatGPTforceは、ChatGPTにヘッドレスのSalesforceを直接組み込んだものです。OpenAIの...",
+          "link": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+          "publishedOn": "2026-12-07T15:16:33.000Z",
+          "wordCount": 1522,
+          "title": "OpenAI Dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+          "imageUrl": "https://www.publickey1.jp/2026/chatgptforce-ann01.png"
+        },
+        {
+          "id": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+          "author": null,
+          "description": "Cloud Native Computing Foundation（CNCF）は、Kubernetes上でコンテナと同じように仮想マシンを扱える「KubeVirt」が十分成熟した段階に入ったとして、卒業プロジェクトになったことを発表しました...",
+          "link": "https://www.publickey1.jp/blog/26/kuberneteskubevirtcncfgpu.html",
+          "publishedOn": "2026-12-07T15:14:26.000Z",
+          "wordCount": 1476,
+          "title": "Kubernetes上で仮想マシンを扱える「KubeVirt」、十分成熟したとしてCNCFの卒業プロジェクトに。今後もGPU対応改善や機密機能など強化継続",
+          "imageUrl": "https://www.publickey1.jp/2026/HWyZ-jvWYAAcZG0.jpg"
+        },
         {
           "id": "https://www.publickey1.jp/blog/26/rexmacwindows.html",
           "author": null,
@@ -10571,16 +10626,6 @@
           "publishedOn": "2026-09-09T15:27:47.000Z",
           "wordCount": null,
           "title": "AWS、自然言語でデータ分析アプリを構築可能に、「Amazon Quick」に新機能",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/amazon_linux4amazon_linux_2027selinux.html",
-          "author": null,
-          "description": "Amazon Web Services（AWS）は、AWSに最適化されたLinux OSの4年ぶりとなるメジャーバージョンアップ「Amazon Linux 2027」をパブリックプレビューとしてリリースしました。 現時点の正式版はAmazo...",
-          "link": "https://www.publickey1.jp/blog/26/amazon_linux4amazon_linux_2027selinux.html",
-          "publishedOn": "2026-09-08T15:54:55.000Z",
-          "wordCount": null,
-          "title": "Amazon Linuxが4年ぶりにメジャーバージョンアップ、「Amazon Linux 2027」パブリックプレビュー。SELinuxがデフォルトで強制モードに",
           "imageUrl": null
         }
       ]
