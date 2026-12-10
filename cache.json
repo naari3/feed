@@ -1132,21 +1132,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/12921228815720142590/14945776032081180552/1790096248"
-        },
-        {
-          "id": "hatenablog://entry/14945776032076768569",
-          "author": null,
-          "description": "ある小学生の悲痛な叫びがSNSをざわつかせています。\nその様子をのんきに投稿した母親は、息子が、学校の給食で白米をおかわりしたと聞き、なぜ、おかずではなく白米なのか？と問いました。\n「…だってうち玄米しか食べれないから白いお米いっぱい食べたかったんだもん…！」\n母親の支配する食卓には、おそらく365日、玄米がのっているでしょう。玄米はカラダに良い、おっしゃるとおりです。しかし、玄米は所詮玄米。どうあがいても白米の代替とはなりません。\nなぜなら、白米には、白米からしか得られないなにかがあるからです。玄米がカラダに良いとか、栄養価が高いとか、それは情報を食べているにすぎません。ゆえに、どんなに希少な和牛でも、どんなに高価な鰻でも、そこに玄米を合わせてしまったら、すべてが水の泡です。\n正しく炊いた白米には、なにものにも代えがたい、美しい余白があります。ひとくち噛みしめた瞬間、風にゆれる稲穂と、穏やかな田園が目に浮かぶでしょう。完全な白米を、一息にほおばり、一気にかきこんだとき、至福はまさに、その瞬間に訪れるのです。",
-          "link": "https://cild.hatenablog.com/entry/2026/09/12/131602",
-          "publishedOn": "2026-09-12T04:16:02.000Z",
-          "wordCount": 569,
-          "title": "白米からしか得られない",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/8bc52343b25d93fd7e761f1454d4c034ed5d28e4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcild%2F20260912%2F20260912131443.png",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/8bc52343b25d93fd7e761f1454d4c034ed5d28e4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcild%2F20260912%2F20260912131443.png"
         }
       ]
     },
@@ -1904,21 +1889,6 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/6fb0048ecb5a7e3649025619220de3a063a46ee8/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FP%2FPocke%2F20260912%2F20260912170018.jpg"
-        },
-        {
-          "id": "hatenablog://entry/14945776032076577066",
-          "author": null,
-          "description": "ネスゴシの改善をしている。\nnesugoshi.app\nつながっていない入善-西入善\n入善と西入善がつながっていない、というおもしろバグの報告が届いたので直していた。\nどうやら元データのバグっぽい。実は何か深遠な理由があるのかと調べていたけれど、多分そんなことはなさそう。\n元データのバグはいくつか引いていて、そろそろ見つけやすいものは見つけきった気がするので報告しようかなと思っている。\n中之島線の存在感がない\nまた別の問題として、駅のグルーピングが分かりづらい問題を直している。\n特にひどいのが中之島線。なにわ橋/北浜と大江橋/淀屋橋がそれぞれ乗換駅としてグルーピングされてしまっていたせいで、だいぶひどい感じの路線図になっていた。\nこれはこの2箇所のグルーピングを外すことで解決した。グルーピング判定をざっと眺めたところ、京橋/宝町と伏見桃山/桃山御陵前のグルーピングも微妙な気がしたので外した。まだ微妙なところはアリそうな気がする。\n中之島線に関してはこれで良くなったのだけど、そもそもグルーピングによって頭文字ヒントが微妙になっている駅がそこそこあり、対応を考えている。例えば岐阜羽島/新羽島はグルーピングされていて、頭文字ヒントがSになっている。だいぶ微妙な感じ。これの改善方法をしばらく悩んでいたのだけど、まあまあ納得できる方針を思いついたので明日あたり修正を入れたい。\n後はイージー難易度をもっとイージーにしていきたい。とても難しいので…",
-          "link": "https://commits.hatenablog.com/entry/2026/09/12/100000",
-          "publishedOn": "2026-09-12T01:00:00.000Z",
-          "wordCount": 545,
-          "title": "2026-09-11",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/c7ec1b9480243cb6bc7b8d6df2684cef7945d25f/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FP%2FPocke%2F20260912%2F20260912010903.png",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/c7ec1b9480243cb6bc7b8d6df2684cef7945d25f/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FP%2FPocke%2F20260912%2F20260912010903.png"
         }
       ]
     },
@@ -2824,21 +2794,6 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/c25ad78ce0ee37bb1996fc74147cee4bdb9dfc2d/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20261001%2F20261001124822.png"
-        },
-        {
-          "id": "hatenablog://entry/14945776032075342622",
-          "author": null,
-          "description": "どうも、ジャパネット価格調査が趣味の僕です。\n \n本日価格を見ていくのは、こちら。\nラクかるパワーブーストサイクロン<PV-BHL6000J>\n\n（ジャパネット公式サイトより）\n \n日立とジャパネットの共同開発モデルで、「日立人気2機種のいいとこ取りしたジャパネットオリジナル」とあります。\n \n軽さが売りの「ラクかるスティック」と、吸引力が売りの「パワーブーストサイクロン」。\nその2つのいいところを取った、という商品名です。\n \n軽さと吸引力の「いいとこ取り」\n本当なら、最高じゃないですか。\n \n今回もこのジャパネットオリジナルモデルが本当に買いなのか？を調べていきます。\n \nジャパネットのラクかるパワーブーストサイクロン(PV-BHL6000J)は安いのか？下取り価格の落とし穴\n \nさて、まずこれがジャパネットの価格表記。\n \n\n（ジャパネット公式サイトより）\n \n下取りなしで64,980円、下取りをすると34,980円です。\n \nはい、ジャパネットではおなじみの「下取り」です。\n\n（ジャパネット公式サイトより）\n \nどんな掃除機でも、30,000円で引き取ってくれます。\n \nただの値引きとしないのは、「うちの掃除機、まだ使えるけど30,000円になるなら買い替えようかしら…」と考えさせるための販売手法です。\nもしかすると、値引きを常態化させることによる景表法のリスク回避もあるかもしれません。\n \n30,000円割引って聞くと安く感じますけど、\nそもそも、64,980円の掃除機ってかなり高いですからね。\n \nちなみに、僕はジャパネットで過去にいくつもの下取りセール商品を見てきましたが、記憶の限りその全てが、下取り後の価格でようやくネット価格と比較できるレベルになるものでした。\nジャパネットの下取りは、下取りすることが前提の価格と理解しましょう。\n \nさらに、ジャパネットで…",
-          "link": "https://hardshopper.hatenablog.com/entry/pvbhl6000j",
-          "publishedOn": "2026-09-12T05:50:06.000Z",
-          "wordCount": null,
-          "title": "【完全比較】ジャパネットの日立ラクかるパワーブーストサイクロン(PV-BHL6000J)は下取りで本当に安いのか？市販7機種の違いは？(口コミ)",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/c6f7eff7407459efe94702412ea6937f5d5d84fa/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20260807%2F20260807160223.png",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/c6f7eff7407459efe94702412ea6937f5d5d84fa/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20260807%2F20260807160223.png"
         }
       ]
     },
@@ -4549,6 +4504,21 @@
       "feedUrl": "https://taket-a.hateblo.jp/rss",
       "siteUrl": "https://taket-a.hateblo.jp/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035338382022",
+          "author": null,
+          "description": "1本の動画を挙げ、その感想を掘り下げたり、他動画の感想へ派生させたりします。\n \n今回はロッテルダムにしずみどの \nwww.nicovideo.jp\n \n\n \nロッテルダムにしずみどの\n\nrottel-the-Mercuryとガールズ&パンツァーを組み合わせたこの動画。\n流れるようにセリフがハマっていくのが気持ちいい\n \n\n「彼氏の一人でも作ってみなさい」\n「私はみんなと一緒にいるのが」\nこれらの台詞は当然喋っている間に構図が変わらないのだが、\n1拍ごとにX座標を変えたり拡大率を変えたりして動きを生み出している\n \nこれがあるとないとではかなり印象が変わる\nあまり使われなくなった表現ではあるが、「疾走感」が落ちずに動画を楽しむことができる\n \n \n\nひと☆ごみさんの動画は大きなツッコミどころに目が行きがちではあるのだが、\n前述したような細かな編集が多いのも見どころで、\nとにかく飽きさせない画面づくりが非常に上手い作者だと思っている。\n \n \n \n音ゲー楽曲におけるセリフ合わせ\n音ゲー楽曲におけるセリフ合わせの音MADを今回はテーマとしたい。\nひと☆ごみさんの動画をいくつか挙げていく。\n \nhttps://www.nicovideo.jp/watch/sm23822665\nタンマリエナチャージｗｗレッツ連れションｗｗ\n\nThe Sampling Paradiseとselector infected WIXOSSを組み合わせた動画\n音ゲー特有のトリッキーな曲調にバシバシとフレーズがハマっていくのが気持ちいい\n \n\n初めてだった　あんな気持ち\n感じてしまった　最高だった\n \nこの辺の台詞の切り返しがすごい　\nシーンの選び方が上手い\n \n\nこの動画も1拍ごとに細かい動きがあるので注目すると面白い\n \n\nサビでこの男が出てくるのだが、セリフ合わせの音MADでサビを盛り上げるのって実は…",
+          "link": "https://taket-a.hateblo.jp/entry/oip_02",
+          "publishedOn": "2026-12-10T11:00:00.000Z",
+          "wordCount": null,
+          "title": "音MADの感想の散文　2.ロッテルダムにしずみどの",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/82ace58a8c5d9ddb22657ebd4fdf2d0193cd9c6c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftaket_a%2F20261114%2F20261114164054.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/82ace58a8c5d9ddb22657ebd4fdf2d0193cd9c6c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftaket_a%2F20261114%2F20261114164054.png"
+        },
         {
           "id": "hatenablog://entry/14729835035335081733",
           "author": null,
@@ -7213,6 +7183,26 @@
       "siteUrl": "https://blog.jxck.io/",
       "articles": [
         {
+          "id": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
+          "author": null,
+          "description": "量子コンピュータの実現を待たずに、PQC への移行が前倒しされる時代に突入した。では、具体的に何をどう対応すれば良いのだろうか?対応するうえでの懸念点などについて解説する。この記事は、サイバーセキュリティアドベントカレンダー 6 日目である。",
+          "link": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
+          "publishedOn": "2026-12-11T00:00:00.000Z",
+          "wordCount": null,
+          "title": "PQC 移行の難しさと自前で持たない暗号化",
+          "imageUrl": null
+        },
+        {
+          "id": "https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html",
+          "author": null,
+          "description": "",
+          "link": "https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html",
+          "publishedOn": "2026-12-10T00:00:00.000Z",
+          "wordCount": null,
+          "title": "AI 時代の「暗号化」の危機と、急がれる PQC 移行",
+          "imageUrl": null
+        },
+        {
           "id": "https://blog.jxck.io/entries/2026-11-30/next-web-conf-2027.html",
           "author": null,
           "description": "2027/6/19(土) に、4 回目となる「次世代 Web カンファレンス」を開催します。名称: 次世代 Web カンファレンス 2027日時: 2027/6/19(土)場所: サイボウズ参加費: 無料配信: なしアーカイブ: なし懇親会: なし",
@@ -9483,26 +9473,6 @@
           "publishedOn": "2026-09-13T04:52:27.000Z",
           "wordCount": null,
           "title": "GameGaz Daily 2026.9.13",
-          "imageUrl": null
-        },
-        {
-          "id": "https://gamegaz.com/?p=46093",
-          "author": "mamosuke",
-          "description": "Switch2のVRR,OnionHEN v0.0.13,ps5link SDK,ps5-webkit-autoloader-esp32 v0.4.0-1,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.12-0156),ps5upload v5.18.2,Spectrum Library 1.4.5,Lockpick_RCMaster 2.0.3,UAE4ALL2-HD-SWITCH 1.04,Breeze beta118.05,Breezehand-Overlay 0.10.3b,PKHeX-NX v0.9.5-beta,MoonWiiVCInjector v1.2.0,Video player for 3DS v1.8.0,DoomRPG-RE-3DS v1.1.0,rom-converto v0.22.0,Azahar 2126.1.1,nullDC4Wii alpha0.725,RustyNES v2.6.17,Ruzu v0.0.6,PCSX2 v2.9.41,ARMSX2 nightly 20260911 (9027cd3acf),shadPS4 Pre-release-shadPS4-2026-09-11-5a2b826,shadPS4-QtLauncher 2026-09-11-05f02f9,shadNet 2026-09-11-ba6c298,extract-xiso build-202609111233,XStreaming v2.10.1,xenia d633c5e_canary_experimental,ReXGlue SDK Nightly 0.10.0.7-dev.gb971840,Universal Media Server 15.8.2→→→この記事の続きを読む\nGameGaz Daily 2026.9.12 first appeared on 大人のためのゲーム講座.",
-          "link": "https://gamegaz.com/2026091246093/",
-          "publishedOn": "2026-09-12T04:50:54.000Z",
-          "wordCount": null,
-          "title": "GameGaz Daily 2026.9.12",
-          "imageUrl": null
-        },
-        {
-          "id": "https://gamegaz.com/?p=46090",
-          "author": "mamosuke",
-          "description": "任天堂が23.0.0で近接リモート攻撃による情報漏洩の脆弱性対策を実施したことを公表していました→→→この記事の続きを読む\nNintendo Switchにexploitが存在していた 23.0.0で対策済 first appeared on 大人のためのゲーム講座.",
-          "link": "https://gamegaz.com/2026091246090/",
-          "publishedOn": "2026-09-12T04:38:23.000Z",
-          "wordCount": null,
-          "title": "Nintendo Switchにexploitが存在していた 23.0.0で対策済",
           "imageUrl": null
         }
       ]
