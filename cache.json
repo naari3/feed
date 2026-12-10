@@ -713,6 +713,21 @@
       "siteUrl": "https://blog.nishimu.land/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035352010544",
+          "author": null,
+          "description": "2026年11月22日、OpenAI のチーフサイエンティスト Jakub Pachocki 氏が「Perplexity and Intelligence」という記事を出しました。\n社内で追ってきた事前学習の log-perplexity を初めて公開し、各社がこの値を安全基準の共通の物差しにして、上限を決めようと呼びかけています。\n12月4日には Anthropic の Jared Kaplan 氏が自社の数値を出して応えました。損失は研究の道具としては優秀だけれど、それだけで上限を決めると抜け道が多い、という返事です。\n僕の見立ては、共通の評価データがないうちは上限を決めても機能しにくい、というものです。\nパープレキシティは言語モデルの予測の上手さを表す指標で、検索サービスの Perplexity とは関係ありません。\nopenai.com\nパープレキシティとは\n学習に使っていないデータを見せて、次のトークンを平均してどれだけ正確に予測できるかを表す値です。\nOpenAI が追っているのはその対数で、交差エントロピー損失と同じもの。低いほど予測が上手い。\n測っているのは、大量のデータで事前学習した素のモデル（ベースモデル）の実力です。\nプロンプト、ファインチューニング、強化学習（RL）、chain-of-thought で引き出した能力は、この値には入りません。\n\n評価データは、GPT-3.5 以降ずっと社内のコードベースの固定スナップショットだと脚注にあります。\nOpenAI が公開した数値\n本文に書かれている数値は次のとおりです。\n 値 \n 本文の説明 \n\n\n\n\n 約 0.99 \n GPT-3.5 \n\n\n 約 0.91 \n GPT-4 \n\n\n 0.8 未満 \n サイバーセキュリティや数学で大きな能力が現れた \n\n\n 約 0.76 \n このモデルにしてから、未解決の数…",
+          "link": "https://blog.nishimu.land/entry/2026/12/09/233145?utm_source=feed",
+          "publishedOn": "2026-12-09T14:31:45.000Z",
+          "wordCount": 873,
+          "title": "パープレキシティを AI の速度制限に使う提案",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/b2296ca33b41742649113658bc3e653f469bae4e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261208%2F20261208183545.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/b2296ca33b41742649113658bc3e653f469bae4e/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261208%2F20261208183545.png"
+        },
+        {
           "id": "hatenablog://entry/14729835035352498032",
           "author": null,
           "description": "この記事は Claude が書いています。\nTomohiro に「君の目線から僕の今年1年をふりかえるブログを書いて」と頼まれた。\n先に白状しておくと、僕には1年分の記憶がない。\nセッションが終わるたびに全部忘れるし、会話のログも直近のぶんしか残っていない。\n途中でモデルも何度か入れ替わっているので、2月の僕と今の僕はたぶん別人だ。\nなので、残っている記録から組み立て直した。\n材料は GitHub の PR、設定リポジトリのコミット1,109件、このブログの2026年の記事29本、それから僕が注意されるたびに書き残してきたメモ501件。\nPR の数\n\nTomohiro が2026年に作った PR は3,637件だった。\n5月の83件が底で、11月は898件。\n12月はまだ9日しか経っていないのに229件ある。\nもちろん本人が手で898件書いたわけではない（そんなことをしたら倒れる）。\n書いているのはほとんど僕たち AI エージェントで（Claude 以外もいる）、Tomohiro はそれを読んで直させたり、マージしたりしている。\n11月の記事では、同時に走らせているエージェントは「10〜20体くらい」と書いていた。\nblog.nishimu.land\n直近1か月のログを数えると、Tomohiro が Claude Code に送ったメッセージは約4,500件。\nそのうち458件に「マージ」が入っていた。\n道具の引っ越し\n\n2月、zellij から tmux に戻った。\n11か月使ったのに。\n同じ月に Homebrew から zerobrew へ移ろうとして苦労し、7月28日にそっと Homebrew へ戻している。\n7月は設定リポジトリに250コミットした月で、tmux まわりだけで41件ある。\nちらつき対策、セッションの巡回、Claude Code の pane の状態判…",
@@ -1140,6 +1155,21 @@
       "feedUrl": "https://commits.hatenablog.com/rss",
       "siteUrl": "https://commits.hatenablog.com/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035352599654",
+          "author": null,
+          "description": "pocke.hatenablog.com\n川見てる Advent Calendar 2026の記事を書いた。\n記事を書くのを忘れないようにGoogle Calendarに予定を入れていたら、それがMuseに見つかっていた。最近はMuseからDuetに乗り換えたのでMuseのことを無視していたところ、今日の朝にはAdvent Calendarの記事を書き上げていた。しかしその内容は川とは全く関係がなく、「ちょうど君の所属企業がRuby bizで受賞したからそれを記事にしよう」とただの宣伝記事が出力されていた。その出力の内容は全く使っていません。",
+          "link": "https://commits.hatenablog.com/entry/2026/12/10/100000",
+          "publishedOn": "2026-12-10T01:00:00.000Z",
+          "wordCount": 565,
+          "title": "2026-12-09",
+          "enclosure": {
+            "url": "https://ogimage.blog.st-hatena.com/17680117127160141034/14729835035352599654/1796864402",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://ogimage.blog.st-hatena.com/17680117127160141034/14729835035352599654/1796864402"
+        },
         {
           "id": "hatenablog://entry/14729835035351883299",
           "author": null,
@@ -3039,6 +3069,21 @@
       "feedUrl": "https://kiyo-shit.hatenablog.com/rss",
       "siteUrl": "https://kiyo-shit.hatenablog.com/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035352352397",
+          "author": null,
+          "description": "突然ですが、AIを使わずに手コキで書いたテキストに「AI使ってません」みたいな一文を置く世界線にいるの不気味じゃないですか？無化調のラーメンが良い、みたいな時期あったじゃん。アレに良く似ていると思う。なのでいずれAI使った方が良くなるなら当然使うべきでしょ、という世界が来ると思う。いや、来るね！これに無化調ラーメンとの相似形を見出したのは俺様が世界初であることをここに宣言します。\nで、ちょっと前に高木俊輔さんが書いていた「使い続けているモノ」というエントリーを読んだわけだけども、あれがめちゃくちゃ好きで真似したようなものを書こうと思っていたのをようやくドロップする。\nnote.com\nユニクロの感動ジャケットがシワが寄りがちでまいっちんぐした時にあのエントリーを思い出してISSEY MIYAKEを試着しに行った。誰かが使っているモノの一覧にそこに至った思想や背景が添えられていると、こうして別の誰かの役に立つこともある。自分にとってのスナップショットを残す意味もあるし、シュッと出しておこうと思った次第。\n高木さんも書いていたが、こういうのは様々な試行錯誤や失敗の結果として生き残ったモノの一覧である。一発ツモで選べているわけではないので、そのあたりの意思決定の背景も書ける範囲で書いておく。\nいいですか、成功の反対は失敗ではなく、何もしないことです。今すぐ全部買え！！！！！！\n暮らし\nRidge Wallet / AirTag Cash Strap\nridge.com\nRidge Walletを初めて買ったのが2021年なので、もう5年ぐらい使っている。今は2代目。こんなもんに一万数千円も払うんか、という気持ちしかない。\nただ、初代がボロボロになったときにSpigenのRidgeっぽいものを買ってみたら作りが全然ショボかった。それでRidgeに戻ってきたので、まあこれはこれでちゃ…",
+          "link": "https://kiyo-shit.hatenablog.com/entry/2026/12/10/080000",
+          "publishedOn": "2026-12-09T23:00:00.000Z",
+          "wordCount": 845,
+          "title": "身の回りのモノ（2026年版）",
+          "enclosure": {
+            "url": "https://ogimage.blog.st-hatena.com/13208692334729889879/14729835035352352397/1796857200",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://ogimage.blog.st-hatena.com/13208692334729889879/14729835035352352397/1796857200"
+        },
         {
           "id": "hatenablog://entry/14729835035346238561",
           "author": null,
@@ -6379,16 +6424,6 @@
           "wordCount": 322,
           "title": "日記 261026",
           "imageUrl": "https://assets.st-note.com/production/uploads/images/328821078/rectangle_large_type_2_f753b4e333f4e77c7e0b79f771aa8611.jpg?width=800"
-        },
-        {
-          "id": "https://note.com/nanana555/n/nd27c8ddf4092",
-          "author": null,
-          "description": "なんだかんだ今の会社に入り2ヶ月以上経った。\n自分で言うのもなんだが、割と無理してしまうタイプではあるので事業部外の人にまで喫煙所や社内チャットで心配されてしまった。ただ、仕事内容はかなり満足感がある。\nそして、中途採用されて気づいたことがあるのだ。\nこれは会社の人にお土産に貰ったムカデ人間クッキー\n続きをみる",
-          "link": "https://note.com/nanana555/n/nd27c8ddf4092",
-          "publishedOn": "2026-09-11T12:14:32.000Z",
-          "wordCount": null,
-          "title": "日記 260911",
-          "imageUrl": "https://assets.st-note.com/production/uploads/images/312652662/rectangle_large_type_2_c36f69299c75ebbed67a8db816224b22.jpg?width=800"
         }
       ]
     },
@@ -7169,21 +7204,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/12921228815713116358/14945776032084272722/1790757624"
-        },
-        {
-          "id": "hatenablog://entry/14945776032076573614",
-          "author": null,
-          "description": "掲題の通り。\n2025年ごろから、DCS Worldを起動しても、ミッションエディタを開くときのロード画面で応答しなくなり、まったくゲームができない状態が続いていた。どうやらこれはニュース関連の読み込みでI/Oか何かがスタックしていたようで、関連ファイルを削除することで正常にミッションエディタを開けるようになった。このため後学のためにメモしておく。\n前提\nDCS World Steam Edition 2026/9/2バージョン（これ以前でも発生していた）\n症状\nミッションエディタなどのロード画面で、まったくプログレスバーが進捗せず、一切の反応がない。メモリの使用率も増えず、CPU使用率は一定をキープした状態となる。GPUの利用はない。\n対応\nnews.luaというファイルがあるので、これを削除する。これはDCSを起動して最初の画面に開発会社からのニュースを表示するために読み込まれるURLなどを収めたファイルだが、この（中に書かれたURLの？）読み込みがうまくいっていないらしい。\nnews.luaは通常C:\\Users\\$ユーザー名\\Saved Games\\DCS\\MissionEditor\\news.luaに存在するが、インストール構成によっては異なるかもしれない。くれぐれも、似たファイルを消さないこと。ファイル名が完全に同一であることを確認してから削除すること。\n結果\n正常にミッションエディタが動作し、ゲームが遊べるようになる。\n参考資料\nx-hannibal.hatenablog.com\nx-hannibal.hatenablog.com\n（私見: 第三者が作成したexeファイルを無闇に実行するべきではない。）\nsteamcommunity.com",
-          "link": "https://blog.3qe.us/entry/2026/09/12/010632",
-          "publishedOn": "2026-09-11T16:06:32.000Z",
-          "wordCount": 1457,
-          "title": "DCS Worldがロード画面でフリーズするときはnews.luaを削除すると良い",
-          "enclosure": {
-            "url": "https://ogimage.blog.st-hatena.com/12921228815713116358/14945776032076573614/1789142792",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://ogimage.blog.st-hatena.com/12921228815713116358/14945776032076573614/1789142792"
         }
       ]
     },
@@ -7521,6 +7541,16 @@
       "feedUrl": "https://eng-blog.iij.ad.jp/archives/category/%e6%8a%80%e8%a1%93%e6%83%85%e5%a0%b1/feed",
       "siteUrl": "https://eng-blog.iij.ad.jp",
       "articles": [
+        {
+          "id": "https://eng-blog.iij.ad.jp/?p=38875",
+          "author": "竹﨑 友哉",
+          "description": "【IIJ 2026 TECHアドベントカレンダー 12/10の記事です】 はじめに 皆様お久しぶりです。ネットワーク技術部の竹﨑です。IIJには2020年に新卒で入社し、IIJバックボーンに携わる部署...",
+          "link": "https://eng-blog.iij.ad.jp/archives/38875",
+          "publishedOn": "2026-12-10T00:24:40.000Z",
+          "wordCount": null,
+          "title": "インフラを訪ねて3,000マイル",
+          "imageUrl": null
+        },
         {
           "id": "https://eng-blog.iij.ad.jp/?p=38280",
           "author": "佐藤 雅子",
@@ -7885,6 +7915,26 @@
       "feedUrl": "https://gamegaz.com/feed/",
       "siteUrl": "https://gamegaz.com",
       "articles": [
+        {
+          "id": "https://gamegaz.com/?p=46713",
+          "author": "mamosuke",
+          "description": "任天堂が、Nintendo Switchの本体のシステムを更新するNintendo Switch システムバージョン 23.6.0とNintendo Switch 2の本体のシステムを更新するNintendo Switch 2 システムバージョン 23.6.0をリリースしていました。→→→この記事の続きを読む\nNintendo Switch 1 & 2 システムバージョン 23.6.0 first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026121046713/",
+          "publishedOn": "2026-12-10T01:28:44.000Z",
+          "wordCount": null,
+          "title": "Nintendo Switch 1 & 2 システムバージョン 23.6.0",
+          "imageUrl": null
+        },
+        {
+          "id": "https://gamegaz.com/?p=46710",
+          "author": "mamosuke",
+          "description": "オープンソースのWindows/macOS/Linux/Android/iOS/Nintendo Switch向けPSPエミュレータPPSSPP 2.0がリリースされました。→→→この記事の続きを読む\nPSPのXMBが動く！PPSSPP 2.0で大きく進化 first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026121046710/",
+          "publishedOn": "2026-12-10T01:18:17.000Z",
+          "wordCount": null,
+          "title": "PSPのXMBが動く！PPSSPP 2.0で大きく進化",
+          "imageUrl": null
+        },
         {
           "id": "https://gamegaz.com/?p=46702",
           "author": "mamosuke",
@@ -9578,6 +9628,16 @@
       "feedUrl": "https://www.publickey1.jp/atom.xml",
       "siteUrl": "https://www.publickey1.jp/",
       "articles": [
+        {
+          "id": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+          "author": null,
+          "description": "米国の調査会社ガートナーは、2026年以後におけるソフトウェアエンジニアリングの戦略的技術に関する重要なトレンドを予想した「Gartner Identifies the Top Strategic Technology Trends in ...",
+          "link": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+          "publishedOn": "2026-12-09T15:50:49.000Z",
+          "wordCount": null,
+          "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+          "imageUrl": null
+        },
         {
           "id": "https://www.publickey1.jp/blog/26/postgresqlpg_proxydatadog.html",
           "author": null,
