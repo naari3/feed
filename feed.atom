@@ -2,10 +2,124 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-10T20:23:51.952Z</updated>
+    <updated>2026-12-11T10:41:49.439Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告]]></title>
+        <id>hatenablog://material/14729835035353328851</id>
+        <link href="https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000"/>
+        <updated>2026-12-11T07:32:30.000Z</updated>
+        <author>
+            <name>はてなブログ開発ブログ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHubのPRをターミナルでさばくTUIクライアント rui を公開した]]></title>
+        <id>hatenablog://entry/14729835035353292804</id>
+        <link href="https://blog.nishimu.land/entry/2026/12/11/123705?utm_source=feed"/>
+        <updated>2026-12-11T03:37:05.000Z</updated>
+        <summary type="html"><![CDATA[チームメンバーや AI コーディングエージェントが 1 日に何十本もの PR を開くようになると、ブラウザのタブではすぐに追い切れなくなります。
+ずっと自分用に育てていた Rust 製の GitHub PR 用 TUI クライアント、rui を公開しました。
+github.com
+以前「ライトセーバーは自分で作る(2026年)」の記事で未公開として少し触れていたやつです。まだ 0.0.x の初期開発中なので、キーバインドや設定は予告なく変わる前提で置いてあります。
+blog.nishimu.land
+UI は ratatui で組んでいます。PR のトリアージから diff の確認、コメント、マージまで、ターミナルから離れずに片付けたくて作りました。
+PR 一覧でのトリアージと整理
+GitHub の PR 一覧は件数が増えると、どれが今すぐマージできて、どれが CI で止まっていて、どれに未解決の指摘が残っているのかがパッと見えなくなります。
+rui の一覧画面ではマージ可能状態、CI の成否、未解決スレッド数、未読の変更、レビュー状況を 1 行に並べています。オーナーや draft、CI 状態での絞り込み、当面触らない PR のミュート、検索だけでなく、キャッシュしておいたマージ済みやクローズ済みの履歴もそのまま引けます。
+関連する PR をローカルのカスタムセクションに折りたたんでまとめたり、stacked PR をまとめてマージしたり、複数マークしてラベル付けや CI 再実行を一括で叩いたりできます。ブラウザでタブを何枚も開いて同じボタンを押し回る手間が減って地味に助かる。
+読む量を減らす diff レビュー
+
+PR を開いたあとに一番時間を食うのは、本質じゃない変更を読み飛ばす作業だと思ます。
+rui のレビュー画面は、import 群のように優先度の低い行を折りた…]]></summary>
+        <author>
+            <name>ちなみに</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【2026年12月-2】犬！？]]></title>
+        <id>hatenablog://entry/14729835035352790029</id>
+        <link href="https://crabgot.hatenablog.com/entry/2026/12/11/122510"/>
+        <updated>2026-12-11T03:25:10.000Z</updated>
+        <summary type="html"><![CDATA[わんわん！
+ 
+・映像欲が復活したからAE再契約するけど、なんだよこれは
+
+最高だぜ…
+
+・ハレ女
+楽しみすぎる
+世間に認知されてる変身ヒロインって設定、好きだねぇ……
+🌟 ハレ着のこだわり「洗濯タグ」 🪄
+ハレ女のハレ着には、洗濯タグが付いています！
+洗濯タグにはどうやら裏面も？
+ゲームで見るのをお楽しみに…✨️
+📌ただいま生放送配信中https://t.co/6GoleufXAa#ハレ女 #ハレ女部 pic.twitter.com/ryQij7FhrI
+2026年12月5日
+
+
+マジで萌えすぎ
+ 
+・流行ってねえからなんなんだ
+音MADが流行ってたことなんて今まで一度もねえわ
+ 
+・えぐスギィ!!
+
+ 
+インムロボが今年もやってくる～🎶
+Immu Robo is coming again this year~🎶
+Immu Robo torna anche quest'anno~🎶
+Immu Robo revient cette année ~🎶
+Immu Robo kommt dieses Jahr wieder~🎶
+Immu Robo viene de nuevo este año ~ 🎶
+Immu Robo снова появится в этом году~🎶
+Immu Robo 今年又来啦~🎶
+임무로보가 올해도 올거야~🎶
+ 
+・萌え萌えだっち！（オタクのくちぱっち）
+ 
+・10選
+今年は音MAD10選を提出しない
+理由はなんかつかれたから
+別に隠してるわけじゃないからここに貼っとくか
+2026年の特に好きな動画
+www.nicovideo.jp
+ 
+・今週の良かった動画
+www.nicovideo.jp
+www.nicovideo.jp
+www.nicovideo.jp
+ 
+そんな感じかな
+ 
+じゃ！]]></summary>
+        <author>
+            <name>なんて巨大なカニゴット</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MinecraftでSwitch 2をハック bedROP by falsidge]]></title>
+        <id>https://gamegaz.com/?p=46720</id>
+        <link href="https://gamegaz.com/2026121146720/"/>
+        <updated>2026-12-11T02:35:07.000Z</updated>
+        <summary type="html"><![CDATA[falsidge氏がNintendo Switch 2でexploitのエントリーポイントとして利用できるbedROPをリリースしていました。→→→この記事の続きを読む
+MinecraftでSwitch 2をハック bedROP by falsidge first appeared on 大人のためのゲーム講座.]]></summary>
+        <author>
+            <name>mamosuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWS BuilderCardsの教育的活用について考えてみた]]></title>
+        <id>https://eng-blog.iij.ad.jp/?p=39124</id>
+        <link href="https://eng-blog.iij.ad.jp/archives/39124"/>
+        <updated>2026-12-11T00:25:45.000Z</updated>
+        <summary type="html"><![CDATA[【IIJ 2026 TECHアドベントカレンダー 12/11の記事です】 はじめに 皆さんはAWS BuilderCardsというカードゲームをご存知でしょうか？ AWSをテーマとしたカードゲームであ...]]></summary>
+        <author>
+            <name>k-hoshina</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[PQC 移行の難しさと自前で持たない暗号化]]></title>
         <id>https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html</id>
@@ -8393,6 +8507,52 @@ tweet.app のアカウントを作ってみた。$20だし面白半分で。し�
 GameGaz Daily 2026.10.14 first appeared on 大人のためのゲーム講座.]]></summary>
         <author>
             <name>mamosuke</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【完全比較】ジャパネットの日立ラクかるパワーブーストサイクロン(PV-BHL6000J)は下取りで本当に安いのか？市販7機種の違いは？(口コミ)]]></title>
+        <id>hatenablog://entry/14945776032075342622</id>
+        <link href="https://hardshopper.hatenablog.com/entry/pvbhl6000j"/>
+        <updated>2026-10-13T20:20:00.000Z</updated>
+        <summary type="html"><![CDATA[どうも、ジャパネット価格調査が趣味の僕です。
+ 
+ジャパネットの「利益還元祭」が始まりました。
+毎年この時期に開かれる、ジャパネットの年末の大型セールで、今年で28回目です。
+ジャパネットのセールの中でも、値引きや下取りが特に大きい、「お得」を前面に出したセールです。
+ 
+その「超目玉」に、日立のコードレス掃除機がスタンド付きで入っていました。
+
+特集ページでは「過去最安値！スタンドセットがお得！」とアピールされています。
+ 
+本日価格を見ていくのは、こちら。
+ラクかるパワーブーストサイクロン<PV-BHL6000J>
+
+（ジャパネット公式サイトより）
+ 
+日立とジャパネットの共同開発モデルで、「日立人気2機種のいいとこ取りしたジャパネットオリジナル」とあります。
+ 
+軽さが売りの「ラクかるスティック」と、吸引力が売りの「パワーブーストサイクロン」。
+その2つのいいところを取った、という商品名です。
+ 
+軽さと吸引力の「いいとこ取り」
+本当なら、最高じゃないですか。
+ 
+今回もこのジャパネットオリジナルモデルが本当に買いなのか？を調べていきます。
+ 
+【値下げ】前回のセールから約1か月半でまた安く！ジャパネットモデル（PV-BHL6000J）は過去最安値に
+ 
+実はこの掃除機、前回のセールのときにも、この記事で価格を調べていました。
+前回のセールと、今回の利益還元祭の値段を並べるとこうなります。
+
+（ジャパネット公式サイトより。左が前回のセール、右が今回の利益還元祭）
+ 
+前回のセールは、5月28日から8月27日までの「3万円下取り」で、スタンドとのセットのお支払総額は41,870円でした。
+ところが、そのセールが終わってから約1か月半。
+10月13日に始まった利益還元祭で、下取りがさらに増えて「3万2千円下取り」になり、お支払総額は39,870円になりました。
+ 
+前回の…]]></summary>
+        <author>
+            <name>僕とネットショッピング</name>
         </author>
     </entry>
     <entry>

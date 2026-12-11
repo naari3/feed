@@ -713,6 +713,21 @@
       "siteUrl": "https://blog.nishimu.land/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035353292804",
+          "author": null,
+          "description": "チームメンバーや AI コーディングエージェントが 1 日に何十本もの PR を開くようになると、ブラウザのタブではすぐに追い切れなくなります。\nずっと自分用に育てていた Rust 製の GitHub PR 用 TUI クライアント、rui を公開しました。\ngithub.com\n以前「ライトセーバーは自分で作る(2026年)」の記事で未公開として少し触れていたやつです。まだ 0.0.x の初期開発中なので、キーバインドや設定は予告なく変わる前提で置いてあります。\nblog.nishimu.land\nUI は ratatui で組んでいます。PR のトリアージから diff の確認、コメント、マージまで、ターミナルから離れずに片付けたくて作りました。\nPR 一覧でのトリアージと整理\nGitHub の PR 一覧は件数が増えると、どれが今すぐマージできて、どれが CI で止まっていて、どれに未解決の指摘が残っているのかがパッと見えなくなります。\nrui の一覧画面ではマージ可能状態、CI の成否、未解決スレッド数、未読の変更、レビュー状況を 1 行に並べています。オーナーや draft、CI 状態での絞り込み、当面触らない PR のミュート、検索だけでなく、キャッシュしておいたマージ済みやクローズ済みの履歴もそのまま引けます。\n関連する PR をローカルのカスタムセクションに折りたたんでまとめたり、stacked PR をまとめてマージしたり、複数マークしてラベル付けや CI 再実行を一括で叩いたりできます。ブラウザでタブを何枚も開いて同じボタンを押し回る手間が減って地味に助かる。\n読む量を減らす diff レビュー\n\nPR を開いたあとに一番時間を食うのは、本質じゃない変更を読み飛ばす作業だと思ます。\nrui のレビュー画面は、import 群のように優先度の低い行を折りた…",
+          "link": "https://blog.nishimu.land/entry/2026/12/11/123705?utm_source=feed",
+          "publishedOn": "2026-12-11T03:37:05.000Z",
+          "wordCount": null,
+          "title": "GitHubのPRをターミナルでさばくTUIクライアント rui を公開した",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/e3ba7a24a0679ac17b8023f0cb6db492ec855cc1/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261211%2F20261211123027.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/e3ba7a24a0679ac17b8023f0cb6db492ec855cc1/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261211%2F20261211123027.png"
+        },
+        {
           "id": "hatenablog://entry/14729835035352010544",
           "author": null,
           "description": "2026年11月22日、OpenAI のチーフサイエンティスト Jakub Pachocki 氏が「Perplexity and Intelligence」という記事を出しました。\n社内で追ってきた事前学習の log-perplexity を初めて公開し、各社がこの値を安全基準の共通の物差しにして、上限を決めようと呼びかけています。\n12月4日には Anthropic の Jared Kaplan 氏が自社の数値を出して応えました。損失は研究の道具としては優秀だけれど、それだけで上限を決めると抜け道が多い、という返事です。\n僕の見立ては、共通の評価データがないうちは上限を決めても機能しにくい、というものです。\nパープレキシティは言語モデルの予測の上手さを表す指標で、検索サービスの Perplexity とは関係ありません。\nopenai.com\nパープレキシティとは\n学習に使っていないデータを見せて、次のトークンを平均してどれだけ正確に予測できるかを表す値です。\nOpenAI が追っているのはその対数で、交差エントロピー損失と同じもの。低いほど予測が上手い。\n測っているのは、大量のデータで事前学習した素のモデル（ベースモデル）の実力です。\nプロンプト、ファインチューニング、強化学習（RL）、chain-of-thought で引き出した能力は、この値には入りません。\n\n評価データは、GPT-3.5 以降ずっと社内のコードベースの固定スナップショットだと脚注にあります。\nOpenAI が公開した数値\n本文に書かれている数値は次のとおりです。\n 値 \n 本文の説明 \n\n\n\n\n 約 0.99 \n GPT-3.5 \n\n\n 約 0.91 \n GPT-4 \n\n\n 0.8 未満 \n サイバーセキュリティや数学で大きな能力が現れた \n\n\n 約 0.76 \n このモデルにしてから、未解決の数…",
@@ -1904,6 +1919,21 @@
       "siteUrl": "https://crabgot.hatenablog.com/",
       "articles": [
         {
+          "id": "hatenablog://entry/14729835035352790029",
+          "author": null,
+          "description": "わんわん！\n \n・映像欲が復活したからAE再契約するけど、なんだよこれは\n\n最高だぜ…\n\n・ハレ女\n楽しみすぎる\n世間に認知されてる変身ヒロインって設定、好きだねぇ……\n🌟 ハレ着のこだわり「洗濯タグ」 🪄\nハレ女のハレ着には、洗濯タグが付いています！\n洗濯タグにはどうやら裏面も？\nゲームで見るのをお楽しみに…✨️\n📌ただいま生放送配信中https://t.co/6GoleufXAa#ハレ女 #ハレ女部 pic.twitter.com/ryQij7FhrI\n2026年12月5日\n\n\nマジで萌えすぎ\n \n・流行ってねえからなんなんだ\n音MADが流行ってたことなんて今まで一度もねえわ\n \n・えぐスギィ!!\n\n \nインムロボが今年もやってくる～🎶\nImmu Robo is coming again this year~🎶\nImmu Robo torna anche quest'anno~🎶\nImmu Robo revient cette année ~🎶\nImmu Robo kommt dieses Jahr wieder~🎶\nImmu Robo viene de nuevo este año ~ 🎶\nImmu Robo снова появится в этом году~🎶\nImmu Robo 今年又来啦~🎶\n임무로보가 올해도 올거야~🎶\n \n・萌え萌えだっち！（オタクのくちぱっち）\n \n・10選\n今年は音MAD10選を提出しない\n理由はなんかつかれたから\n別に隠してるわけじゃないからここに貼っとくか\n2026年の特に好きな動画\nwww.nicovideo.jp\n \n・今週の良かった動画\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\n \nそんな感じかな\n \nじゃ！",
+          "link": "https://crabgot.hatenablog.com/entry/2026/12/11/122510",
+          "publishedOn": "2026-12-11T03:25:10.000Z",
+          "wordCount": null,
+          "title": "【2026年12月-2】犬！？",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/26b7236375e0c303e7d128f8d297d66d75f4ca73/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20261210%2F20261210122407.jpg",
+            "type": "image/jpeg",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/26b7236375e0c303e7d128f8d297d66d75f4ca73/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fc%2Fcomariai%2F20261210%2F20261210122407.jpg"
+        },
+        {
           "id": "hatenablog://entry/14729835035348507672",
           "author": null,
           "description": "オウッ！！\n\nいくぞ！\n \n・エバーグリーン\nyoutu.be\nめちゃくちゃいいね……\nめちゃくちゃいい……\nどうやら1025（+3）匹いるらしいし、とにかく30周年はこの数字でやっていくぞという気概を感じるね。とにかくポケモンがよく動く！ポワルンが晴れにするシーンが特に好きだ……\n拾い方も素晴らしくて、各世代のライドポケモンとかアニポケとか点字とかポケスタとか……すごいとこからネタ見つけてくるな！？みたいなのが多い……\nあと結構良い位置でサワムラー出てきてめちゃ嬉しかったね。\n \n・絵\n趣味絵やってなさすぎる。ずっと原稿してた。\nもっと落書きやりてえよ……\n \n・ウワサ\n \n\n大先輩はバターやマーガリンを直接食べてそう\n2012年9月4日\n\n\nいまここが聖地になってるらしいんだけど結構リプライ見てぎょっとするというか、リアルな時の流れとか認識の差みたいなの感じて、ぎょっとしてる\n \n・2026年\n各種サービスでまとめみたいなのが出てる。\n例によってニコニコでも一番視聴したユーザーが出てきたんだけど\n\nまたかよ！！3年連続とかじゃない？\n\n\nSpotifyはこうだった。確かに。\n\n \n・AI\n結局AI使ってる浅はかさがダルいってのが今の俺に起こりがちなストレスの結論なんだけど、いずれジブリっぽい自画像をアイコンにしてるおじさんを許せる日が来るのか、もしくは発展によってその違和感すら薄れていくのかって感じ\n後者のほうが速いと思います\n \n・ノーコメもありや\n\nみんなマジでAOCの精神見習ったほうが良いよ\n悪いオタクがずっと騒いでる\n \n・今週の良かった動画\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\nwww.nicovideo.jp\n \nそんな感じかな！\n \nあとアドカレ参加してたわ\ncrabgot.hatenablog.com\n \nじゃ！",
@@ -2674,6 +2704,21 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/ac441c9540633525f5531a70d81c2e476733e03c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20261013%2F20261013234010.jpg"
+        },
+        {
+          "id": "hatenablog://entry/14945776032075342622",
+          "author": null,
+          "description": "どうも、ジャパネット価格調査が趣味の僕です。\n \nジャパネットの「利益還元祭」が始まりました。\n毎年この時期に開かれる、ジャパネットの年末の大型セールで、今年で28回目です。\nジャパネットのセールの中でも、値引きや下取りが特に大きい、「お得」を前面に出したセールです。\n \nその「超目玉」に、日立のコードレス掃除機がスタンド付きで入っていました。\n\n特集ページでは「過去最安値！スタンドセットがお得！」とアピールされています。\n \n本日価格を見ていくのは、こちら。\nラクかるパワーブーストサイクロン<PV-BHL6000J>\n\n（ジャパネット公式サイトより）\n \n日立とジャパネットの共同開発モデルで、「日立人気2機種のいいとこ取りしたジャパネットオリジナル」とあります。\n \n軽さが売りの「ラクかるスティック」と、吸引力が売りの「パワーブーストサイクロン」。\nその2つのいいところを取った、という商品名です。\n \n軽さと吸引力の「いいとこ取り」\n本当なら、最高じゃないですか。\n \n今回もこのジャパネットオリジナルモデルが本当に買いなのか？を調べていきます。\n \n【値下げ】前回のセールから約1か月半でまた安く！ジャパネットモデル（PV-BHL6000J）は過去最安値に\n \n実はこの掃除機、前回のセールのときにも、この記事で価格を調べていました。\n前回のセールと、今回の利益還元祭の値段を並べるとこうなります。\n\n（ジャパネット公式サイトより。左が前回のセール、右が今回の利益還元祭）\n \n前回のセールは、5月28日から8月27日までの「3万円下取り」で、スタンドとのセットのお支払総額は41,870円でした。\nところが、そのセールが終わってから約1か月半。\n10月13日に始まった利益還元祭で、下取りがさらに増えて「3万2千円下取り」になり、お支払総額は39,870円になりました。\n \n前回の…",
+          "link": "https://hardshopper.hatenablog.com/entry/pvbhl6000j",
+          "publishedOn": "2026-10-13T20:20:00.000Z",
+          "wordCount": null,
+          "title": "【完全比較】ジャパネットの日立ラクかるパワーブーストサイクロン(PV-BHL6000J)は下取りで本当に安いのか？市販7機種の違いは？(口コミ)",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/04d9d130b64533e213409afd40d0c7c17acd273b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20261014%2F20261014052008.jpg",
+            "type": "image/jpeg",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/04d9d130b64533e213409afd40d0c7c17acd273b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhardshopper%2F20261014%2F20261014052008.jpg"
         },
         {
           "id": "hatenablog://entry/14945776032087269367",
@@ -4241,6 +4286,21 @@
       "feedUrl": "https://staff.hatenablog.com/rss",
       "siteUrl": "https://staff.hatenablog.com/",
       "articles": [
+        {
+          "id": "hatenablog://material/14729835035353328851",
+          "author": null,
+          "description": "",
+          "link": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+          "publishedOn": "2026-12-11T07:32:30.000Z",
+          "wordCount": null,
+          "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告",
+          "enclosure": {
+            "url": "https://cdn.user.blog.st-hatena.com/default_entry_og_image/62150696/1655711859647008",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.user.blog.st-hatena.com/default_entry_og_image/62150696/1655711859647008"
+        },
         {
           "id": "hatenablog://entry/14729835035351843949",
           "author": null,
@@ -7532,6 +7592,16 @@
       "siteUrl": "https://eng-blog.iij.ad.jp",
       "articles": [
         {
+          "id": "https://eng-blog.iij.ad.jp/?p=39124",
+          "author": "k-hoshina",
+          "description": "【IIJ 2026 TECHアドベントカレンダー 12/11の記事です】 はじめに 皆さんはAWS BuilderCardsというカードゲームをご存知でしょうか？ AWSをテーマとしたカードゲームであ...",
+          "link": "https://eng-blog.iij.ad.jp/archives/39124",
+          "publishedOn": "2026-12-11T00:25:45.000Z",
+          "wordCount": null,
+          "title": "AWS BuilderCardsの教育的活用について考えてみた",
+          "imageUrl": null
+        },
+        {
           "id": "https://eng-blog.iij.ad.jp/?p=38875",
           "author": "竹﨑 友哉",
           "description": "【IIJ 2026 TECHアドベントカレンダー 12/10の記事です】 はじめに 皆様お久しぶりです。ネットワーク技術部の竹﨑です。IIJには2020年に新卒で入社し、IIJバックボーンに携わる部署...",
@@ -7905,6 +7975,16 @@
       "feedUrl": "https://gamegaz.com/feed/",
       "siteUrl": "https://gamegaz.com",
       "articles": [
+        {
+          "id": "https://gamegaz.com/?p=46720",
+          "author": "mamosuke",
+          "description": "falsidge氏がNintendo Switch 2でexploitのエントリーポイントとして利用できるbedROPをリリースしていました。→→→この記事の続きを読む\nMinecraftでSwitch 2をハック bedROP by falsidge first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026121146720/",
+          "publishedOn": "2026-12-11T02:35:07.000Z",
+          "wordCount": null,
+          "title": "MinecraftでSwitch 2をハック bedROP by falsidge",
+          "imageUrl": null
+        },
         {
           "id": "https://gamegaz.com/?p=46713",
           "author": "mamosuke",
