@@ -358,21 +358,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032078154536/1789471441"
-        },
-        {
-          "id": "hatenablog://entry/14945776032077117939",
-          "author": null,
-          "description": "また別冊作りました。3冊目です。このところGPTさんとの会話が楽しすぎて止まれません。概念マイニングが楽しすぎます。\nしていることは単純で、ネットにあるcodex, agents記事の要点だけを抽出してもらいます。んで、その既視感をまとめて蒸留し、文章したものをドキュメントの体裁にし直した、ということになると思います。たぶん、codex使っている方なら既視感マシマシかと思います。でも、一方で、言葉の端を捕まえるために固い文章になっています。暇な方どうぞー。\nakkera102.github.io",
-          "link": "https://akkera102.hatenablog.com/entry/2026/09/13/110511",
-          "publishedOn": "2026-09-13T02:05:11.000Z",
-          "wordCount": 518,
-          "title": "Agent Observation",
-          "enclosure": {
-            "url": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032077117939/1789265219",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032077117939/1789265219"
         }
       ]
     },
@@ -712,6 +697,21 @@
       "feedUrl": "https://blog.nishimu.land/rss",
       "siteUrl": "https://blog.nishimu.land/",
       "articles": [
+        {
+          "id": "hatenablog://entry/14729835035353494797",
+          "author": null,
+          "description": "この記事は「趣 Advent Calendar 2026」の12日目の記事です。\n昨日は tobya さんの「AIが感情表現できる文字装飾をMarkdownに入れた」でした。趣がありますね。\n愉快に生きるために、できるだけ体調を「楽して」いい状態に保ちたいと思っています。\n仕事のために、頭の回転もできる限り快調にしておきたい。\nそんな理由で長いこといろんなサプリを飲んでいたのだけれど、気づけば種類が増えてきて、本当に効いているのかよく分からなくなっていた。\nなので最近、Grok bot に今飲んでいるものを全部渡して、根拠の強さや成分の重複、普段飲んでいる薬との飲み合わせまでまとめて見直してもらいました。\n（あくまで自分のメモなので、医療的な助言ではないです）\n\n続けているもの\nUHAグミサプリ ルテイン（1日10mg）は、目の黄斑にたまってブルーライトを吸収し、画面作業の視機能を支える根拠があるらしい。\n一日じゅう画面を見ている仕事柄、これは素直に続けます。\nUHAグミサプリ ビタミンD3（1日1,500IU）も継続。\n骨だけでなく免疫や気分にも関わっていて、日本人は不足しがちとのことです。\n今の量なら安全な範囲なので、そのまま飲むことにしました。\nハルクファクターのクレアチン（1日3〜5g）は、筋肉と脳ですばやくエネルギーを作る材料になります。\n認知への効果は高齢者や睡眠不足のときに出やすいらしく、普段の調子への効果はそれほど強くないのだけれど、安全で安いので続けて損はないという判断になった。\nちなみに飲むと血液検査でクレアチニン値が上がるので、検査のときは飲んでいることを伝えた方がいいそうです。\n酪酸菌の ミヤリサン は、腸内で酪酸を作ってお腹の調子を整えてくれます。\n普段飲んでいる薬と合わせて飲むと気分が上向いたという小規模な試験もあるらしく、飲み合わせもいいようなのでこのまま続けます。\nLaboTech-pH NMN38500 は、Grok bot からは「どちらでも」という評価だった。\n飲むと血中の NAD+ は上がるけれど、認知への効果を測った臨床試験では差が出ておらず、値段のわりに得るものがはっきりしないらしい。\nただ個人的には飲み始めてからいい印象があるので、これは自分の感覚を信じて続けています。\nblog.nishimu.land\n増やしたものと足したもの\n\nネイチャーメイド スーパーフィッシュオイル は、EPA と DHA が脳の細胞膜の材料になって炎症を抑えてくれるのだけれど、1粒あたり合計 270mg しかない。\n研究で効果を見ているのは 1g 以上らしく、今の量だとまるで足りないから「増やすかやめるかの二択」と言われた。\nなので飲む量を2錠に増やして、ついでにサバ缶も買って食べるようにしました。\n（サプリでちまちま足すより魚を食べた方が速い気もする）\n新しく足したのはマグネシウムです。\n日本人は不足しがちで、神経の興奮を落ち着かせて眠りが深くなったり気分の落ち込みが軽くなったりする裏付けがそれなりにあるらしい。\n脳の調子は睡眠の質で大きく変わるので、最優先で足すことにして iHerb で Doctor's Best High Absorption Magnesium（240錠）を買いました。\nサプリからの摂取上限である 350mg 未満におさまるよう、1日 200mg を目安に飲んでいます。\nやめたもの\n\nビオチンは欠乏していなければ効果の根拠がなく、飲んでいる NMN のカプセルにもすでに入っていた。\n甲状腺などの血液検査の値を狂わせることもあるらしく、採血前に数日休むのも面倒なのでやめた。\n単体のビタミンCもやめました。\nほかのサプリやグミからもとっているし、そもそも食事で足りているとのこと。\n1日 1g を超えると尿路結石のリスクが上がるらしいので、わざわざ単体で足す理由がない。\nキューピーコーワヒーリング も疲労回復の根拠は弱く、ビタミンB群やビタミンCがほかと重複するとの判定だった。\nこれは今ある分を飲み切ったらやめる予定です。\nしばらく様子見\n見直したあとのラインナップであれば、普段飲んでいる薬との飲み合わせも今のところ問題はないとのことでした。\nマグネシウムは飲み始めたばかりで体感はまだ特にないので、しばらく続け様子をみようと思います。\n明日は Tomochika Hara さんの「趣」です。楽しみですね！",
+          "link": "https://blog.nishimu.land/entry/2026/12/12/000000?utm_source=feed",
+          "publishedOn": "2026-12-11T15:00:00.000Z",
+          "wordCount": null,
+          "title": "飲んでいるサプリを見直した",
+          "enclosure": {
+            "url": "https://cdn.image.st-hatena.com/image/scale/7cf53ada44f86de2eb2f324f654f004d0408d730/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261211%2F20261211213802.png",
+            "type": "image/png",
+            "length": "0"
+          },
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/7cf53ada44f86de2eb2f324f654f004d0408d730/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSixeight%2F20261211%2F20261211213802.png"
+        },
         {
           "id": "hatenablog://entry/14729835035353292804",
           "author": null,
@@ -1889,21 +1889,6 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/03ed976c9e2f24e4ea932ff660f5d5400a045577/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FP%2FPocke%2F20260913%2F20260913130819.jpg"
-        },
-        {
-          "id": "hatenablog://entry/14945776032076938681",
-          "author": null,
-          "description": "mixi.social\n冬瓜\n冬瓜とスペアリブを煮込んでスープにした。\nかなり大きい鍋ギリギリにスープが出来たが、それでもまだ冬瓜が半分以上余っている。使っていきたい。\n冬瓜が大きすぎて、包丁で切っている時にハクミコを感じた。",
-          "link": "https://commits.hatenablog.com/entry/2026/09/13/100000",
-          "publishedOn": "2026-09-13T01:00:00.000Z",
-          "wordCount": 525,
-          "title": "2026-09-12",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/6fb0048ecb5a7e3649025619220de3a063a46ee8/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FP%2FPocke%2F20260912%2F20260912170018.jpg",
-            "type": "image/jpeg",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/6fb0048ecb5a7e3649025619220de3a063a46ee8/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FP%2FPocke%2F20260912%2F20260912170018.jpg"
         }
       ]
     },
@@ -3890,21 +3875,6 @@
             "length": "0"
           },
           "imageUrl": "https://cdn.image.st-hatena.com/image/scale/b5a0d27d01293f6823909e6a0466dbf1ea7c2f49/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fslideglide%2F20260911%2F20260911020832.jpg"
-        },
-        {
-          "id": "hatenablog://entry/14945776032076986354",
-          "author": null,
-          "description": "わたくしめちゃくちゃに音楽が好きなんですけど、\nnomolk.hatenablog.com\nただここ最近はもう何年も、ただSpotifyのレコメンドロジックに任せてひたすら流れてくるものを聴きまくり気に入ったものをお気に入りに溜めていく、というめちゃくちゃ受動的なリスナー生活を送っていました。\nそれでも好きな曲は増えていくのですが、それがどこの人なのかもわからないし、新譜なのか10年以上前の曲なのかも知らない。堕落としか言いようがありません。\n\nところがですよ、最近になってうちのChatGPTが毎朝最新の音楽情報を送ってくれるようになりまして、すげえいい感じに新しい音楽を知ることができるようになりました。\nそのやり方を紹介したいと思います。\n音楽レコメンドタスクとは\n使っているレコメンドのざっくりした仕組みはこうです。\n（下準備）自分の音楽の好みを教える\n（ここから毎朝）ChatGPTがネットを巡回して音楽情報を仕入れる\nその中から僕が好きそうなものを選別、５～１０件ほどの解説付きテキストニュースを書いてくれる。\nニュースに関連する曲をSpotifyのプレイリストに登録してくれる\nプレイリストのリンクとニュースを一緒に送ってくれる\nニュースは例えばこんな感じ\n\n\n単にひとつの記事の要約ではなく、複数の情報源から補足しつつまとめてくれているみたいです。\nプレイリストの選曲はこう\n\n※なんか自分のChatGPTと違うな……と思った人はこれを見よう\nで、実際Spotify上にできてくるプレイリストがこんな感じ（上の例とは別の日）\n\nで、これをたとえば朝起きたらベッドの中でテキストだけ読んで歯磨きしながら聴いてもいいし、通勤電車の中で読んだり聴いたりしてもいい。\n聴いたうえで感想を言うとちゃんと次回以降のチョイスに反映してくれるし、気に入った曲が先行シングルだった場合はアルバムが出…",
-          "link": "https://nomolk.hatenablog.com/entry/2026/09/13/200600",
-          "publishedOn": "2026-09-13T11:06:00.000Z",
-          "wordCount": null,
-          "title": "毎朝ChatGPTに音楽情報とSpotifyプレイリストを送ってもらい、「新譜をチェックする楽しみ」を取り戻す",
-          "enclosure": {
-            "url": "https://cdn.image.st-hatena.com/image/scale/cf74ae83f3ef9218cf2c76720cfebf8639564d6c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fslideglide%2F20260913%2F20260913012244.png",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/cf74ae83f3ef9218cf2c76720cfebf8639564d6c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fslideglide%2F20260913%2F20260913012244.png"
         }
       ]
     },
@@ -6242,16 +6212,6 @@
           "wordCount": 1863,
           "title": "OTTって何なんでしたっけ",
           "imageUrl": "https://assets.st-note.com/production/uploads/images/343190907/rectangle_large_type_2_b9f077ca39188025ee220bb79ea6d58a.png?width=800"
-        },
-        {
-          "id": "https://note.com/hercelot/n/nd8a91fc84abc",
-          "author": null,
-          "description": "仕事を終えて府中駅に帰ってきた21時過ぎ。ここから自宅はまあまあ遠いところにある。徒歩が嫌な程度には。\nで、府中市中央図書館にいった。ここは大きい上に22時までやっているのがありがたい。蔵書も多くて椅子も多い。\nいつもは、面陳の特集棚を軽くながめては、ネット予約しておいたお目当ての本をピックしたらサッと帰ってしまいがちだが、今日は児童書コーナーに行く。\nこんな遅い時間には、子どもは一人もいない。絵本であろうと作者名でソートされている。日本語と英語は分けられるが、翻訳絵本は日本の絵本と同列に並ぶ。別枠では0-2歳児向けの棚、土足禁止でこぐまちゃんやうさこちゃんが並ぶ低い低い棚。読み聞かせに向く本のピックアップ。\"手触りでも楽しめる\"特集棚。\"時代を超えて楽しめる100選\"。敬老の日合わせの\"おじいちゃん・おばあちゃん\"特集。中秋の名月合わせの\"お月見\"特集。キュレーションの存在にじんとする。\nとくにじんとするのは、それが売上のために行われているものじゃないからだ（売上のための努力をけなしているのではなく、それらをあまりに沢山見すぎている　ふつうに生きているだけで）。\n続きをみる",
-          "link": "https://note.com/hercelot/n/nd8a91fc84abc",
-          "publishedOn": "2026-09-13T13:31:39.000Z",
-          "wordCount": null,
-          "title": "日記260909",
-          "imageUrl": "https://assets.st-note.com/production/uploads/images/313388184/rectangle_large_type_2_e6b152168070fbc50ca3f7748882852d.jpg?width=800"
         }
       ]
     },
@@ -6616,6 +6576,16 @@
       "feedUrl": "https://note.com/rainy_raincoat/rss",
       "siteUrl": "https://note.com/rainy_raincoat",
       "articles": [
+        {
+          "id": "https://note.com/rainy_raincoat/n/n713b4bfa6f53",
+          "author": null,
+          "description": "この記事は 言葉遊び Advent Calendar 2026 参加記事です\n      adventar.org  \n続きをみる",
+          "link": "https://note.com/rainy_raincoat/n/n713b4bfa6f53",
+          "publishedOn": "2026-12-11T15:01:55.000Z",
+          "wordCount": null,
+          "title": "他の人が設定したルールでリポグラムショートショートを書いた",
+          "imageUrl": null
+        },
         {
           "id": "https://note.com/rainy_raincoat/n/n630cc6ff4766",
           "author": null,
@@ -7243,6 +7213,16 @@
       "siteUrl": "https://blog.jxck.io/",
       "articles": [
         {
+          "id": "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html",
+          "author": null,
+          "description": "最初の提案から 25 年以上経ち、ついに .web ドメインが gTLD に追加された。このドメインの意味と、取得するかどうかについて解説する。",
+          "link": "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html",
+          "publishedOn": "2026-12-12T00:00:00.000Z",
+          "wordCount": null,
+          "title": "新しい gTLD の .web ドメインについて",
+          "imageUrl": null
+        },
+        {
           "id": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
           "author": null,
           "description": "量子コンピュータの実現を待たずに、PQC への移行が前倒しされる時代に突入した。では、具体的に何をどう対応すれば良いのだろうか?対応するうえでの懸念点などについて解説する。この記事は、サイバーセキュリティアドベントカレンダー 6 日目である。",
@@ -7380,6 +7360,16 @@
       "siteUrl": "https://blog.lai.so/",
       "articles": [
         {
+          "id": "6b1c1407269a9900018added",
+          "author": "laiso",
+          "description": "Googleが新しい画像生成モデル「Nano Banana 3」をリリースしました。GeminiアプリやAPIで使えます。今回のNano Banana 3の更新内容",
+          "link": "https://blog.lai.so/29-nano-banana-3/",
+          "publishedOn": "2026-12-11T15:32:33.000Z",
+          "wordCount": null,
+          "title": "#29 Nano Banana 3",
+          "imageUrl": null
+        },
+        {
           "id": "6b13f1fd0da8fa0001b600dc",
           "author": "laiso",
           "description": "前回のOrca Botsの記事で少し触れた、Ghostty 作者の Mitchell Hashimoto らの新会社 Superlogical が出した端末・マルチプレクサー Rex が、パブリック",
@@ -7497,16 +7487,6 @@
           "publishedOn": "2026-09-17T14:48:11.000Z",
           "wordCount": null,
           "title": "#21 Jev",
-          "imageUrl": null
-        },
-        {
-          "id": "6aa6a3b8e65afa000101bd9e",
-          "author": "laiso",
-          "description": "先月から、本ニュースレターの運用と配信内容を月に一度振り返ることにしました。\n今回はその8月分です。\n投",
-          "link": "https://blog.lai.so/2026-08/",
-          "publishedOn": "2026-09-13T13:28:53.000Z",
-          "wordCount": null,
-          "title": "2026年8月のニュースレター運用ふりかえり",
           "imageUrl": null
         }
       ]
@@ -7975,6 +7955,16 @@
       "feedUrl": "https://gamegaz.com/feed/",
       "siteUrl": "https://gamegaz.com",
       "articles": [
+        {
+          "id": "https://gamegaz.com/?p=46722",
+          "author": "mamosuke",
+          "description": "hexkyz氏がFusée Gelée(NVIDIA Tegraプロセッサの脆弱性を利用し起動時に任意のコードを実行するcoldboot exploit)を利用したりModチップを利用したりすることで起動することができるNintendo SwitchのカスタムファームウェアAtmosphère 1.12.3をリリースしていました。→→→この記事の続きを読む\n23.6.0対応 Atmosphère 1.12.3(48d32d177) first appeared on 大人のためのゲーム講座.",
+          "link": "https://gamegaz.com/2026121146722/",
+          "publishedOn": "2026-12-11T12:23:27.000Z",
+          "wordCount": null,
+          "title": "23.6.0対応 Atmosphère 1.12.3(48d32d177)",
+          "imageUrl": null
+        },
         {
           "id": "https://gamegaz.com/?p=46720",
           "author": "mamosuke",
@@ -9544,16 +9534,6 @@
           "wordCount": null,
           "title": "GameGaz Daily 2026.9.14",
           "imageUrl": null
-        },
-        {
-          "id": "https://gamegaz.com/?p=46095",
-          "author": "mamosuke",
-          "description": "PS5-FPKG-Builder 1.0.1,unjail-ps5app-payload v1.0,Prospero-Explorer v1.0,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.13-0148),Playstation-5-Save-Mounter v2.0.1,ps5upload v5.25.0,apollo-patcher,OngakuVita,sm64-ps5,VitaForge v0.1.4,OmniBook v.1.9.0,UAE4ALL2-HD-SWITCH 1.05,NX Plaza​ 0.8.0,A-Pix DS 0.6.3,WiiUDownloader v2.105,nullDC4Wii alpha0.73,duckstation v0.1-11826,RustyNES v2.6.18,Atari800 v7.2.0,ARMSX2 nightly 20260912 (bfae0f5a12),ARMSX3 0.9.8,shadPS4 Pre-release-shadPS4-2026-09-12-678705d,shadPS4-QtLauncher 2026-09-12-864dc30,KytyPS5 2026-09-12-d3d7bd3,CraziiEmu v0.33-alpha,xenia d9bf601_canary_experimental→→→この記事の続きを読む\nGameGaz Daily 2026.9.13 first appeared on 大人のためのゲーム講座.",
-          "link": "https://gamegaz.com/2026091346095/",
-          "publishedOn": "2026-09-13T04:52:27.000Z",
-          "wordCount": null,
-          "title": "GameGaz Daily 2026.9.13",
-          "imageUrl": null
         }
       ]
     },
@@ -10706,36 +10686,6 @@
           "publishedOn": "2026-09-14T15:51:16.000Z",
           "wordCount": null,
           "title": "OpenAIやAnthropicなどベンダごとのAPIの違いを吸収し統合する「Agent Router」、Linux Foundation傘下で業界標準へ",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/rustcctstier_1.html",
-          "author": null,
-          "description": "マイクロソフト社内において、Rust言語がC++/C#/TypeScriptに並ぶTier 1言語になったことが明らかになりました。 マイクロソフトの開発部門でRustツールチームのプリンシパルエンジニア Victor Ciura氏がRus...",
-          "link": "https://www.publickey1.jp/blog/26/rustcctstier_1.html",
-          "publishedOn": "2026-09-13T15:27:57.000Z",
-          "wordCount": null,
-          "title": "マイクロソフトがRust言語をC++/C#/TSに並ぶ社内のTier 1言語にしたことを明らかに。Windowsネイティブな社内の開発環境と統合",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/ai75csstailwindshopify.html",
-          "author": null,
-          "description": "CSSフレームワーク「Tailwind CSS」の開発元であるTailwind Labsは、ECサイト構築サービスを提供しているShopifyによって買収されると発表しました。 下記はTailwindの作者であるAdam Wathan氏によ...",
-          "link": "https://www.publickey1.jp/blog/26/ai75csstailwindshopify.html",
-          "publishedOn": "2026-09-13T15:20:00.000Z",
-          "wordCount": null,
-          "title": "AIのせいでエンジニアの75％を解雇したCSSフレームワークのTailwind、Shopifyによる買収を発表。今後も安定的な開発を維持すると",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/tailscalevpnaiapertureaitailscale.html",
-          "author": null,
-          "description": "メッシュ型のVPNサービスを提供するTailscaleは、AIゲートウェイサービス「Aperture」の正式リリースを発表しました。 Aperture is officially GA.Give AI agents the models, ...",
-          "link": "https://www.publickey1.jp/blog/26/tailscalevpnaiapertureaitailscale.html",
-          "publishedOn": "2026-09-13T15:08:50.000Z",
-          "wordCount": null,
-          "title": "TailscaleのVPNにAIエージェントを組み込める「Aperture」正式リリース。AIによるTailscaleやノードの操作も可能に",
           "imageUrl": null
         }
       ]
