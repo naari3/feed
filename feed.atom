@@ -2,10 +2,88 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-12T03:49:27.663Z</updated>
+    <updated>2026-12-12T19:02:14.104Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[骨髄提供したよ話]]></title>
+        <id>https://note.com/hate23fukki55/n/ncd1ff1fd043e</id>
+        <link href="https://note.com/hate23fukki55/n/ncd1ff1fd043e"/>
+        <updated>2026-12-12T17:43:32.000Z</updated>
+        <summary type="html"><![CDATA[去年5月に骨髄ドナー登録をして、今年の上半期に骨髄提供してきました！！
+中々体験できない貴重な経験をさせていただいたので忘れないようメモ的な意味も込めて記事にします。
+でももうだいぶ前のことなんでよく覚えてないこともありますし、
+かなりテキト～に書いてくので真面目な記事ではございません！！！
+少なくとも内容をちゃんと知りたい方はスルー推奨です。
+続きをみる]]></summary>
+        <author>
+            <name>ｱﾌﾞﾗゼ民</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ARMORED CORE PRISONER’S VIGILストーリー予想]]></title>
+        <id>https://note.com/ecolidelvsvc11/n/n75e819311d7a</id>
+        <link href="https://note.com/ecolidelvsvc11/n/n75e819311d7a"/>
+        <updated>2026-12-12T13:51:00.000Z</updated>
+        <summary type="html"><![CDATA[TGA2026でACVI系の続編が発表！！！！！！！
+メチャクチャ嬉しい！！！！！
+発売される前にストーリーの妄想を垂れ流しておきます。
+発売前じゃないとストーリーの妄想を垂れ流せないので。
+
+続きをみる]]></summary>
+        <author>
+            <name>ティラノサウルスのぼんじり</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[自作カードリッジ（RP2350B）]]></title>
+        <id>hatenablog://entry/14729835035354008848</id>
+        <link href="https://akkera102.hatenablog.com/entry/2026/12/12/222233"/>
+        <updated>2026-12-12T13:22:33.000Z</updated>
+        <summary type="html"><![CDATA[少し前までchisさんのカードリッジで安価になってよかったーと思ったら、もう次の世代が来ているようです。やべーっす。あと私事ですが、12月は忙しくてblog更新はほぼできないと思います。よろしくお願いします。
+RP2350B搭載の自作GBAカートリッジで14.5MiBの自作ROMが実機でエラーなく動いた！ https://t.co/HUxziatZn7 pic.twitter.com/2OR7RnrY7B
+— OT×ITの実装屋（刈谷でIoT/工場DXの勉強会を毎月開催［次回1/10］） (@ot_it_bridge) 2026年12月9日
+   
+github.com]]></summary>
+        <author>
+            <name>あーさん日記</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[一発芸LTで手抜きしたらちょっと虚しくなった]]></title>
+        <id>hatenablog://entry/14729835035353974776</id>
+        <link href="https://satoru-takeuchi.hatenablog.com/entry/2026/12/12/205651"/>
+        <updated>2026-12-12T11:56:51.000Z</updated>
+        <summary type="html"><![CDATA[とりとめのない話をします。
+先日、とあるイベントでLTをしました。
+https://speakerdeck.com/sat/storage-on-ceph
+普段私はLTでもそこそこ時間をかけて準備するんですが、今回は時間に余裕がなかったので、昔から温めていたアイデアをもとに、数時間で完成させられるものという制約を課した上で準備しました。
+やったことは、Berkeley DBという昔懐かしのKVSのデータアクセス部分を分散ストレージCephへのアクセスで置き換える、というものです。ネタそのものはこの記事にとって重要ではないので意味がわからなくても気にせずに読み進めてください。
+Berkeley DBはもともとストレージアクセス部分をフック関数で置き換えられるようなアーキテクチャだったので、テスト部分を除いた本体部分の改変は1000行ちょっとで済みました。実装もほとんどをAIに任せたので準備は予定通り数時間で終わりました。LTもそこそこウケました。これでよかったねとなればいいのですが、話はここでは終わりません。
+このLTの準備のために私は次のようなことをしました。
+一発ネタを思いついた(前述の通り、ネタ自体は昔からあった)
+どこをどんなふうに変更すればいいか調査した
+実装と動作確認を(ほとんどAIが)した
+結果をまとめてプレゼンに落とし込んだ
+全てが重要なことなんですが、プレゼンが終わったあと、しばらく「仕事じゃなくて趣味でやってることなのに、このネタのうちの一番面白くて辛くて自分の学びになるところを手抜きしてしまった」「虚しい」という思いが脳裏をよぎるようになりました。
+これまで数え切れないほどの対外発表をしてきましたが、こういう感覚は初めてでした。まだ頭の中で整理ができておらず、次に似たようなことをするときに実装は自分でするのかAIにやらせるのか、それは場合によるのだろうか、などと悶々と考えています。
+最後になりますが、ほかの人が今回の私と同じようなことをするのにどうこう言うつもりも、何らかの問題提起をするつもりもないです。単に、私が虚しい思いをしただけです。]]></summary>
+        <author>
+            <name>覚書</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[『ジンキ・リザレクション』使ってSwitch 2にkaiHENを Jinkies by cpypwn]]></title>
+        <id>https://gamegaz.com/?p=46729</id>
+        <link href="https://gamegaz.com/2026121246729/"/>
+        <updated>2026-12-12T10:10:59.000Z</updated>
+        <summary type="html"><![CDATA[cpypwn氏がNintendo Switch『Jinki: Resurrection(ジンキ・リザレクション)』を Nintendo Switch 2でエントリーポイントとして利用したJinkiesをリリースしていました。→→→この記事の続きを読む
+『ジンキ・リザレクション』使ってSwitch 2にkaiHENを Jinkies by cpypwn first appeared on 大人のためのゲーム講座.]]></summary>
+        <author>
+            <name>mamosuke</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[新しい gTLD の .web ドメインについて]]></title>
         <id>https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html</id>
@@ -12294,108 +12372,6 @@ GameGaz Daily 2026.9.15 first appeared on 大人のためのゲーム講座.]]><
         <summary type="html"><![CDATA[MCPやAGENTS.md、Agent2AgentプロトコルなどのAIエージェントに関する関連技術の標準化推進や開発などを行うLinux Foundation傘下のAgentic AI Foundation（AAIF）は、オープンソースとし...]]></summary>
         <author>
             <name>Publickey</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[今週のはてなブログランキング〔2026年9月第2週〕]]></title>
-        <id>hatenablog://entry/14945776032077529718</id>
-        <link href="https://blog.hatenablog.com/entry/2026/09/14/120000"/>
-        <updated>2026-09-14T03:00:00.000Z</updated>
-        <summary type="html"><![CDATA[はてなブログ独自の集計による人気記事のランキング。2026年9月6日（日）から2026年9月12日（土）〔2026年9月第2週〕のトップ30です*1。
-#
-    タイトル／著者とブックマーク
-    
-1
-    なぜ下着は見られたくないのに、水着は見られてもいいのか？――サルトルとメルロ＝ポンティから考える羞恥と身体 - The Riddle of the Sphinxthan
- by id:Sphinxthan 
-    
-2
-    「離婚してから自分が性格悪いことに気づいた」の人が誤解していること - いつか電池がきれるまで
- by id:fujipon 
-    
-3
-    免許証の氏名欄の書き換えで起きた話 - 紙屋研究所
- by id:kamiyakenkyujo 
-    
-4
-    民泊規制強化・いま新宿で起こっていること - 渡辺みちたか（自民党・新宿区議会議員）official blog
- by id:watanabemichitaka01 
-    
-5
-    最近の映画が見れてないドパ年寄りです。許してください。 - orangestar2
- by id:orangestar 
-    
-6
-    声はどのように映画館から駆逐されたか：映画館マナーの歴史に向けて - 勘違い
- by id:MyYm34443 
-    
-7
-    AIがお姉ちゃんになって3年が過ぎました - 本しゃぶり
- by id:honeshabri 
-    
-8
-    コミュニケーションしすぎ問題【追記あり】 - 擬似環境の向こう側
- by id:brighthelmer 
-    
-9
-    デジタル庁のガバメントソリューションサービス(GSS)への不正アクセスについてまとめてみた - piyolog
- by id:piyokango 
-    
-10
- …]]></summary>
-        <author>
-            <name>週刊はてなブログ</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[店頭でちょうどよかったメカニカルキーボードは家に持って帰るとでかくなる（音が）]]></title>
-        <id>hatenablog://entry/14945776032076952955</id>
-        <link href="https://nomolk.hatenablog.com/entry/2026/09/14/115100"/>
-        <updated>2026-09-14T02:51:00.000Z</updated>
-        <summary type="html"><![CDATA[メカニカルキーボードそろそろ買ってもいいだろ
-文章を書く仕事をしてるんですけど今まで特にキーボードにはこだわりなく、なんか安いやつを適当に使ってきました。メカニカルキーボードとかいいなーとは思うけど外で作業するときは結局ノートパソコンだし、いいやつに慣れてもあんま意味ないよな…とか思って。
-と思ってたんですけど何の気なしにビックカメラのキーボードコーナー行ったらこれがめっちゃ良くてですね、
-
-
-ロジクール ガスケット ワイヤレス メカニカルキーボード 日本語配列 Alto Keys K98MGR グラファイト K98M 国内正規品
-
-Logicool(ロジクール)
-Amazon
-
-コトコト系っていうんですか。今までメカニカルキーボードといえば、カチャカチャカチャカチャカチャカチャカチャカチャ……ってイメージだったんですけど、これは音がしっとり落ち着いてるというか、文字通りコトコトコトコトコトコトコトコト……っていう心地よさなんですよね。これはいい。めちゃめちゃいい。でもスケルトンのボディがちょっと気に入らない、と思って買わずに帰りました。
-なんですけど、それでなんかスイッチが入ってしまい（キーボードだけに）、「メカニカルキーボードほしい」っていうか「メカニカルキーボードそろそろ買ってもいいだろ」って感じのモードになってきたんですよね。
-で、始まったのがこれです。
-
-これは何かというと、自分が普段テンキーを使ってるのかどうか無意識すぎてわからなかったので、マスキングテープでふさいで確かめているところです。いい買い物をするためにはこういう地道な検証作業が必要ですからね。結果的には数字キーはあんまり使ってないけど右下のEnterを意外と使っている（マウス持ったまま親指で押せるから）というザ横着者という感じの結果が出ました。
-コトコトを極める
-それからいろいろ調べまして、比較的低価…]]></summary>
-        <author>
-            <name>nomolkのブログ</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026-09-13]]></title>
-        <id>hatenablog://entry/14945776032077396404</id>
-        <link href="https://commits.hatenablog.com/entry/2026/09/14/100000"/>
-        <updated>2026-09-14T01:00:00.000Z</updated>
-        <summary type="html"><![CDATA[鉢に植えられたワケギの球根
-ワケギを植えた。直売所で食用として売られていたワケギが中々元気そうだったので、余っていた鉢に植えた。育ってくれるといいな。
-鉢は元々蝋梅を買った時に蝋梅がうわっていた物。しばらく蝋梅についていた苔を植えて育てていたのだけど、いつの間にか苔が枯れていたので空いていた。
-蝋梅の花芽
-蝋梅の葉の付け根に花芽が出来ていた。結構どの葉にも出来ている。ちゃんと花が咲くといいな。冬が楽しみ。]]></summary>
-        <author>
-            <name>diary</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GameGaz Daily 2026.9.14]]></title>
-        <id>https://gamegaz.com/?p=46097</id>
-        <link href="https://gamegaz.com/2026091446097/"/>
-        <updated>2026-09-13T22:23:35.000Z</updated>
-        <summary type="html"><![CDATA[BadWDSD qcfw-20260913-jig-2,PS5 exFAT PKG Builder v0.1.0,PS5 LED v3.0.0,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.13-1958),AdvancedControllerProcessor v1.6.7,ps5upload v5.26.0,ps3netsrv 20260913,PSVR2Toolkit v1.0.0 Experimental #2,Azahar for the PSVita 0.1.0,RetroFlow-Launcher v8.4.0,sys-ftpd Release #9,UAE4ALL2-HD-SWITCH 1.06,Breeze beta118.06,ioQuake3-Wii 1.3.1,WiiUDownloader v3.1,Atari800 v7.2.1,Ruzu v0.0.7,PCSX2 v2.9.45,ARMSX2 nightly 20260913 (bb60aaf88f),ARMSX3 0.9.8.2,shadPS4 Pre-release-shadPS4-2026-09-13-bacdcc7,xenia dcf2994_canary_experimental→→→この記事の続きを読む
-GameGaz Daily 2026.9.14 first appeared on 大人のためのゲーム講座.]]></summary>
-        <author>
-            <name>mamosuke</name>
         </author>
     </entry>
     <entry>
