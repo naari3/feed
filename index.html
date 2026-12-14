@@ -78,6 +78,239 @@
     <ul class="sources card">
       <li class="source">
         <section>
+          <h3 class="source-name"><a class="source-name__link" href="https://www.publickey1.jp/" target="_blank"
+              rel="noopener">Publickey</a></h3>
+          <section class="articles-per-source">
+            <article>
+              <details class="article-expander" open>
+                <summary class="article-expander__title">AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</summary>
+                <a class="article-summary-link article-summary-box-outer" href="https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html" target="_blank"
+                  rel="noopener">
+                  <div class="article-summary-box-inner">
+                    <span>AWSとMicrosoft Azure、Google Cloudはそれぞれ、NATO（北大西洋条約機構）の制限付き機密情報を扱う承認を得たと相次いで発表しました。 AWSは今年（2026年）9月にこの承認を取得しており、Microsoft ...</span>
+                  </div>
+                  <img src="https://www.publickey1.jp/2026/aws-azure-gcp-nato-restricted01.png" class="card article-thumbnail" data-image />
+                </a>
+              </details>
+            </article>
+            <article>
+              <details class="article-expander" open>
+                <summary class="article-expander__title">Webサイトをアプリ化する「インストール」ボタンを簡単に作れる「Web Install API」がChrome/Edgeで利用可能に</summary>
+                <a class="article-summary-link article-summary-box-outer" href="https://www.publickey1.jp/blog/26/webweb_install_apichromeedge.html" target="_blank"
+                  rel="noopener">
+                  <div class="article-summary-box-inner">
+                    <span>11月中旬にリリースされたGoogle ChromeとMicrosoft Edge（およびChromium派生の主要なWebブラウザ）には、WebサイトやWebアプリケーションをボタンひとつで単体アプリとしてインストール可能にする「Web ...</span>
+                  </div>
+                  <img src="https://www.publickey1.jp/2026/webinstallapi-av01.png" class="card article-thumbnail" data-image />
+                </a>
+              </details>
+            </article>
+          </section>
+        </section>
+      </li>
+      <li class="source">
+        <section>
+          <h3 class="source-name"><a class="source-name__link" href="https://blog.3qe.us/" target="_blank"
+              rel="noopener">Lambdaカクテル</a></h3>
+          <section class="articles-per-source">
+            <article>
+              <details class="article-expander" open>
+                <summary class="article-expander__title">工業製品としてのLLM</summary>
+                <a class="article-summary-link article-summary-box-outer" href="https://blog.3qe.us/entry/2026/12/14/225703" target="_blank"
+                  rel="noopener">
+                  <div class="article-summary-box-inner">
+                    <span>2026年12月11日にGPT-6.3 Astraが公開されて褒めそやされている。写真1枚から本物と見分けのつかない Blender のシーンを作れた、という類のデモもたくさん流れてきた。
+しかし、ハルシネーションが多いという話も聞いた。
+（この随筆は、Opusにアウトラインを作成させたものに筆者が大幅な加筆訂正を施し、全面的に書き換えたものである。言うに及ばず全ての文責は筆者に帰する。）
+デモで分かること、分からないこと
+デモが示すのは「何を作れたか」であって、「どのように仕事をしたか」ではない。素晴らしいデモ映像からは、試行回数、介入の頻度、各種のコストは消去されている。
+たとえば、行き詰まったときにどう振る舞うのか。脇道に逃げるのか、分からないと正直に書くのか。複雑な問題を系統立てて扱えるか。文章が規範的で誠実か。この手の性質は「性能」という何らかのベクトル的な指標というよりもむしろ美意識である。そして美意識はデモできない。良いモデルとは何か、人間も分かりかねている。広く知ってもらおうとすれば、結局は分かりやすいデモに頼ることになる。
+車と工業製品
+これは車の良し悪しに似ている。「車」としてのスペックだけを見れば、どのメーカーでも一流らしい物は作れる。しかし工業製品としての完成度となると、けっきょく特定のメーカーや車種が抜きん出ていたりする。
+プリウスはクルマとして見れば凡庸もいいとこである。街のコンビニの破壊者でありながらも、工業製品としては傑出した作品なのだ。
+工業製品の完成度は使う中でしか分からない性質のものである。
+LLM も、便利グッズの域を脱して工業製品という新たな領域に入りつつあるのだろう。一回の性能ではなく、ばらつきの少なさや長く使ったときの信頼といった要素が評価軸に入ってくるだろう。
+善く壊れる
+工業製品に求められるのは「善く壊れる」ことだ。自動車のクラッシャブルゾーンは、衝突したときに乗っている人を守る方向へつぶれるように作られている。モデルでいえば、分からないときに止まること、失敗を隠さないこと、助けを求められること、がこれにあたる。首尾よくいけば、使う側は道具としての信頼を少しずつ積み上げられる。
+この性質はエージェントを協調させて使うときにいっそう重要になる。最近はエージェントを単体で使うことは少なく、複数のエージェントが互いの出力を受け取って有機的に協働する。ここで1つのエージェントが不安定だと、その嘘が次のエージェントの入力になり、誤りが積み重なっていく。分散システムでいちばん厄介なボトルネック――――落ちるノードではなく、挙動が変なノード――――ができることになる。素直に壊れて死んでくれれば、周りがリトライや迂回で対処できる。
+ベンチマークの順位や派手なデモは車でいうところの0-100km/h加速の数字のようなものだ。分かりやすいし比べやすいし、大きければ大きいほど良いという単純な優劣をつけてくれる。自分は、細やかなやり取りのキメの細かさや、連続運転させたときの安定性といった要素のほうが、毎日使う道具の良し悪しをよく表しているように見える。</span>
+                  </div>
+                  <img src="https://ogimage.blog.st-hatena.com/12921228815713116358/14729835035354960725/1797256623" class="card article-thumbnail" data-image />
+                </a>
+              </details>
+            </article>
+            <article>
+              <details class="article-expander" open>
+                <summary class="article-expander__title">sbt 2のサーバは最長7日間残るのでserverIdleTimeoutで短くした</summary>
+                <a class="article-summary-link article-summary-box-outer" href="https://blog.3qe.us/entry/2026/12/14/105516" target="_blank"
+                  rel="noopener">
+                  <div class="article-summary-box-inner">
+                    <span>sbt 2では、sbtコマンドを実行するとバックグラウンドでサーバが起動し、コマンドが終了してもそのサーバは残り続ける。何日残るのかを調べたら既定では最長で7日間だった。そのあいだサーバのプロセスも残る。
+自分はこの既定値を知らなかったので、serverIdleTimeoutで短くした手順をメモしておく。
+確認した環境はsbt 2.1.2とLinux。
+sbt 2のサーバはコマンドが終了しても残る
+残っているサーバはそこそこメモリを使う
+サーバが終了する条件
+serverIdleTimeoutの期限が切れる
+ほかのプロジェクトのサーバから通知を受ける
+serverIdleTimeoutを短くする
+期限が切れるとサーバは終了する
+おわりに
+sbt 2のサーバはコマンドが終了しても残る
+sbt 2のランチャーは、既定でネイティブクライアント(sbtn)を使う。sbt testのように実行すると、sbtnがプロジェクトごとのサーバに接続してコマンドを送る。サーバがまだなければ、そのときに起動する。
+$ sbt &#x27;show Global / serverIdleTimeout&#x27;
+[info] server was not detected. starting an instance
+[info] welcome to sbt 2.1.2 (...)
+コマンドが終了してもサーバは終了しない。次にsbtを起動したときは、起動済みのサーバに接続する。
+プロジェクトは、sbtを実行したディレクトリで区別される。また、このディレクトリにはbuild.sbtかprojectディレクトリが要る。サーバは起動すると、そのディレクトリのproject/target/active.jsonに接続先を書き込む。sbtnはこのファイルを読んで、接続するサーバを見つける(sbt serverのドキュメント)…</span>
+                  </div>
+                  <img src="https://ogimage.blog.st-hatena.com/12921228815713116358/14729835035353588455/1797213316" class="card article-thumbnail" data-image />
+                </a>
+              </details>
+            </article>
+          </section>
+        </section>
+      </li>
+      <li class="source">
+        <section>
+          <h3 class="source-name"><a class="source-name__link" href="https://saize-lw.hatenablog.com/" target="_blank"
+              rel="noopener">LWのサイゼリヤ</a></h3>
+          <section class="articles-per-source">
+            <article>
+              <details class="article-expander" open>
+                <summary class="article-expander__title">26/12/14 ブログで異性の友人を募集してから半年ちょい経った</summary>
+                <a class="article-summary-link article-summary-box-outer" href="https://saize-lw.hatenablog.com/entry/2026/12/14/212248" target="_blank"
+                  rel="noopener">
+                  <div class="article-summary-box-inner">
+                    <span>あれから半年ちょい
+友達増えて良かったね（本当に）
+自分のことが更にわからなくなった！
+なぜこんなことになった？
+おーん？？
+半年ちょい前に異性の友人を募集した話の続きです。ここまでのあらすじ↓
+saize-lw.hatenablog.comsaize-lw.hatenablog.com
+あれから半年ちょい
+あれから結局20人以上と会って、とりあえずカフェでお茶する以外のイベントも色々あった。
+しかしこれらは全て恋愛文脈ではなく友達文脈なので、「誰かといい感じになってます」的な話ではない。どこまでも友達となんかした話でしかなく、その証拠にぜんぶ違う相手とのイベントである（それをブログに書いてしまって構わないということ自体が一定の証拠になるのが面白い……面白くない？）。
+友達増えて良かったね（本当に）
+この記事を開いた読者が期待しているのは「彼女ができました」とか「結婚が決まりました」系の報告だろうなとは自分でも思っているが、その手の話はマジでない！
+依然として彼女はいないし童貞だし、徹頭徹尾「友達を募集したので友達が増えた」というだけの話だ。
+自分のことが更にわからなくなった！
+一方、友達以外に関しては思った以上に何もわかってないし何も変わっていない！
+もともと「自分が婚活すべきかどうかを確かめるためにまずは異性の友達を作りたい」というスタートだったはずだが、その答えは未だに出ていない。むしろ多少動いたところで全然わからないことが判明して混迷に足を踏み込んだ感じもある。
+正直なところ、異性との接点が増えれば恋愛欲か性欲が多少は生まれてきて結婚か交際がしたくなるだろうと自分に対して期待していた節がないと言えば嘘になる。
+ただ「恋愛したい」という欲望がないだけで「『恋愛したい』という欲望が欲しい」という欲望はかなりある。むしろそれしかない。
+なぜこんなことになった？
+顧みるに、キャリブレーションに成功しすぎたのかもしれない。
+もともと異性に対して過度な幻想を抱いた状態で婚活とかについて考えようとしてもどうせ碌なことにはならないので、一旦異性の友達を増やして異性への認識をキャリブレーションしようとは思っていた。性別というのはそんなに特殊なステータスではないし、同性でも異性でも同じように接すればよいということを認識したかった。
+しかしそのキャリブレーションが、男子校出身ゆえにもともと友情意識が厚いパーソナリティと悪魔融合して、期待を越えて上手くいきすぎてしまったのではないか？
+アセクシャルとかアロマンティックとかいうやつなのかもしれない、と思ってちゃんと入門書を読んだがよくわからなかった。二次元の美少女キャラではめちゃめちゃシコっているのだが？
+おーん？？
+ということで友達が増えたのは本当に良かった、あとは何もわからない。何かあるかもしれないし何もあるかもしれない。
+やる方向にもやらない方向にも何一つ定まっておらず、自分のモチベーションが生半可なムーブでは掴めないことがわかったので、当面は雲の中をウロウロする暗中模索で人生が進んでいくことが確定した。
+このタイトルで何もないのはマジかという感じだが、俺には何もなさそうだという自己理解が深まったのが進展と言えば進展ではある。友達各位は今後もよろしくお願いいたします。気軽に誘ってくれよな。</span>
+                  </div>
+                  <img src="https://ogimage.blog.st-hatena.com/26006613473223083/14729835035354887245/1797253021" class="card article-thumbnail" data-image />
+                </a>
+              </details>
+            </article>
+          </section>
+        </section>
+      </li>
+      <li class="source">
+        <section>
+          <h3 class="source-name"><a class="source-name__link" href="https://blog.hatenablog.com/" target="_blank"
+              rel="noopener">週刊はてなブログ</a></h3>
+          <section class="articles-per-source">
+            <article>
+              <details class="article-expander" open>
+                <summary class="article-expander__title">今週のはてなブログランキング〔2026年12月第2週〕</summary>
+                <a class="article-summary-link article-summary-box-outer" href="https://blog.hatenablog.com/entry/2026/12/14/143000" target="_blank"
+                  rel="noopener">
+                  <div class="article-summary-box-inner">
+                    <span>はてなブログ独自の集計による人気記事のランキング。2026年12月6日（日）から2026年12月12日（土）〔2026年12月第2週〕のトップ30です*1。
+#
+    タイトル／著者とブックマーク
+    
+1
+    国会図書館の個人送信に早川・創元の90年代SFが約800点追加され、家から読めるようになったのでめぼしいものをピックアップ - 基本読書
+ by id:huyukiitoichi 
+    
+2
+    いや、ファミリーマートのセルフレジは難しくね？ - たい焼き親子は空飛ぶ夢をみる
+ by id:outdoor-kanazawa 
+    
+3
+    業務理解をSkill化し、二度と考えなくてよい状態へ。開発投資に充てる割合を50%増やした話 - Speee DEVELOPER BLOG
+ by id:technica-speee 
+    
+4
+    中国市場を失った日本車。日本と中国の自動車メーカーが根本的に異なっていること - 中華IT最新事情
+ by id:tamakino 
+    
+5
+    『終末SFガイド──世界を終わらせないための想像力』が刊行されます。 - 基本読書
+ by id:huyukiitoichi 
+    
+6
+    今年お世話になったレシピ 2026 - イチニクス遊覧日記
+ by id:ichinics 
+    
+7
+    bad news を報告された時の作法 - Konifar&#x27;s ZATSU
+ by id:konifar 
+    
+8
+    失笑の漏れる映画館　『VIVANT』 - Blog of SAKATE
+ by id:sakate2025 
+    
+9
+    作業を外注するのをやめて、AI に「作りたい状態」を渡そう - Tabelog Tech Blog
+ by id:tabelog…</span>
+                  </div>
+                  <img src="https://cdn.image.st-hatena.com/image/scale/ed63c12a418ba4339537ddc4970985cd70062521/backend&#x3D;imagemagick;version&#x3D;1;width&#x3D;1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhatenablog%2F20261214%2F20261214125437.jpg" class="card article-thumbnail" data-image />
+                </a>
+              </details>
+            </article>
+          </section>
+        </section>
+      </li>
+      <li class="source">
+        <section>
+          <h3 class="source-name"><a class="source-name__link" href="https://gamegaz.com" target="_blank"
+              rel="noopener">大人のためのゲーム講座</a></h3>
+          <section class="articles-per-source">
+            <article>
+              <details class="article-expander" open>
+                <summary class="article-expander__title">23.6.0対応修正版 Atmosphère 1.12.3(5a18bc2f0)</summary>
+                <a class="article-summary-link article-summary-box-outer" href="https://gamegaz.com/2026121446744/" target="_blank"
+                  rel="noopener">
+                  <div class="article-summary-box-inner">
+                    <span>hexkyz氏がFusée Gelée(NVIDIA Tegraプロセッサの脆弱性を利用し起動時に任意のコードを実行するcoldboot exploit)を利用したりModチップを利用したりすることで起動することができるNintendo SwitchのカスタムファームウェアAtmosphère 1.12.3に不具合があり差し変わりました。→→→この記事の続きを読む
+23.6.0対応修正版 Atmosphère 1.12.3(5a18bc2f0) first appeared on 大人のためのゲーム講座.</span>
+                  </div>
+                  <img src="https://gamegaz.com/wp-content/uploads/Atmosphere_banner.png" class="card article-thumbnail" data-image />
+                </a>
+              </details>
+            </article>
+            <article>
+              <details class="article-expander" open>
+                <summary class="article-expander__title">GameGaz Daily 2026.12.14</summary>
+                <a class="article-summary-link article-summary-box-outer" href="https://gamegaz.com/2026121446738/" target="_blank"
+                  rel="noopener">
+                  <div class="article-summary-box-inner">
+                    <span>V14.00-v14.23-Research,PS4Upload v0.0.21,nexHEN v1.10,Controller3To4Bridge v1.4.0,Caliza v0.6.0,HYPNOTIC v1.11,winFour v1.0.0,VitaShade v0.4.2,IZ2S Platform 0.6.0,hekate 6.5.6 &amp; Nyx 1.9.5,NX2Linux v0.5.1 Beta,RecompNX v1.2.1,firmftp v1.4.0,Neo4wii V1,DaTArrest→→→この記事の続きを読む
+GameGaz Daily 2026.12.14 first appeared on 大人のためのゲーム講座.</span>
+                  </div>
+                  <img src="https://gamegaz.com/wp-content/uploads/VitaShade.gif" class="card article-thumbnail" data-image />
+                </a>
+              </details>
+            </article>
+          </section>
+        </section>
+      </li>
+      <li class="source">
+        <section>
           <h3 class="source-name"><a class="source-name__link" href="https://eng-blog.iij.ad.jp" target="_blank"
               rel="noopener">技術情報 – IIJ Engineers Blog</a></h3>
           <section class="articles-per-source">
@@ -17574,18 +17807,6 @@ PS5システムソフトウェア バージョン26.06-14.00.00 first appeared o
                 </a>
               </details>
             </article>
-            <article>
-              <details class="article-expander" open>
-                <summary class="article-expander__title">GameGaz Daily 2026.9.16</summary>
-                <a class="article-summary-link article-summary-box-outer" href="https://gamegaz.com/2026091646107/" target="_blank"
-                  rel="noopener">
-                  <div class="article-summary-box-inner">
-                    <span>PlayStation PULSEおよびPULSE Edgeワイヤレスヘッドセット,BadWDSD qcfw-20260915,PKG Viewer v1.7.4,PS5-Trophy-Unlocker-beta2,PS5-Dump-Image-Converter v1.9.24,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.15-2037),ps5upload v5.28.0,Pegasus DL v1.9.0,Lazy_AMPR 0.0.1,decky-loader v3.2.9,DualSenseClient v1.0.0-12.39ce5b9,RPCN 1.11.0,OmniBook v.1.9.5,ironfoil v0.4.7,NTON v3.0.1,NX Plaza​ 0.9.0,NxNandManager 23.0.0,Breeze beta120.00,SwitchU 1.2.0b,WiiUDownloader v3.2,PCSX2 v2.9.53,PSX2 1.3.0,ARMSX2 nightly 220260915 (736f53fa1c),ARMSX3 0.9.9,EmuCoreX v0.3.9,Emutastic v1.8.8,Emutastic for Linux 0.9.7,KytyPS5 2026-09-15-e6156be,PS5PCEM v0.3.1-beta.1,ReXGlue SDK Nightly 0.10.0.8-dev.g1406e1b,xenia f21ebd4_canary_experimental→→→この記事の続きを読む
-GameGaz Daily 2026.9.16 first appeared on 大人のためのゲーム講座.</span>
-                  </div>
-                </a>
-              </details>
-            </article>
           </section>
         </section>
       </li>
@@ -17619,180 +17840,11 @@ GameGaz Daily 2026.9.16 first appeared on 大人のためのゲーム講座.</sp
           </section>
         </section>
       </li>
-      <li class="source">
-        <section>
-          <h3 class="source-name"><a class="source-name__link" href="https://commits.hatenablog.com/" target="_blank"
-              rel="noopener">diary</a></h3>
-          <section class="articles-per-source">
-            <article>
-              <details class="article-expander" open>
-                <summary class="article-expander__title">2026-09-15</summary>
-                <a class="article-summary-link article-summary-box-outer" href="https://commits.hatenablog.com/entry/2026/09/16/100000" target="_blank"
-                  rel="noopener">
-                  <div class="article-summary-box-inner">
-                    <span>elin.pocke.me
-ElinキャラクタービューワーのSEO対策をここ数日やっている。
-元々SEOをそんなに頑張るつもりはなかったのだけど、調べてみるとGoogle八分になっていた。Googleに一切ページがインデックスされていない。bingとかからの流入はある。
-流石にGoogleから一切放置されているのは厳しいので、いくつか対策をしていた。
-github.com
-github.com
-github.com
-完全にクローラー向けの変更で、トップページの文量が足りないとClaudeに言われたので説明を足していた
-github.com
-これもクローラー向けの変更。キャラクターの個別ページへのリンクがVirtualizedされたテーブルからしかなくて、クローラー的には孤立してしまっていた。
-なので全ページへのリンクを貼るだけのページを作った。Claudeはこれに意味があると言うけれど、ほんとに意味があるのかなあ。
-あとはGoogle Search Consoleに登録してガチャガチャやっていた。インデックス登録には数日かかることもあるみたいなので、気長に待ちたい(と言いつつ数時間おきにSearch Consoleを見てしまう)。</span>
-                  </div>
-                  <img src="https://ogimage.blog.st-hatena.com/17680117127160141034/14945776032078237311/1789520401" class="card article-thumbnail" data-image />
-                </a>
-              </details>
-            </article>
-          </section>
-        </section>
-      </li>
-      <li class="source">
-        <section>
-          <h3 class="source-name"><a class="source-name__link" href="https://blog.jxck.io/" target="_blank"
-              rel="noopener">blog.jxck.io</a></h3>
-          <section class="articles-per-source">
-            <article>
-              <details class="article-expander" open>
-                <summary class="article-expander__title">mozaic.fm v4 リリースノート #1 - 概要編</summary>
-                <a class="article-summary-link article-summary-box-outer" href="https://blog.jxck.io/entries/2026-09-16/mozaic-v4.html" target="_blank"
-                  rel="noopener">
-                  <div class="article-summary-box-inner">
-                    <span>mozaic.fm v4 をリリースした。かなり大幅なアップデートになる。</span>
-                  </div>
-                  <img src="https://blog.jxck.io/assets/img/jxck.600x600.png" class="card article-thumbnail" data-image />
-                </a>
-              </details>
-            </article>
-          </section>
-        </section>
-      </li>
     </ul>
   </section>
   <section class="daily-content">
     <h2 class="daily-heading"><time datatime="2026-09-15">2026-09-15</time></h2>
     <ul class="sources card">
-      <li class="source">
-        <section>
-          <h3 class="source-name"><a class="source-name__link" href="https://gamegaz.com" target="_blank"
-              rel="noopener">大人のためのゲーム講座</a></h3>
-          <section class="articles-per-source">
-            <article>
-              <details class="article-expander" open>
-                <summary class="article-expander__title">PS5の26.05-13.60.00は最強ファームウェアかも</summary>
-                <a class="article-summary-link article-summary-box-outer" href="https://gamegaz.com/2026091646102/" target="_blank"
-                  rel="noopener">
-                  <div class="article-summary-box-inner">
-                    <span>PS5の26.05-13.60.00で有効である可能性が高いハイパーバイザーexploit &quot;Slopervisor&quot;の存在が公表されました。→→→この記事の続きを読む
-PS5の26.05-13.60.00は最強ファームウェアかも first appeared on 大人のためのゲーム講座.</span>
-                  </div>
-                  <img src="https://gamegaz.com/wp-content/uploads/Slopervisor.png" class="card article-thumbnail" data-image />
-                </a>
-              </details>
-            </article>
-          </section>
-        </section>
-      </li>
-      <li class="source">
-        <section>
-          <h3 class="source-name"><a class="source-name__link" href="https://note.com/yamada_walk" target="_blank"
-              rel="noopener">山田 航平</a></h3>
-          <section class="articles-per-source">
-            <article>
-              <details class="article-expander" open>
-                <summary class="article-expander__title">12時間眠るロングスリーパーの私が、とある時期に7時間睡眠で過ごした方法</summary>
-                <a class="article-summary-link article-summary-box-outer" href="https://note.com/yamada_walk/n/n96953e23141d" target="_blank"
-                  rel="noopener">
-                  <div class="article-summary-box-inner">
-                    <span>はじめに
-最近、ショートスリーパーの人の発信がバズっているのを、よく見かけます。
-それを見て、「逆に、ロングスリーパーだからこそ発信できることもあるのでは」と思いました。
-それを書くことには、社会的な意味がある……ような気がしたので、このnoteをAIの手助けを得て書いています。
-睡眠に問題があると、はなから正社員にチャレンジできない。
-日本はそういう国だと、私は思っています。
-このnoteのやり方で、正社員として生活できる人が1人でも増えたら嬉しいです。
-私の睡眠について
-私は子どもの頃から、睡眠に問題を抱えてきました。
-高校生の頃は朝起きられず、学校に行けなくなっていました。
-今も、根本的には解決していません。普通に、たくさん寝ます。
-もともとは12時間睡眠でした。最近は、16時間睡眠をしています。
-このnoteのやり方をしないと、最低でも12時間は寝ないと頭が働きません。
-今の生活サイクル
-私はフリーランスで働いています。
-取引先とのチャットに対応するため、今はこんなサイクルで生活しています。
-	•	1日目 11時：起きる
-	•	そこから16〜18時間ほど働く
-	•	働き終わったら、あとは休みの時間
-	•	2日目 昼ごろ：2時間半ほど仮眠する
-	•	2日目 18〜19時ごろ：眠る
-	•	3日目 11時：起きる（19時から11時までの16時間睡眠）
-ここからまた、1日目に戻ってくり返します。
-今は16時間睡眠をしていて、疲れは感じていません。
-ただ、昼の仮眠から起きたあとの時間は、かなり体調が悪いです。
-5日間だけ、正社員として働いてみた
-最近、5日間だけ正社員として働いてみました。
-その5日間は、7時間睡眠で過ごせました。
-12時間寝ないと頭が働かない私にとって、これはかなり大きなことです。
-ただ、正直に言うと無理はしていました。これについては、後半でくわしく書きます。
-5日間のあと、私は慣れたフリーランスの生き方に戻りました。
-これが望ましい状況だとは、思っていません。
-先にお伝えしておくこと
-このnoteに書くのは、「眠りを深くするために、私がやっていたこと」です。
-道具代は、たぶん3000円もかかりません（布団は別です）。
-一方で、「入眠を早くする方法」は、私にはわかりません。
-私は寝る前に脳の薬を飲んでいて、飲んでから1時間ほどで自動的に眠ってしまうからです。
-薬については、自分で判断せず、必ず医師に相談してください。
-また、ここに書くのはあくまで私個人の体験で、同じ結果になるとは限りません。
-寝ても寝ても眠い状態が続く場合は、病院（睡眠外来など）で相談するのも1つの手です。
-値段と、読み方について
-このnoteは555円です。
-代表の1人が買って、友達にコピペで送ってもらってOKです。
-ただ、その代表の1人は、ぜひ購入をお願いします。
-みなさんの口コミ
-このやり方を試しても睡眠時間が短くならなかった、という口コミは、ここ（無料部分）に載せていきます。
-（まだありません。届きしだい追加します）
-続きをみる</span>
-                  </div>
-                  <img src="https://assets.st-note.com/production/uploads/images/314114435/rectangle_large_type_2_bbb7cf779ee4bc7b654f39d617edc2d9.png?width&#x3D;800" class="card article-thumbnail" data-image />
-                </a>
-              </details>
-            </article>
-          </section>
-        </section>
-      </li>
-      <li class="source">
-        <section>
-          <h3 class="source-name"><a class="source-name__link" href="https://www.publickey1.jp/" target="_blank"
-              rel="noopener">Publickey</a></h3>
-          <section class="articles-per-source">
-            <article>
-              <details class="article-expander" open>
-                <summary class="article-expander__title">「Java 27」正式リリース。全環境でG1 GCがデフォルトに、TLS 1.3用に耐量子暗号のハイブリッドキー交換など新機能</summary>
-                <a class="article-summary-link article-summary-box-outer" href="https://www.publickey1.jp/blog/26/java_27g1_gctls_13.html" target="_blank"
-                  rel="noopener">
-                  <div class="article-summary-box-inner">
-                    <span>オラクルはJavaの最新バージョン「Java 27」正式版をリリースしました。 Java 27 is now available! #Java27 #JDK27 #OpenJDK Download now: https://t.co/0Zw...</span>
-                  </div>
-                </a>
-              </details>
-            </article>
-            <article>
-              <details class="article-expander" open>
-                <summary class="article-expander__title">オラクル、Javaのセキュリティパッチを毎月提供開始、AIが脆弱性の発見を加速しているとして</summary>
-                <a class="article-summary-link article-summary-box-outer" href="https://www.publickey1.jp/blog/26/javaai.html" target="_blank"
-                  rel="noopener">
-                  <div class="article-summary-box-inner">
-                    <span>オラクルは、これまで3カ月ごとに提供してきたJavaのアップデートパッチのサイクルを速め、1カ月ごとにセキュリティパッチを提供することを発表。先月（2026年8月）から実際にセキュリティパッチの提供が開始されていることを明らかにしました。 ...</span>
-                  </div>
-                </a>
-              </details>
-            </article>
-          </section>
-        </section>
-      </li>
       <li class="source">
         <section>
           <h3 class="source-name"><a class="source-name__link" href="https://championcross.jp/series/899dda204c3f2" target="_blank"
@@ -20126,7 +20178,7 @@ Tiktok見ると紛争地帯の子どものような気持ちになってしま�
   </section>
 
   <footer>
-    <time id="build-timestamp" datetime="2026-12-14T00:15:24.155Z">2026-12-14T00:15:24.155Z</time>
+    <time id="build-timestamp" datetime="2026-12-14T14:59:35.957Z">2026-12-14T14:59:35.957Z</time>
     <span><a class="footer-link" href="https://github.com/osmoscraft/osmosfeed">osmosfeed 1.15.1</a></span>
   </footer>
   <script src="./index.js"></script>
