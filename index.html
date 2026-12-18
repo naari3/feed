@@ -18059,59 +18059,6 @@ Aさんは本番環境にdeployされたプロダクトを、サービスレベ�
           </section>
         </section>
       </li>
-      <li class="source">
-        <section>
-          <h3 class="source-name"><a class="source-name__link" href="https://nomolk.hatenablog.com/" target="_blank"
-              rel="noopener">nomolkのブログ</a></h3>
-          <section class="articles-per-source">
-            <article>
-              <details class="article-expander" open>
-                <summary class="article-expander__title">ChatGPTの音楽レコメンドタスクを再チューニングする</summary>
-                <a class="article-summary-link article-summary-box-outer" href="https://nomolk.hatenablog.com/entry/2026/09/20/161906" target="_blank"
-                  rel="noopener">
-                  <div class="article-summary-box-inner">
-                    <span>このあいだChatGPTに新譜情報を送ってもらうタスク設定について書いて非常に好評でした。
-nomolk.hatenablog.com
-ひとに薦めておいてなんなのですが、この記事を公開した後くらいからだんだんレコメンドのチョイスがイマイチになってきまして、再チューニングしたら急に良くなったのでその方法を紹介したいと思います。
-過学習を見据えた重みづけ
-なんかイマイチになってくる理由はわかっていて、毎日送ってくれたチョイスにフィードバックをすることでそれがプロンプトに反映されていき、過学習に陥ってしまうみたいです。
-タスク設定の手順で最初にお気に入りのCSVを読み込ませたと思うんですけど、あれって長年蓄積された自分の好みのコアなわけじゃないですか。それが短期間の繰り返しのフィードバックでだんだん薄められてしまうということが起こっていました。
-とはいえ最近のチョイスを受けての短期的な興味の移り変わりもあるわけで、どっちも生かしたいと思うんですよね。なので重みづけを取り入れました。
-音楽の好みを下記の三層で扱うようにプロンプトを変更して。
-コア嗜好：添付したお気に入りを分析してプロンプトに再反映して。この嗜好は長い期間蓄積したコア嗜好として扱う。不変のものとし、毎日の選曲へのフィードバックを反映させない。
-現在の探索テーマ：「こういうジャンルが好き」などのフィードバックを反映した現在の好み。候補を広げる方向には強く使うが、全体をこれに寄せすぎない。
-単発フィードバック：「今日は刺さらなかった」「この曲は良かった」など。次回の微調整には使うが、恒久的な好みには昇格させない。
-上記のプロンプトに、Exportifyで出力した最新のお気に入りのCSVを添付します。
-そうするとタスクのプロンプトをいい感じに書き換えてくれます。
-その際、たぶん一緒にコア嗜好の分析結果を教えてくれると思いま…</span>
-                  </div>
-                  <img src="https://ogimage.blog.st-hatena.com/13208692334729895114/14945776032080258280/1789888870" class="card article-thumbnail" data-image />
-                </a>
-              </details>
-            </article>
-          </section>
-        </section>
-      </li>
-      <li class="source">
-        <section>
-          <h3 class="source-name"><a class="source-name__link" href="https://gamegaz.com" target="_blank"
-              rel="noopener">大人のためのゲーム講座</a></h3>
-          <section class="articles-per-source">
-            <article>
-              <details class="article-expander" open>
-                <summary class="article-expander__title">GameGaz Daily 2026.9.20</summary>
-                <a class="article-summary-link article-summary-box-outer" href="https://gamegaz.com/2026092046142/" target="_blank"
-                  rel="noopener">
-                  <div class="article-summary-box-inner">
-                    <span>TGS明日中止,Gezine氏のリポジトリアクセス不可,PS3のブートROM取得,ps4-hen pre-release-main-182,PKG Sender v1.0.0,PS5 exFAT PKG Builder v1.4.4,PKG Viewer v1.10.0,Spectrum Library 1.4.6,Garlic SaveMgr v1.13.1,Prospero-Vibrate v1.0,PS5-Dump-Image-Converter v1.9.29,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.20-0205),PSVIETHOA FPKG Builder v2.2.2,DooMC0re v0.1,webMAN MOD 1.47.48t,xash3d-fwgs 1.5,f00ddec,rl78dec,UAE4ALL2-HD-VITA 1.10,ioQuake3-PSP 1.1.1,Breeze beta121.01,NX Plaza​ 0.10.0,bnfm2glb Version 1.0,SwitchU 1.2.0f,wafel_sd_usb v2.6.1,DoomRPG-RE-3DS v1.1.2,Dekopon v3.0.0-RC1,red-viper v1.3.4,D1X 3DS v2.1.1,Dusklight v2.0.1,NeoStation frontend Beta 0.13.0+129,AzaharPlus 2126.1-B,RustyNES v2.6.22,nullDC4Wii alpha0.77,Ruzu v0.1.0,PCSX2 v2.9.72,ARMSX2 2.7,KytyPS5 2026-09-19-8cecaf4,OpenTTD 16.0-beta3→→→この記事の続きを読む
-GameGaz Daily 2026.9.20 first appeared on 大人のためのゲーム講座.</span>
-                  </div>
-                </a>
-              </details>
-            </article>
-          </section>
-        </section>
-      </li>
     </ul>
   </section>
   <section class="daily-content">
@@ -20450,7 +20397,7 @@ Tiktok見ると紛争地帯の子どものような気持ちになってしま�
   </section>
 
   <footer>
-    <time id="build-timestamp" datetime="2026-12-18T17:23:42.513Z">2026-12-18T17:23:42.513Z</time>
+    <time id="build-timestamp" datetime="2026-12-18T21:23:07.508Z">2026-12-18T21:23:07.508Z</time>
     <span><a class="footer-link" href="https://github.com/osmoscraft/osmosfeed">osmosfeed 1.15.1</a></span>
   </footer>
   <script src="./index.js"></script>
