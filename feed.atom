@@ -2,10 +2,42 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-18T00:01:55.969Z</updated>
+    <updated>2026-12-18T06:00:07.034Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[261217]]></title>
+        <id>https://note.com/banfuture9/n/n5aad7f94fd0a</id>
+        <link href="https://note.com/banfuture9/n/n5aad7f94fd0a"/>
+        <updated>2026-12-18T05:21:02.000Z</updated>
+        <summary type="html"><![CDATA[・MuseにVirtualBox経由でCodexを触らせて成果物を取り込むような環境を作ってみたが、気持ちとしては6割くらいの完成度に落ち着いてしまった。こうなると破壊的な変更をさせた方がけっこう良くなったりするんだよな。まあそれは新しいものが出てくるからというだけだと思うが。モデル選択もできるようにしてみた。スマホからMuseに適当に指示してプロンプト広げてもらってCodex CLIに投げる的なことがしたかったが、もっと良いソリューションがあると直感が告げている。しかしまあスマホでピッと作ってみてと言ってスマホで触れるものを作ってくれ、かつ一つのアプリに簡単に組み込めるのは面白い。Museの勝因にスペースの存在は大きいだろう。
+・バイブコーディングの面白みをようやく享受している。遅いな。
+続きをみる]]></summary>
+        <author>
+            <name>B</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[IIJ SafousでAIエージェントのアクセスを制御してみた]]></title>
+        <id>https://eng-blog.iij.ad.jp/?p=39377</id>
+        <link href="https://eng-blog.iij.ad.jp/archives/39377"/>
+        <updated>2026-12-18T04:41:04.000Z</updated>
+        <summary type="html"><![CDATA[Webの手順書に隠し指示を仕込み、Codexに同じ復旧作業を頼んだら、ある構成では管理画面が開き、Safous経由では拒否されました。その差と、AIエージェントのアクセスを既存のPAM機能で制御した結果をまとめます。]]></summary>
+        <author>
+            <name>菊池 “Roy” 隆吾</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[センサーデータをAIエージェントに見てもらおう]]></title>
+        <id>https://eng-blog.iij.ad.jp/?p=39589</id>
+        <link href="https://eng-blog.iij.ad.jp/archives/39589"/>
+        <updated>2026-12-18T04:26:16.000Z</updated>
+        <summary type="html"><![CDATA[【IIJ 2026 TECHアドベントカレンダー 12/18の記事です】 はじめに こんにちは。IoTビジネス事業部の斉藤と申します。 IIJが提供するサービスも含め、IoTでは温度データをはじめとし...]]></summary>
+        <author>
+            <name>斉藤 翔太</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[【2026年12月-3】のち！]]></title>
         <id>hatenablog://entry/14729835035356664355</id>
