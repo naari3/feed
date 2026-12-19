@@ -2,10 +2,98 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-19T11:09:34.968Z</updated>
+    <updated>2026-12-19T16:09:44.997Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[神託を検算する — LLM が信頼の root を作る時代の処理系づくり]]></title>
+        <id>hatenablog://entry/14729835035357524041</id>
+        <link href="https://gfx.hatenablog.com/entry/2026/12/19/224758"/>
+        <updated>2026-12-19T13:47:58.000Z</updated>
+        <summary type="html"><![CDATA[「agentic coding 時代のプログラミング言語」を目指して Wado を作り始めて、一年ほどになります。Wado は 100% agentic coding で作っています。コンパイラも標準ライブラリも、書いているのは Anthropic の LLM です。コンパイラは 50 万行、Wado で書いたコードも 50 万行ほどになりました。最近は、Wado 製のツールである Windrow を仕事でも使い始めています。
+そんな折に、Anthropic が Rattle を公開しました。読んで、思うところがありました。これからは、LLM ベンダーだけが処理系を作る時代になるのではないか。LLM ベンダーが作る処理系だけが、安全で信頼できる処理系になるのではないか。
+しかし、Claude と議論しながら考えてみたところ、必ずしもそうではないかもしれないという結論に達しました。この記事はその考察です。
+Rattle が示したもの
+Rattle は Rust に似た、依存型を持つ言語です。README の主張はこうです。
+Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor.
+
+
+関数は requires / ensures の契約を持ちます。契約は Anthropic 製の型理論・証明支援系 AnTT で書かれ、形式意味論を持つ中間表現 MIR の上の証明責務になります。MIR から x86-64 Linux の実行ファイルまでは、意味を保存することを証明済みのバックエンドが下ろします。その下には x86 プロセッサと Linux プロセス…]]></summary>
+        <author>
+            <name>Islands in the byte stream</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[26/12/19 最近テンション上がったこと3]]></title>
+        <id>hatenablog://entry/14729835035355505646</id>
+        <link href="https://saize-lw.hatenablog.com/entry/2026/12/19/223953"/>
+        <updated>2026-12-19T13:39:53.000Z</updated>
+        <summary type="html"><![CDATA[アズールプロミリア（アズプロ）
+リバースブルー×リバースエンド（リバリバ）
+高尾山登山
+カードン秋葉原店
+アナンケー（雀魂）
+梅薫醸造の果実酢
+浅瀬眠・2
+ 
+アズールプロミリア（アズプロ）
+Yostarの新作、リリース初日からプレイしている。一旦メインストーリーを全て完了し、サイドクエストやサブコンテンツを消化している段階。
+とにかくキャラクタービジュアルの良さが群を抜いており、その一点だけでもプレイする価値がある。モデルやイラストの出来がめちゃめちゃ良いのでただ進めているだけでも美少女すぎて飽きが来ない。
+アズプロ、アクションもストーリーも特段面白くはないんだが「美少女モデルの出来が良すぎる」というただ一点のみが異常なパワーを持っており、
+その強みを活かしてやたら美少女たちがドアップになったり妙に近付いたり変なポーズ取ったりするだけですぐ笑顔になっちゃうんすよね　クキキキ…… pic.twitter.com/wmYTZnh5Bt
+2026年11月28日
+
+
+ルビーナが一番ビジュアルいい！　こいつトンチキ言動の癖に美しすぎる。
+
+その美貌でギャグキャラは無理でしょ
+
+表情や動作も豊富で嬉しい。この手の3Dモデルを用いたストーリー進行って無力なゲーム会社だと既定のモーションを組み合わせた安っぽい人形劇になりがちなのだが、アズプロは表情もポーズも自在にグイグイ動きまくってモデルが死なないのが偉すぎる。
+
+LW㊙フェチ：引き顔が好き、顔に縦線や影が入っていると嬉しい
+
+ビジュアルには手を抜かないことが本当に徹底しており、キャラによって腋の造形が明らかに違うのは凄すぎる。
+シンフォーリア（3枚目の金髪）は美に恵まれたエルフだから凹凸が少ない陶器みたいな腋だけど、テララ（4枚目の赤髪）は共通語も話せない獣人だから腋の彫りが深い。そのディテール出せるんだ。
+アズプロもしかして脇の造形…]]></summary>
+        <author>
+            <name>LWのサイゼリヤ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Leanで証明されたアプリケーションを作りたい]]></title>
+        <id>https://KeenS.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/</id>
+        <link href="https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/"/>
+        <updated>2026-12-19T12:17:07.000Z</updated>
+        <summary type="html"><![CDATA[κeenです。最近はvibe codingで定理証明をするのが流行ってるらしいですね。どうやらLLMのおかげで定理証明のコストを踏み倒せるとか、なんなら示したい定理自体もLLMが書いてくれるから人間はやりたいことを書くだけでいいとか。本当だったら夢がありますね。一つ、試してみましょう。]]></summary>
+        <author>
+            <name>κeenのHappy Hacκing Blog</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RDBMSを作ってもらっている]]></title>
+        <id>hatenablog://entry/14729835035357485509</id>
+        <link href="https://kumagi.hatenablog.com/entry/2026/12/19/RDBMS%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%82%82%E3%82%89%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B"/>
+        <updated>2026-12-19T12:01:26.000Z</updated>
+        <summary type="html"><![CDATA[この記事はpyspaアドベントカレンダー15日目の記事である。
+仕事とは別に、趣味の個人制作でRDBMSを作っている。アルゴリズムとしてのARIESが好きなので、そのARIES(牡羊座)にあやかって羊を名前に入れたかった。尊崇するAndy Pavlo先生の命名メソッドによると「ほげほげDB」とか「ふがふがSQL」という名前は飽和しているので避けた上で2単語をくっつけて2音節な名前にする(例: Postgres, ClickHouse)のが良いということでtinylambという名前にした。3音節やんけ！
+tinylambプロジェクトはARIESが書きたいというモチベーションに素直に従ってC++で夜中にチマチマと年単位で書き続けていて、伝統的なバッファプール・論文読みながら作ったFoster B-Tree・論文読みながら書いたFuzzy Checkpoint・教科書的なVolcano Iteratorモデル・教科書的なSeringer Optimizerを備え、アルゴリズム的に好きだったInstant Recoveryを実装して上手く動くことをニヤニヤと眺めるだけのDBとしてしばらく僕のデスクトップの片隅にいた。
+ 
+そしてAIの時代である。去年はまだおもちゃに毛が生えた程度だったコーディングエージェントが瞬きする度にゴリゴリに強くなっていき、24時間365日分身しながらコーディングし続けるRed Coderとして降臨してしまった。試しに訊いてみる「tinylambのSeringerをCascadeに置き換えてオプティマイザを改善できる？」「はい、完了しました」目を離した隙にbottom up型のオプティマイザがtop down型に書き換わっていた。これは大変な時代が来てしまった。MySQLの改造計画を講義で語るOracleエンジニアにAndyが「オプティマイザをSeringe…]]></summary>
+        <author>
+            <name>Software Transactional Memo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[#30 GPT-6.3 AstraのPersistentモード]]></title>
+        <id>6b266cb38864ed0001a54de8</id>
+        <link href="https://blog.lai.so/2026-12-19/"/>
+        <updated>2026-12-19T11:51:46.000Z</updated>
+        <summary type="html"><![CDATA[OpenAIがGPT-6.3 Astraを発表しました。数ある更新のなかでも、筆者がとくに注目したのは一見地味なPersistentモードというも]]></summary>
+        <author>
+            <name>laiso</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[261218]]></title>
         <id>https://note.com/banfuture9/n/nd491ef353b09</id>
@@ -12638,17 +12726,6 @@ StopCondition = defined
         <updated>2026-09-21T23:44:54.000Z</updated>
         <summary type="html"><![CDATA[PS5 Hardware Overlay(ps5-new-overlay) v1.0.15,ps5-webkit-autoloader-esp32 v0.4.0-1,ps5-ezremote-dpi 1.05,PKG Sender v1.2.7,PS5-WebKit-Autoloader 0.2.1,PS5-Dump-Image-Converter v1.9.39,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.21-2119),PadSense-CE v0.2.4,PS5_RetroArch v0.1.0-alpha.1,mechadec,SwitchU 1.2.0g,TempGBA4PSP-mod 20260921,UAE4ALL2-HD-SWITCH 1.07,Breeze beta121.02,Sonic-CD-11-3DS-Redux v1.2.1,Nintendont v6.508,Pico Launcher Enhanced v1.8.0,RustyNES v2.6.23,EmuCoreX v0.4.0,ARMSX2 nightly 20260921 (e46fd5a893),shadPS4 Pre-release-shadPS4-2026-09-21-4621b6a,xenia 74c4e4a_canary_experimental,ReXGlue SDK Nightly 0.10.0.9-dev.g923c1a5→→→この記事の続きを読む
 GameGaz Daily 2026.9.22 first appeared on 大人のためのゲーム講座.]]></summary>
-        <author>
-            <name>mamosuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GameGaz Daily 2026.9.21]]></title>
-        <id>https://gamegaz.com/?p=46147</id>
-        <link href="https://gamegaz.com/2026092146147/"/>
-        <updated>2026-09-21T03:07:11.000Z</updated>
-        <summary type="html"><![CDATA[TGS,GoldHEN v2.4b18.11,Kstuff Lite 1.11 Beta,ps5-pkg-manager v1.1.0,ps5upload v5.31.3,PS5-WebKit-Autoloader v1.63,PS5_Vulkan,PS5-Dump-Image-Converter v1.9.37,PS5-Super-PLDMGR-Auto-Updater PS5 AIO Packages (2026.09.20-1956),PSVIETHOA FPKG Builder v2.2.4,ShadowMountPlus 1.7beta1,vita-PSVident v1.00,RetroFlow-Launcher v8.4.1,bnfm2glb Version 1.1,D1X 3DS v2.1.2-rc1,ftpsrv1.16-ng-stable,PS5 Hardware Overlay(ps5-new-overlay) v1.0.14,docker-ps3netsrv v1.12.0,ioQuake3-PS4 1.8,ioQuake3-PS3 1.9,ioQuake3-Wii 1.3.2,Autorun test-build-3,BlocksDS v1.24.0,MAME4droid 2026(0.289) 1.41.2,Ryujinx-Nextendo v1.8.5,Azahar 2126.1.2,PCSX2 v2.9.78,ARMSX2 nightly 20260920 (4497c92942),shadPS4 Pre-release-shadPS4-2026-09-20-4a151b8,KytyPS5 2026-09-20-ba55ba5,xenia 0bd090d_canary_experimental,OpenTTD 16.0-beta4→→→この記事の続きを読む
-GameGaz Daily 2026.9.21 first appeared on 大人のためのゲーム講座.]]></summary>
         <author>
             <name>mamosuke</name>
         </author>
