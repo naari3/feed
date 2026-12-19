@@ -2,10 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-19T00:57:14.668Z</updated>
+    <updated>2026-12-19T05:50:51.965Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[261218]]></title>
+        <id>https://note.com/banfuture9/n/nd491ef353b09</id>
+        <link href="https://note.com/banfuture9/n/nd491ef353b09"/>
+        <updated>2026-12-19T01:07:18.000Z</updated>
+        <summary type="html"><![CDATA[・前半休で役所関係の用事を済ませる。意外と時間が掛かって疲れた。
+・ 午後から出社したがやることがすんなり終わったのでちょうど定時の半分の労働時間で帰れた。まさに半休でありがたい。それはそれとしてMuseに色々注文を付けたりしていて寝不足だったのでむちゃくちゃ疲労感がある一日だった。会社で会議の録画聞いてたら寝落ちしてたし。
+続きをみる]]></summary>
+        <author>
+            <name>B</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[PS4にWindowsをインストール PS4-EDK2 by NarYuki]]></title>
         <id>https://gamegaz.com/?p=46784</id>
@@ -12639,23 +12651,6 @@ GameGaz Daily 2026.9.22 first appeared on 大人のためのゲーム講座.]]><
 GameGaz Daily 2026.9.21 first appeared on 大人のためのゲーム講座.]]></summary>
         <author>
             <name>mamosuke</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[「バグを前工程で検出すると被害が小さくて済む」とはどういうことか]]></title>
-        <id>hatenablog://entry/14945776032080325880</id>
-        <link href="https://satoru-takeuchi.hatenablog.com/entry/2026/09/20/231104"/>
-        <updated>2026-09-20T14:11:04.000Z</updated>
-        <summary type="html"><![CDATA[ソフトウェア開発では、バグを前工程で検出すると被害が小さくて済むとよく言われます。様々な書籍やブログが同じことを言っています。一度経験してみればこれは当たり前のことなのですが、そうでない場合にそのようなことを見聞きしても「へえ、そんなものか」で終わってしまいます。そこで本記事は、ソフトウェアの運用開発が浅い人に向けて、「バグを前工程で検出すると被害が小さい」とはどういうことかについて、Aさんという開発者が大変な目に遭う架空の例を使って説明します。具体的にどう対策するかについてはスコープ外とします。
-大変な目に遭うAさん
-Aさんは、社員数30人程度の小さなSaaSプロバイダの開発、運用技術者です。プロダクトのソースコードはGitHubで管理されています。プロダクトはさまざまな他社サービス、オープンソースのツールに依存しています。サービスの新しいバージョンは次のような工程で本番環境にdeployされるとします。
-Aさんを含む複数の開発者がGitHubでPRを作り、レビューとCIを通せばmain branchにマージされる。CIは外部サービスには依存しない。従って、それぞれの開発者はこの工程では並列に開発できる。
-main branchは所定のタイミングで、本番環境と同じ構成のテスト環境にdeployされる。ここでユーザーのワークロードを模したテストを実行し、パスすれば本番環境にdeployされる。
-本番環境でユーザーが新バージョンを使う。
-Aさんは本番環境にdeployされたプロダクトを、サービスレベルを達成するよう運用します。そこで得たフィードバックをもとに機能開発、バグ修正、運用の改善をします。ユーザーから問い合わせが来たらサポートチームが一次対応し、技術的な問題の場合はAさんを含む開発、運用技術者にエスカレーションされます。
-実世界でのサービスは、ほとんどの場合はもっと複…]]></summary>
-        <author>
-            <name>覚書</name>
         </author>
     </entry>
     <entry>
