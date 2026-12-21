@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-20T21:59:35.546Z</updated>
+    <updated>2026-12-21T00:54:38.228Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[バックエンドエンジニアのための、未経験から始めるKubernetesの基本まとめ]]></title>
+        <id>https://eng-blog.iij.ad.jp/?p=39051</id>
+        <link href="https://eng-blog.iij.ad.jp/archives/39051"/>
+        <updated>2026-12-20T23:59:11.000Z</updated>
+        <summary type="html"><![CDATA[【IIJ 2026 TECHアドベントカレンダー 12/20の記事です】 はじめに 皆様はじめまして。 私は、今年7月に中途入社した古田と申します。 未経験から、エンジニアとして働き始めて半年が経過し...]]></summary>
+        <author>
+            <name>古田 瑛啓</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DDC/CIでPCからディスプレイ輝度を操作する]]></title>
+        <id>https://eng-blog.iij.ad.jp/?p=39130</id>
+        <link href="https://eng-blog.iij.ad.jp/archives/39130"/>
+        <updated>2026-12-20T23:55:05.000Z</updated>
+        <summary type="html"><![CDATA[【IIJ 2026 TECHアドベントカレンダー 12/19の記事です】 ディスプレイが眩しい 最近、夜9時以降は部屋の照明を暗めにするようになりました。(理由: 睡眠環境の改善) ところが、照明を暗...]]></summary>
+        <author>
+            <name>yk6a</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SA-W3 30台で無線LAN性能測定環境を構築する]]></title>
+        <id>https://eng-blog.iij.ad.jp/?p=39740</id>
+        <link href="https://eng-blog.iij.ad.jp/archives/39740"/>
+        <updated>2026-12-20T23:53:23.000Z</updated>
+        <summary type="html"><![CDATA[【IIJ 2026 TECHアドベントカレンダー 12/19の記事です】 こんにちは、IIJの高機能ルータ「SEIL」シリーズのファームウェア開発を行っているasahi です。 我々ファームウェア開発...]]></summary>
+        <author>
+            <name>asahi</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[261220]]></title>
         <id>https://note.com/banfuture9/n/ncfc284197e78</id>
@@ -12764,46 +12794,6 @@ PS3エミュレータRPCS3 わずが2ヶ月で驚きの進化 first appeared on 
 ここで、勘の良い、くたびれたおっさんはピンとくると思いますが、これは、そう単純な話ではありません。いわゆ…]]></summary>
         <author>
             <name>Hatena::AmorphousDiary</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[元]]></title>
-        <id>https://note.com/banfuture9/n/nbfc037ca6a1f</id>
-        <link href="https://note.com/banfuture9/n/nbfc037ca6a1f"/>
-        <updated>2026-09-22T12:27:44.000Z</updated>
-        <summary type="html"><![CDATA[続きをみる]]></summary>
-        <author>
-            <name>B</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[define-goalを読んで思ったこと]]></title>
-        <id>hatenablog://entry/14945776032081087033</id>
-        <link href="https://akkera102.hatenablog.com/entry/2026/09/22/210922"/>
-        <updated>2026-09-22T12:09:22.000Z</updated>
-        <summary type="html"><![CDATA[github.com
-「これはGoalか？」
-「これはBoundか？」
-「これはVerificationか？」
-「これはStop条件か？」
-
-Goal:
-Bound:
-Verification:
-Stop/Return:
-
-GoalState = defined / undefined
-VerificationState = present / missing
-BoundState = explicit / implicit
-StopCondition = defined / undefined
-こうしておけば、
-Goal          = valid
-Bound         = missing
-Verification  = invalid
-StopCondition = defined
-のように、「何が悪かったのか」をそのまま扱えます。一つの判定が一つの概念だけを扱うことです。AIエージェントフレームワークならすでに既知の話なのですけど、なんとも歯がゆい気持ちでいます。]]></summary>
-        <author>
-            <name>あーさん日記</name>
         </author>
     </entry>
     <entry>

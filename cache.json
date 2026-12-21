@@ -313,21 +313,6 @@
             "length": "0"
           },
           "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032083064128/1790500775"
-        },
-        {
-          "id": "hatenablog://entry/14945776032081087033",
-          "author": null,
-          "description": "github.com\n「これはGoalか？」\n「これはBoundか？」\n「これはVerificationか？」\n「これはStop条件か？」\n\nGoal:\nBound:\nVerification:\nStop/Return:\n\nGoalState = defined / undefined\nVerificationState = present / missing\nBoundState = explicit / implicit\nStopCondition = defined / undefined\nこうしておけば、\nGoal          = valid\nBound         = missing\nVerification  = invalid\nStopCondition = defined\nのように、「何が悪かったのか」をそのまま扱えます。一つの判定が一つの概念だけを扱うことです。AIエージェントフレームワークならすでに既知の話なのですけど、なんとも歯がゆい気持ちでいます。",
-          "link": "https://akkera102.hatenablog.com/entry/2026/09/22/210922",
-          "publishedOn": "2026-09-22T12:09:22.000Z",
-          "wordCount": 566,
-          "title": "define-goalを読んで思ったこと",
-          "enclosure": {
-            "url": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032081087033/1790080202",
-            "type": "image/png",
-            "length": "0"
-          },
-          "imageUrl": "https://ogimage.blog.st-hatena.com/8454420450073336369/14945776032081087033/1790080202"
         }
       ]
     },
@@ -4880,16 +4865,6 @@
           "wordCount": null,
           "title": "261208",
           "imageUrl": null
-        },
-        {
-          "id": "https://note.com/banfuture9/n/nbfc037ca6a1f",
-          "author": null,
-          "description": "続きをみる",
-          "link": "https://note.com/banfuture9/n/nbfc037ca6a1f",
-          "publishedOn": "2026-09-22T12:27:44.000Z",
-          "wordCount": null,
-          "title": "元",
-          "imageUrl": null
         }
       ]
     },
@@ -7728,6 +7703,36 @@
       "feedUrl": "https://eng-blog.iij.ad.jp/archives/category/%e6%8a%80%e8%a1%93%e6%83%85%e5%a0%b1/feed",
       "siteUrl": "https://eng-blog.iij.ad.jp",
       "articles": [
+        {
+          "id": "https://eng-blog.iij.ad.jp/?p=39051",
+          "author": "古田 瑛啓",
+          "description": "【IIJ 2026 TECHアドベントカレンダー 12/20の記事です】 はじめに 皆様はじめまして。 私は、今年7月に中途入社した古田と申します。 未経験から、エンジニアとして働き始めて半年が経過し...",
+          "link": "https://eng-blog.iij.ad.jp/archives/39051",
+          "publishedOn": "2026-12-20T23:59:11.000Z",
+          "wordCount": null,
+          "title": "バックエンドエンジニアのための、未経験から始めるKubernetesの基本まとめ",
+          "imageUrl": null
+        },
+        {
+          "id": "https://eng-blog.iij.ad.jp/?p=39130",
+          "author": "yk6a",
+          "description": "【IIJ 2026 TECHアドベントカレンダー 12/19の記事です】 ディスプレイが眩しい 最近、夜9時以降は部屋の照明を暗めにするようになりました。(理由: 睡眠環境の改善) ところが、照明を暗...",
+          "link": "https://eng-blog.iij.ad.jp/archives/39130",
+          "publishedOn": "2026-12-20T23:55:05.000Z",
+          "wordCount": null,
+          "title": "DDC/CIでPCからディスプレイ輝度を操作する",
+          "imageUrl": null
+        },
+        {
+          "id": "https://eng-blog.iij.ad.jp/?p=39740",
+          "author": "asahi",
+          "description": "【IIJ 2026 TECHアドベントカレンダー 12/19の記事です】 こんにちは、IIJの高機能ルータ「SEIL」シリーズのファームウェア開発を行っているasahi です。 我々ファームウェア開発...",
+          "link": "https://eng-blog.iij.ad.jp/archives/39740",
+          "publishedOn": "2026-12-20T23:53:23.000Z",
+          "wordCount": null,
+          "title": "SA-W3 30台で無線LAN性能測定環境を構築する",
+          "imageUrl": null
+        },
         {
           "id": "https://eng-blog.iij.ad.jp/?p=39377",
           "author": "菊池 “Roy” 隆吾",
