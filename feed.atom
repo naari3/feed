@@ -2,10 +2,52 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://naari3.github.io/feed/index.html</id>
     <title>naari3/feed</title>
-    <updated>2026-12-27T21:38:59.581Z</updated>
+    <updated>2026-12-28T01:46:49.575Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://naari3.github.io/feed/index.html"/>
     <link rel="self" href="https://naari3.github.io/feed/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[2026-12-27]]></title>
+        <id>hatenablog://entry/14729835035361423432</id>
+        <link href="https://commits.hatenablog.com/entry/2026/12/28/100000"/>
+        <updated>2026-12-28T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA[クジラになって空を飛ぶだけのブラウザゲームを作りました。https://t.co/drgtYVNk4g
+Claudeの3Dゲームを作る能力ってどんなものなんだろうと軽い気持ちで作らせてみたら、想像よりいい感じの雰囲気のものが出来て楽しかった pic.twitter.com/0EMG7acPJE
+— 🎹 (@p_ck_) 2026年12月27日
+   
+me.pocke.me
+Claudeに3Dゲームを作らせていた。
+みんなAIに3Dゲームを作らせているのをみて、実際Claudeはどれくらいの能力があるんだろうと試したくなった。結構いい感じの雰囲気のものが出てきたのでとても良い。
+25日の深夜に思いついて開発を始めた。仕様だけ決めて作業させて寝ていたら、翌朝には概ね形になったものが出来ていた。
+26日は丸1日出かけていたので、出先でスマホで様子を見ながら追加の指示出しをしていた。26日の夜にはだいたいいい感じになっていたのだけれど、まだちょっと調整したいところを26日晩に修正させ、翌朝にだいたい完成していた。
+27日朝まで、セッションが一切止まらず仕事をしていた。すごい。
+Claude Ultraを使っていた。25日深夜時点での週間トークン使用量は30%ぐらいだったと思う。26日の正午が週の切り替わりで、その時点では50%ぐらいまで使っていたと思う。思ったよりトークンを溶かしきらなかった。26日はこのリポジトリにしかトークンを使っておらず、日記執筆時点で週間の14%を使っている。年末年始2倍キャンペーンに対してちょうどいいぐらいの使用量かな。
+このセッションの/usageを見ると"Estimated cost:         $969.36"と出ていて、サブスクで良かった。
+正直、ソフトウェアエンジニアだからこそできる指示をほとんどせずに完成してしまった。26日の朝にテストに時間をかけすぎていそうなのに気がついて「テスト遅すぎるから速くして」と言ったことぐらいかなあ。
+GitHubのリポジトリを渡してGitHub Pagesへのデプロイを頼んだら、GitHub Actionsの設定まで何も言わずにやってくれていたのはちょっと面白かった。失業じゃん。
+最初の仕様相談でClaudeに「どんな感じの画風にする?」と聞かれて、「試しにいくつかの画風で作って見せて」と言ったら、今出している4つの画風が出てきた。どれも良かったので4つ全部採用してもらった。
+ツイートに添付している紹介動画はClaudeに適当に作ってもらったものだけれど、結構よく出来ていて良い。マッコウクジラとシャチがかわいい。
+今後どうするかは未定。もうちょっと別のものを作りたい気持ちもありつつ、まだ手を入れたいところはいくらでもある……。きりがなさそうだけど、気が向いたら手を入れるかなあ。
+26日は奥華子さんの広島公演、ツアーファイナルだった。めちゃくちゃ良かったですね……。
+
+『奥華子CONCERT TOUR2026-弾き語り-』ツアーファイナル！広島公演が無事に終了しました！観に来てくださったみなさん、ありがとうございました！… pic.twitter.com/q5wneYaRy3
+— 奥華子 (@okuhanako) 2026年12月26日
+   
+元気でいてね、良かったなあ。これを聞けただけで価値があった。ピアノなしの生歌良かった……。生歌の安定感すごくてすごい。
+ホールの雰囲気も良かった。広すぎず狭すぎず、いい感じの装飾だった。
+次コンサートに行けるのはファンクラブ限定の東京のイベントかな。暫く先になるけれど楽しみ。
+奥華子さんのコンサートは廿日市のホールだった。宮内串戸のあたり。少し時間があったので、阿品駅で降りてホールまで1時間ほど歩いた。寒いかなと思っていたけれど、しばらく歩いていたらわりと暖かかった。
+概ね2号線に沿って歩いていた。海が近く、いい感じのカーブがあり、鉄道が2本並走しており、山も近くていい感じの道だった。
+
+雪で何も見えなくてすごい pic.twitter.com/fqPQtq2xP5
+— 🎹 (@p_ck_) 2026年12月26日
+   
+途中雪が一気に降ってきた。雪が降っているところとそうでないところの区別が付きやすい。すぐやんだ。
+雪がヤバかったときの様子]]></summary>
+        <author>
+            <name>diary</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[YTPMVのV : 01_曲に合わせた展開を考える]]></title>
         <id>https://note.com/hadkimi/n/n0a5ac327ccdd</id>
@@ -13046,16 +13088,6 @@ GameGaz Daily 2026.9.30 first appeared on 大人のためのゲーム講座.]]><
         <summary type="html"><![CDATA[Google Cloudは、Claude CodeなどのコーディングエージェントにGoogle Cloudの専門知識とツールなどを組み込める「Google Cloud Developer Plugin for AI Coding Agent...]]></summary>
         <author>
             <name>Publickey</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[パーサをもっと便利にしたい]]></title>
-        <id>https://KeenS.github.io/slide/pa_sawomottobenrinishitai/</id>
-        <link href="https://keens.github.io/slide/pa_sawomottobenrinishitai/"/>
-        <updated>2026-09-29T11:49:59.000Z</updated>
-        <summary type="html"><![CDATA[コンパイラのコンパの部分での発表用。自作しているパーサライブラリについて]]></summary>
-        <author>
-            <name>κeenのHappy Hacκing Blog</name>
         </author>
     </entry>
     <entry>
